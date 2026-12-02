@@ -2,7 +2,7 @@
 
 Doc2Causal is a research implementation for converting technical and industrial
 documents into evidence-bearing, RDF-portable causal artifacts. The latest
-release in this repository is **D2C_13_2 (v0.13.2)**, which combines evidence packaging,
+release in this repository is **D2C (v0.13.2)**, which combines evidence packaging,
 scope-aware verification, canonical-document voting, alias guarding,
 conflict/cycle arbitration, SHACL validation, and independent SPARQL access to
 the seven competency questions Q1--Q7.
@@ -28,15 +28,15 @@ under [`legacy/lang5_evo1`](legacy/lang5_evo1/) for provenance.
 
 ```text
 .
-??? D2C_13_2/                 latest implementation
-?   ??? d2c13_2/              Python package
+??? D2C/                 latest implementation
+?   ??? d2c/              Python package
 ?   ??? schema/               JSON Schema, JSON-LD context, OWL, SHACL
 ?   ??? sparql/               Q1--Q7 query contract and files
 ?   ??? scripts/              current experiment and parity launchers
 ?   ??? tests/                regression tests
 ?   ??? tools/                runtime, replay, analysis, and parity tools
 ?   ??? docs/                 method, experiment, and validation notes
-??? vendor/                   LangExtract compatibility stack used by D2C_13_2
+??? vendor/                   LangExtract compatibility stack used by D2C
 ??? legacy/lang5_evo1/        earlier extraction pipeline
 ??? CITATION.cff
 ??? LICENSE
@@ -52,7 +52,7 @@ Windows with an OpenAI-compatible chat-completions endpoint.
 python -m venv .venv
 .venv\Scripts\activate
 python -m pip install --upgrade pip
-pip install -e D2C_13_2
+pip install -e D2C
 ```
 
 On Linux/macOS, activate the environment with `source .venv/bin/activate`.
@@ -69,7 +69,7 @@ set "DEEPSEEK_API_KEY=<your-api-key>"
 Run the package tests:
 
 ```bat
-python -m pytest D2C_13_2\tests -q
+python -m pytest D2C\tests -q
 ```
 
 The test suite uses synthetic checks by default. Tests that require the
@@ -79,7 +79,7 @@ present.
 Run the current full experiment:
 
 ```bat
-D2C_13_2\scripts\run_exp20_d2c13_2_aliasguard_clean.cmd
+D2C\scripts\run_exp20_d2c_aliasguard_clean.cmd
 ```
 
 The launcher uses nine fresh runs on each controlled corpus with balanced
@@ -88,11 +88,11 @@ document corpora described by the experiment scripts.
 
 ## Independent SPARQL Q1--Q7
 
-The independent consumer is deliberately outside the `d2c13_2` package. It
+The independent consumer is deliberately outside the `d2c` package. It
 imports only `rdflib` and the standard library and reads Turtle or JSON-LD:
 
 ```bat
-python D2C_13_2\tools\sparql_consumer.py ^
+python D2C\tools\sparql_consumer.py ^
   --input path\to\artifact.ttl ^
   --output path\to\answers.json
 ```
@@ -101,14 +101,14 @@ The parity harness compares the independent answers with the frozen producer
 reports. Paths to those artifacts are supplied explicitly:
 
 ```bat
-python D2C_13_2\tools\compare_sparql_parity.py ^
+python D2C\tools\compare_sparql_parity.py ^
   --controlled-report path\to\e4_report.json ^
   --csb-root path\to\csb_results ^
   --output-dir path\to\parity_output
 ```
 
-See [`D2C_13_2/sparql/README.md`](D2C_13_2/sparql/README.md) for the public query
-contract and [`D2C_13_2/docs/prov-o-alignment.md`](D2C_13_2/docs/prov-o-alignment.md)
+See [`D2C/sparql/README.md`](D2C/sparql/README.md) for the public query
+contract and [`D2C/docs/prov-o-alignment.md`](D2C/docs/prov-o-alignment.md)
 for the PROV-O interoperability check.
 
 ## Data and artifacts
@@ -120,7 +120,7 @@ caches, logs, and API credentials are excluded by `.gitignore`.
 
 ## Configuration
 
-The default configuration is `D2C_13_2/config.json`. Alternative endpoint
+The default configuration is `D2C/config.json`. Alternative endpoint
 configurations are stored alongside it. All configurations read the API key from
 `DEEPSEEK_API_KEY` or another explicitly configured environment variable.
 

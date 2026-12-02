@@ -17,7 +17,7 @@ dist/
 htmlcov/
 
 # Generated experiment outputs
-D2C_13_2/.cache/
+D2C/.cache/
 **/runner_logs/
 **/roundtrip/
 **/lang7/

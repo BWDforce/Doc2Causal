@@ -1,1 +1,1 @@
--r D2C_13_2/requirements.txt
+-r D2C/requirements.txt

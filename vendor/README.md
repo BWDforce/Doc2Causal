@@ -1,7 +1,7 @@
 # Runtime Compatibility Stack
 
 This directory contains the LangExtract-based compatibility code required by the
-current D2C_13_2 extraction pipeline:
+current D2C extraction pipeline:
 
 - `multi_extract/run_multi_langextract_2.py`: extraction helper used by the
   embedded lang7 flow;

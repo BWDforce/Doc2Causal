@@ -1,8 +1,8 @@
 # Third-party notices
 
-## Current implementation: D2C_13_2
+## Current implementation: D2C
 
-D2C_13_2 is a research implementation derived from the Causal Cartographer
+D2C is a research implementation derived from the Causal Cartographer
 project and the authors' subsequent document-to-artifact work. The base
 Causal Cartographer code is distributed under the MIT License; see `LICENSE`.
 
