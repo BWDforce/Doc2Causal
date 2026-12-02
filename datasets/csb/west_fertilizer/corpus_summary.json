@@ -1,0 +1,170 @@
+{
+  "version": "CSB_exp_q347_group_v1",
+  "group": "west_fertilizer",
+  "name": "West Fertilizer explosion and fire",
+  "total_documents": 5,
+  "total_selected_chars": 34728,
+  "documents": [
+    {
+      "file": "01_west_preliminary_findings.json",
+      "title": "CSB Preliminary Findings: West Fertilizer Explosion and Fire",
+      "source_pdf": "01_west_preliminary_findings.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/West_Preliminary_Findings.pdf?14988",
+      "lead": [
+        0,
+        900
+      ],
+      "technical_window": [
+        1,
+        2250,
+        4850
+      ],
+      "governance_window": [
+        11,
+        4750,
+        7350
+      ],
+      "boost_windows": [],
+      "selected_chars": 6103,
+      "source_chars": 11485
+    },
+    {
+      "file": "02_west_final_report.json",
+      "title": "CSB West Fertilizer Final Investigation Report",
+      "source_pdf": "02_west_final_report.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/West_Fertilizer_FINAL_Report_for_website_0223161.pdf?15628",
+      "lead": [
+        0,
+        900
+      ],
+      "technical_window": [
+        4,
+        704500,
+        707100
+      ],
+      "governance_window": [
+        14,
+        519750,
+        522350
+      ],
+      "boost_windows": [
+        [
+          "feedback",
+          1,
+          692250,
+          692850
+        ],
+        [
+          "contrary",
+          1,
+          254250,
+          254850
+        ]
+      ],
+      "selected_chars": 7305,
+      "source_chars": 731768
+    },
+    {
+      "file": "03_west_public_meeting_2014.json",
+      "title": "CSB West Public Meeting Transcript, April 22, 2014",
+      "source_pdf": "03_west_public_meeting_2014.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/0529CSB.pdf?15273",
+      "lead": [
+        0,
+        900
+      ],
+      "technical_window": [
+        3,
+        292000,
+        294600
+      ],
+      "governance_window": [
+        10,
+        93250,
+        95850
+      ],
+      "boost_windows": [
+        [
+          "feedback",
+          1,
+          261250,
+          261850
+        ],
+        [
+          "likely",
+          1,
+          223750,
+          224350
+        ]
+      ],
+      "selected_chars": 7307,
+      "source_chars": 336984
+    },
+    {
+      "file": "04_west_public_meeting_2016.json",
+      "title": "CSB West Public Meeting Presentation, January 28, 2016",
+      "source_pdf": "04_west_public_meeting_2016.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/FINAL_PowerPoint.pdf?15605",
+      "lead": [
+        0,
+        900
+      ],
+      "technical_window": [
+        4,
+        32000,
+        34600
+      ],
+      "governance_window": [
+        9,
+        17000,
+        19600
+      ],
+      "boost_windows": [
+        [
+          "likely",
+          1,
+          27500,
+          28100
+        ]
+      ],
+      "selected_chars": 6706,
+      "source_chars": 34609
+    },
+    {
+      "file": "05_west_incident_support_report.json",
+      "title": "West Fertilizer Incident Support Services Final Report",
+      "source_pdf": "05_west_incident_support_report.pdf",
+      "source_url": "https://www.csb.gov/assets/1/6/West_Fertilizer_Incident_Support_Services_FPR_FINALRev1_compressed_02111___.pdf?15619",
+      "lead": [
+        0,
+        900
+      ],
+      "technical_window": [
+        1,
+        68250,
+        70850
+      ],
+      "governance_window": [
+        8,
+        82250,
+        84850
+      ],
+      "boost_windows": [
+        [
+          "loop",
+          1,
+          213750,
+          214350
+        ],
+        [
+          "likely",
+          1,
+          88000,
+          88600
+        ]
+      ],
+      "selected_chars": 7307,
+      "source_chars": 216829
+    }
+  ]
+}
