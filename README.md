@@ -2,7 +2,7 @@
 
 Doc2Causal is a research implementation for converting technical and industrial
 documents into evidence-bearing, RDF-portable causal artifacts. The latest
-release in this repository is **D2C_13_2**, which combines evidence packaging,
+release in this repository is **D2C_13_2 (v0.13.2)**, which combines evidence packaging,
 scope-aware verification, canonical-document voting, alias guarding,
 conflict/cycle arbitration, SHACL validation, and independent SPARQL access to
 the seven competency questions Q1--Q7.

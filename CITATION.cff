@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the associated Doc2Causal paper."
-title: "Doc2Causal"
+title: "Doc2Causal: From Engineering Documents to Semantically Interoperable Causal Artifacts"
 version: "0.13.2"
 type: software
 repository-code: "https://github.com/BWDforce/Doc2Causal"
 license: MIT
 abstract: >-
-  An evidence-packaged causal artifact pipeline with JSON-LD/Turtle export,
-  SHACL validation, independent SPARQL access to Q1-Q7, and reproducible
-  canonical arbitration views.
+  An evidence-packaged causal artifact pipeline with PROV-O-aligned provenance,
+  JSON-LD/Turtle export, SHACL validation, independent SPARQL access to Q1-Q7,
+  and reproducible canonical arbitration views.
 keywords:
   - causal knowledge graph
   - document analysis
@@ -18,9 +18,13 @@ keywords:
 authors:
   - family-names: "Xu"
     given-names: "Bowen"
-  - family-names: "Hao"
-    given-names: "Peilin"
   - family-names: "Jiang"
     given-names: "Mingjun"
+  - family-names: "Hao"
+    given-names: "Peilin"
+  - family-names: "Luo"
+    given-names: "Yanmei"
+  - family-names: "Zhang"
+    given-names: "Wohao"
   - family-names: "Zhang"
     given-names: "Hao"
