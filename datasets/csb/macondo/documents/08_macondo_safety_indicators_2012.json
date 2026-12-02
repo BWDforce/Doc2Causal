@@ -1,0 +1,43 @@
+{
+  "title": {
+    "eng": "CSB Safety Indicators Public Hearing Transcript, July 23-24, 2012"
+  },
+  "summary": "CSB Public Hearing:\r  Safety Performance Indicators\r  Houston, Texas\r \r  July 23-24, 2012\r \r \r \r \r 1\u0003\r Table of Contents\r 1 List of Participants ...................................................................................................... 5\r 2 Opening Remarks ....................................................................................................... 8\r  2.1 Rafael Moure-Eraso........................................................................................................... 8\r  2.2 John Bresland .................................................................................................................. 9\r  2.3 Rafael Moure-Eraso........................................................................................................... 9\r  2.4 Mark Griffon .....................................................................................................\n\ngoing to be the things that could be a\r threat to your barrier. So we're saying the indicators should be tied to the barriers and tied to threats to\r barriers.\r \r  So, we don't have all these done yet. We're working on them right now. But just to give you a\r couple of examples for the concept of it, if you have, if you're drilling a well and your concept in drilling\r this well is I'm going to have a two barrier system while I'm drilling this well, then a potential\r measurement is I lose one of my two barriers. So it's not an incident per set because there's not a loss of\r containment, but you've lost one of your barriers. So you have to stop and reestablish that barrier. Well,\r measuring that is an indication if that happens too frequently that you have some problem with your\r process.: And so that would be a safety performance indicator and a process measure. Similarly if you had\r a high-pressure vessel, you could say well I have one barrier here but if I have too much deferred\r maintenance, you know that would be a threat to that barrier. And so that's what we're really focusing on\r is those and we're focusing on this not just in drilling but we're doing drilling and completion and\r operations and marine. So we're building these bow ties and looking at these bow ties and then building\r the safety performance indicators based on looking at these barriers.\r \r  And the key thing for us is having the safety performance indicators teaches some things, it's a\r learning and also it can be an actionable item. So those are two of the keys of what we're doing about that.\r And as was talked about earlier, the nice thing about doing it this way with barriers is it also you know it\r can be set operational limits because you could say an operational limit is if I have a two barrier\r requirement and I lose one, that's a limit. And, so, it can be used for that. It can be used for a discussion\r item with the workforce on location about what are the key barriers, why are they important, what's the\r barrier you maintain, how do you take care of that barrier, and also be a key communication tool with\r your contractors on what barriers are contractors maintaining and what barriers are the operators\r maintaining.\r \r  It can also be a key communication tool with your contractors on what barriers are contractors\r maintaining and what barriers are the operators maintaining. So, in addition to being a good\r measurement, it's just we view it as a really good communication tool. And the other thing is we're also\r looking at learning from high potential events and part of the lea\n\nesponse to indications of a kick, and decision-making\r around the cementing operations. Effective safety management systems can be developed based on a\r variety of inputs, including regulatory requirements, industry standards and guidelines, and effective\r approaches developed from other industrial sectors and regulatory regimes. Major accident investigation\r reports from around the world can also contain valuable lessons to strengthen safety management systems.\r The regulatory approach is required to meet legal obligations. For example, where US OSHA regulations\r apply, the PSM standard applies to cover processes, facilities like chemical plants, and refineries.\r \r  In the US Gulf of Mexico, the Bureau of Safety and Environmental Enforcement, BSEE SEMS\r regulations require some similar elements. They both require an array of elements such as hazard\r evaluations, management of change processes, proper documentation in procedures and incident\r investigations. It is indicated here with a dotted line that while OSHA PSM has influenced the\r development of SEMS, it does not currently play a role offshore. In addition to regulatory requirements,\r safety management systems can be based on various sources of good practice guidelines. These guidelines\r can address technical practices, reflect lessons generated by accident investigation reports and audits and\r regulations in use in other geographical areas. The guidelines can cover issues such as safety culture,\r inherently safer technology, management of organizational change, and human factors.\r \r  One example would be papers published by the Society of Petroleum Engineers or the series of\r process safety guideline books published by the Center for Chemical Process Safety, an industry-sponsored\r association affiliated with the American Institute of Chemical Engineers. Industry trade associations and\r standard setting bodies can also provide guidance for developing safety management systems through\r standards, guidelines, and recommended practices. The CSB has identified a number of deficiencies in\r safety management systems that were utilized by BP and Transocean at the time of the Deepwater\r Horizon incident. Today we will highlight four examples of the deficiencies we found. These include\r deficiencies in hazard assessment, procedures, management of change, and incident investigation. They\r are illustrated here by the Swiss Cheese model. These four deficiencies represent failed layers of protection\r that could have presented- could have prevented the incident from occurring.\r \r  The CSB found that BP and Trans\n\nmending in our report and actually interviewing the staff when you're\r doing these audits and not just looking at paperwork, you have the opportunity to get feedback, or the\r auditor has the opportunity to get feedback and especially if he spends a couple of nights offshore. I've\r often found that if you sleep offshore, all of the sudden, the people talk to you a lot better.\r \r \r \r \r  157\r Questions and Answers by CSB Board, Staff and Public\r \r 32.1.22 BILL HOYLE\r  Thank you.\r \r \r 32.1.23 DONALD HOLMSTROM\r  I think we have perhaps one additional question. This is from Mr. Lauridsen of PSA. We'\n\nt it if they knew that control loops were often left on manual, the safety instrumentation wasn't\r working, the shift hand-overs processes were ignored, for example. Would they have done anything about\r it if you walked in the control room and there was a big sign saying that? Surely, somebody would have\r said I'm not sure is quite right. And that is a concept that we use to the staff.\r \r  And, basically, we create these so-called charts, which is the Swiss Cheese. As I said, the outer ring\r is the thickness of the barriers and we have four levels of measurement. Blue is best practice, green i",
+  "source": {
+    "pdf": "CSB_exp/inputs/macondo_q7/source_pdfs/08_macondo_safety_indicators_2012.pdf",
+    "url": "https://www.csb.gov/assets/1/20/CSB_20Public_20Hearing.pdf?14811"
+  },
+  "selection": {
+    "policy": "lead_plus_technical_and_governance_windows_v1",
+    "lead": [
+      0,
+      900
+    ],
+    "technical_window": [
+      19,
+      575500,
+      578100
+    ],
+    "governance_window": [
+      18,
+      353250,
+      355850
+    ],
+    "boost_windows": [
+      [
+        "feedback",
+        2,
+        525000,
+        525600
+      ],
+      [
+        "loop",
+        1,
+        284500,
+        285100
+      ]
+    ],
+    "selected_chars": 7307,
+    "source_chars": 696920
+  }
+}

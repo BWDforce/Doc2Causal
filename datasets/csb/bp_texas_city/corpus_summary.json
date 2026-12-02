@@ -1,0 +1,199 @@
+{
+  "version": "CSB_exp_q347_group_v1",
+  "group": "bp_texas_city",
+  "name": "BP Texas City refinery explosion",
+  "total_documents": 6,
+  "total_selected_chars": 41427,
+  "documents": [
+    {
+      "file": "01_csb_final_report.json",
+      "title": "BP Texas City CSB Final Investigation Report",
+      "source_pdf": "01_csb_final_report.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/CSBFinalReportBP.pdf?13841",
+      "lead": [
+        0,
+        900
+      ],
+      "technical_window": [
+        7,
+        553250,
+        555850
+      ],
+      "governance_window": [
+        17,
+        68500,
+        71100
+      ],
+      "boost_windows": [
+        [
+          "feedback",
+          3,
+          548500,
+          549100
+        ],
+        [
+          "likely",
+          2,
+          619750,
+          620350
+        ]
+      ],
+      "selected_chars": 7303,
+      "source_chars": 646624
+    },
+    {
+      "file": "02_baker_panel_report.json",
+      "title": "BP Independent Refineries Safety Review Panel (Baker Panel) Report",
+      "source_pdf": "02_baker_panel_report.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/Baker_panel_report1.pdf?13842",
+      "lead": [
+        0,
+        900
+      ],
+      "technical_window": [
+        15,
+        699000,
+        701600
+      ],
+      "governance_window": [
+        24,
+        514500,
+        517100
+      ],
+      "boost_windows": [
+        [
+          "feedback",
+          2,
+          267500,
+          268100
+        ],
+        [
+          "contrary",
+          1,
+          826000,
+          826600
+        ]
+      ],
+      "selected_chars": 7307,
+      "source_chars": 1145237
+    },
+    {
+      "file": "03_board_public_meeting_2007.json",
+      "title": "CSB Board Public Meeting Transcript, March 20, 2007",
+      "source_pdf": "03_board_public_meeting_2007.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/BP_Transcript_1.pdf?13847",
+      "lead": [
+        0,
+        900
+      ],
+      "technical_window": [
+        2,
+        110500,
+        113100
+      ],
+      "governance_window": [
+        15,
+        108250,
+        110850
+      ],
+      "boost_windows": [
+        [
+          "loop",
+          1,
+          130750,
+          131350
+        ],
+        [
+          "likely",
+          3,
+          99750,
+          100350
+        ]
+      ],
+      "selected_chars": 7306,
+      "source_chars": 173943
+    },
+    {
+      "file": "04_community_meeting_2005.json",
+      "title": "CSB Community Meeting Transcript, October 27, 2005",
+      "source_pdf": "04_community_meeting_2005.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/BP_Transcript_2.pdf?13848",
+      "lead": [
+        0,
+        900
+      ],
+      "technical_window": [
+        2,
+        68000,
+        70600
+      ],
+      "governance_window": [
+        9,
+        88000,
+        90600
+      ],
+      "boost_windows": [
+        [
+          "loop",
+          1,
+          95000,
+          95600
+        ],
+        [
+          "likely",
+          1,
+          87000,
+          87600
+        ]
+      ],
+      "selected_chars": 7305,
+      "source_chars": 107547
+    },
+    {
+      "file": "05_lead_investigator_statement.json",
+      "title": "CSB Lead Investigator Status Statement, BP Texas City",
+      "source_pdf": "05_lead_investigator_statement.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/Don_Statement.pdf?13849",
+      "lead": [
+        0,
+        900
+      ],
+      "technical_window": [
+        0,
+        8750,
+        11350
+      ],
+      "governance_window": [
+        11,
+        6250,
+        8850
+      ],
+      "boost_windows": [],
+      "selected_chars": 6102,
+      "source_chars": 11538
+    },
+    {
+      "file": "06_chair_statement_panel.json",
+      "title": "CSB Chair Statement to the BP Independent Refineries Safety Review Panel",
+      "source_pdf": "06_chair_statement_panel.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/Carolyn_Statement_3.pdf?13854",
+      "lead": [
+        0,
+        900
+      ],
+      "technical_window": [
+        0,
+        9000,
+        11600
+      ],
+      "governance_window": [
+        12,
+        3500,
+        6100
+      ],
+      "boost_windows": [],
+      "selected_chars": 6104,
+      "source_chars": 11843
+    }
+  ]
+}

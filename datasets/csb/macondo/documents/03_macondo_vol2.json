@@ -1,0 +1,43 @@
+{
+  "title": {
+    "eng": "CSB Macondo Investigation Report Volume 2: Well Control and Blowout Preventer"
+  },
+  "summary": "U.S. C H E M I C AL S A F E T Y A N D H A Z A R D I N V E S T I G A T I O N B O A R D\r \r \r \r \r  INVESTIGATION REPORT\r  VOLUME 2\r  EXPLOSION AND FIRE AT THE MACONDO WELL\r  (11 Fatalities, 17 Injured, and Serious Environmental Damage)\r \r \r \r \r  DEEPWATER HORIZON RIG\r  MISSISSIPPI CANYON BLOCK #252, GULF OF MEXICO\r \r KEY ISSUES IN VOLUME 2 APRIL 20, 2010\r \r  • BOP TECHNICAL FAILURE ANALYSIS\r  • BARRIER MANAGEMENT AT MACONDO\r  • SAFETY CRITICAL ELEMENTS\r \r  REPORT NO. 2010-10-I-OS\r  6/5/2014\r Macondo Investigation Report Volume 2 June 5, 2014\r \r \r \r \r  [This page left intentionally blank.]\r \r \r \r \r  2\r Macondo Investigation Report Volume 2 June 5, 2014\r \r \r \r \r Volume 2\r Technical findings on the\r Deepwater Horizon blowout\r preventer (BOP) with an\r emphasis on the effective\r management of safety critical\r elements\r \r \r \r \r  3\r Macondo Investigation Report Volume 2 June 5, 2014\r \r \r \r \r  [Thi\n\nmes can. To minimize the risk of this situation, well control\r procedures involve clearly defined steps for spacing the drillpipe in the BOP stack to ensure tool joints\r are clear of the BSR. 3 Table 2-1 summarizes the various BOP components.\r  a b\r  Table 2-1. Various components of a BOP and their uses , (See Appendix 2-A for model numbers and\r  capabilities of the DWH BOP elements)\r \r \r \r \r 2.2 The BOP as a Physical Barrier\r At the time of the Macondo incident, US regulations did not address the number or effectiveness of\r physical barriers required to prevent the flow of hydrocarbons during drilling and abandonment\r operations. Current regulations require a description of the number and types of independent barriers used\r during drilling c,4 and a minimum of two independent barriers during completion or abandonment\r activities. 5\r \r \r \r a\r  Oil & Gas UK, Guidelines on the subsea BOP systems, Issue 1 (July 2012), p. 51; A recent BSR model can shear\r  and seal on a tool joint (GE/Hydril http://www.genewscenter.com/Press-Releases/GE-Introduces-Deepwater-BOP-\r  Blind-Shear-Rams-with-Advanced-Capabilities-3826.aspx. Retrieved March 7, 2014.\r b\r  Pipe rams are designed to hold pressure from one direction, usually below. The lower pipe ram on the Deepwater\r  Horizon BOP was intentionally installed upside down to hold pressure from above, and it was designated as a test\r  ram. This arrangement saves time in conducting periodic subsea pressure tests of the BOP stack. In this role, it\r  serves no purpose in dealing with a well control event.\r c\r  Of the two barriers required during completion activities, one of them must be a mechanical barrier as defined in\r  API RP 65-Part 2, Isolating Potential Flow Zones During Well Construction which has been incorporated by\r  reference in 30 C.F.R. § 250.198.\r \r \r  21\r Macondo Investigation Report Volume 2 June 5, 2014\r \r \r \r \r Internal Transocean 6 and BP 7 standards in place at the time of the Macondo incident also required two\r barriers during various phases of drilling and completion activities. In terms of the two-barrier policy, an\r open BOP was perceived as an acceptable barrier because it was assumed the BOP could either be closed\r manually to control the well during an influx of formation fluids, or automatically by backup emergency\r systems in the event of loss of well control.\r On detection of an influx, well control response by the crew should result in the manual activation of\r BOP annular preventers, pipe rams, or blind shear ram through push-button panels on the rig. (See\r Sections 2.3.1.) Manual or automat\n\nr conclusions to illustrate\r identified a key weakness in BOP function testing important lessons for industry and the US\r promulgated in internationally accepted industry guidance. regulator.\r \r Regulatory regimes can only provide the foundation for Chapter 8 - Recommendations for industry\r  and the US regulator.\r effective major accident hazard management, and failures by\r any one company to carry out the intent of the regulatory\r requirements may occur in any offshore region. Yet a\r foundation is essential for ensuring that all those operating\r offshore are reducing risk to a level acceptable to\r themselves, the regulator, and society as a whole. Examining the strengths and weakness of the various\r major accident prevention approaches used by industry and the regulator-both in the US and\r elsewhere-can identify and improve attributes that provide for more effective safety management. This\r is a primary aim of the CSB's overall investigation into the Macondo incident and the focus of this\r volume.\r \r \r \r \r a\r  Some examples include the International Regulators' Forum (http://www.irfoffshoresafety.com/) and the North Sea\r  Offshore Authorities Forum (http://www.ptil.no/nsoaf/category999.html; http://www.ens.dk/en/oil-gas/health-\r  safety/international-cooperation-2/north-sea-offshore-authorities-forum).\r \r \r  12\r Macondo Investigation Report Volume 2 June 5, 2014\r \r \r \r \r The CSB provides its failure analysis of the BOP to spark a global reexamination of how industry is\r managing safety critical elements a as well as regulatory requirements and approaches used to ensure that\r these management practices are effective.\r \r 1.1 Volume 2 Synopsis b\r The Macondo well blowout began when the Deepwater Horizon (DWH) crew was in the final stages of\r temporarily abandoning the well so that a production facility could return later to extract oil and gas. BP's\r temporary abandonment plan c called for removing the upper portion of the drilling mud in the well before\r installing a surface cement plug. d The decision proved fateful because both BP and Transocean personnel\r on the DWH rig had misinterpreted test results e concerning the cement integrity at the bottom of the well.\r This error led the personnel to believe that the hydrocarbon bearing zone at the bottom of the well had\r been sealed when it was not. Ultimately, the blowout preventer (BOP) was the only physical barrier that\r could have potentially contained well fluids, but only if the crew or emergency systems could have\r successfully engaged it. f As the events of April 20, 2010 indicate, the BOP did not se\n\nn, so not all BOPs are\r subject to the same miswiring mistake. Yet pipe buckling due to effective compression effects can happen\r at any well where large pressures inside the drillpipe can develop. Gap closure in BOP performance post-\r Macondo then will require all operators to assess BOP arrangements and well control procedures that can\r minimize the threat of pipe buckling due to effective compression in their wells.\r \r 5.5 Verification Activities-The Independent Competent Person\r The verification process provides additional confidence that the SCEs remain in compliance with the\r performance\n\nination.\r  During the examination of the BOP, the CSB participated as part of the technical working group (TWG), which\r  reviewed testing protocols and provided feedback during testing.\r b\r  During this phase of the testing, by Court order, DNV was to run the testing, produce the data, and disseminate the\r  results to the various parties. DNV and its subcontractors were not allowed to interpret the results, provide an\r  opinion on further testing, or write a report based on the results.\r c\r  A second solenoid, 3A in the yellow pod, was also found miswired similar to Y103. Since solenoid valve",
+  "source": {
+    "pdf": "CSB_exp/inputs/macondo_q7/source_pdfs/03_macondo_vol2.pdf",
+    "url": "https://www.csb.gov/assets/1/6/20140605_Macondo_Vol2_(0605v1).pdf?15265"
+  },
+  "selection": {
+    "policy": "lead_plus_technical_and_governance_windows_v1",
+    "lead": [
+      0,
+      900
+    ],
+    "technical_window": [
+      30,
+      39500,
+      42100
+    ],
+    "governance_window": [
+      16,
+      20000,
+      22600
+    ],
+    "boost_windows": [
+      [
+        "pipe buckling",
+        2,
+        186000,
+        186600
+      ],
+      [
+        "feedback",
+        1,
+        81250,
+        81850
+      ]
+    ],
+    "selected_chars": 7307,
+    "source_chars": 291946
+  }
+}

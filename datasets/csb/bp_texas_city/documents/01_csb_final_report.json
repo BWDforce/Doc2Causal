@@ -1,0 +1,43 @@
+{
+  "title": {
+    "eng": "BP Texas City CSB Final Investigation Report"
+  },
+  "summary": "U.S. C H E M I C AL S AF E T Y AN D H A Z AR D I N V E S T I G AT I O N B O AR D\r \r \r \r \r  INVESTIGATION REPORT\r \r  REFINERY EXPLOSION AND FIRE\r  (15 Killed, 180 Injured)\r \r \r \r \r KEY ISSUES: BP\r SAFETY CULTURE TEXAS CITY, TEXAS\r REGULATORY OVERSIGHT MARCH 23, 2005\r PROCESS SAFETY METRICS\r HUMAN FACTORS\r \r \r \r \r  REPORT NO. 2005-04-I-TX\r  MARCH 2007\r BP Texas City Final Investigation Report 3/20/2007\r BP Texas City Final Investigation Report 3/20/2007\r \r \r \r \r  Contents\r \r FIGURES AND TABLES ..........................................................................................................................10\r ACRONYMS AND ABBREVIATIONS ...................................................................................................13\r 1.0 EXECUTIVE SUMMARY ...........................................................................................................17\r 1.1 Incident s\n\n288\r BP Texas City Final Investigation Report 3/20/2007\r \r \r \r \r  APPENDIX K: Design of the AU2/ISOM/NDU Control Board\r \r The control board for the ISOM/NDU/AU2 complex (Figure K-1) consisted of eight computerized\r \r control board monitor screens, four of which could be subdivided into four smaller display windows, for a\r \r total of 20 screen windows. Additionally, four additional monitors (two on either side of the eight monitor\r \r screens) displayed the critical unit alarms.\r \r \r \r \r  Figure K- 1 The computerized control system for the AU2/ISOM/NDU complex\r \r \r \r Three of the smaller screen windows were reserved strictly for alarm data (one for each unit). Each was a\r \r historical (chronological) record of the alarms; the alarm data displayed on these three screens could also\r \r be sorted by alarm priority type (low, high, emergency/critical). Additionally, the board operator was\r \r \r \r  289\r BP Texas City Final Investigation Report 3/20/2007\r \r \r responsible for monitoring four more screens that provided critical alarm data (see numbered screens in\r \r Figure K-1). One alarm enunciator screen was specifically for the ISOM unit, one was for the NDU, and\r \r the two remaining were for the AU2 unit. Each alarm screen displayed a matrix of the critical alarms for\r \r its designated unit. If a critical alarm sounded, the color of the alarm changed and blinked to visually\r \r warn the board operator. All screens were operational at the time of the March 23, 2005, incident. Besides\r \r the three-quarter screen windows containing alarm information, what was actually viewed on each of the\r \r remaining 16 computerized control board monitor screens varied based on board operator's judgment.\r \r Each unit had several screen pages that depicted schematics of different portions of the unit, as well as an\r \r \"Overall\" screen page that would generally depict the whole unit system, but would lack the detail the\r \r other screen pages provided. The raffinate section, for example, had several screen pages that could be\r \r brought up to monitor different sections or equipment of the process unit. These screen pages were\r \r originally developed by the computerized control system provider and then modified based on\r \r engineering and operations personnel input.\r \r \r \r \r 290\r BP Texas City Final Investigation Report 3/20/2007\r \r \r \r \r  APPENDIX L: Staffing Concerns\r \r Texas City refinery operations personnel raised staffing concerns. A 1996 staffing assessment performed\r \r for all Texas City refinery process units used specific guidelines designed to evaluate minimum staffing\n\necommendations\r \r The CSB issued recommendations during the course of the investigation. This section provides a brief\r \r description; Appendix C provides the full text of each.\r \r \r 1.7.2.1 Safety Culture Recommendation\r \r On August 17, 2005, the CSB issued an urgent safety recommendation to the BP Group Executive Board\r \r of Directors that it convene an independent panel of experts to examine BP's corporate safety\r \r management systems, safety culture, and oversight of the North American refineries. BP accepted the\r \r recommendation and commissioned the BP U.S. Refineries Independent Safety Review Panel, chaired by\r \r former Secretary of State James Baker, III (\"Baker Panel\"). The scope of the Baker Panel's work did not\r \r include determining the root causes of the Texas City ISOM incident.\r \r \r \"The Report of the BP U.S. Refineries Independent Safety Review Panel\" was issued January 16, 2007.\r \r The Baker Panel Report found that \"significant process safety issues exist at all five U.S. refineries, not\r \r just Texas City,\" and that BP had not instilled \"a common unifying process safety culture among its U.S.\r \r refineries.\" The report found \"instances of a lack of operating discipline, toleration of serious deviations\r \r from safe operating practices, and [that an] apparent complacency toward serious process safety risk\r \r existed at each refinery.\" The Panel concluded that \"material deficiencies in process safety performance\r \r exist at BP's five U.S. refineries.\"\r \r \r \r  27\r BP Texas City Final Investigation Report 3/20/2007\r \r \r \r \r The Baker Panel Report stated that BP's corporate safety management system \"does not effectively\r \r measure and monitor process safety performance\" for its U.S. refineries. The report also found that BP's\r \r over-reliance on personal injury rates impaired its perception of process safety risks, and that BP's Board\r \r of Directors \"has not ensured, as a best practice, that BP's management has implemented an integrated,\r \r comprehensive, and effective process safety management system for BP's five US refineries.\" The\r \r report's 10 recommendations to BP addressed providing effective process safety leadership, developing\r \r process safety knowledge and expertise, strengthening management accountability, developing leading\r \r and lagging process safety performance indicators, and monitoring by the Board of Directors the\r \r implementation of the Baker Panel's recommendations.\r \r \r 1.7.2.2 Trailer Siting Recommendations\r \r On October 25, 2005, the CSB issued two urgent safety recommendations. The first called on the\r \r America\n\nhis immediate\r \r feedback. However, because repeating information increases the likelihood of comprehension, multiple\r \r methods of communication are essential in ensuring that accurate, unambiguous data has been transferred.\r \r \r Feedback is associated with more accurate information sharing, but is more time-intensive than other\r \r methods of communication; that is, it takes more time to verbally share information and allow for\r \r feedback from both parties than it does to pass a message through other channels, such as written. But\r \r written messages are especially necessary for critical uni\n\nthe alarm most likely was not repaired prior to the incident. Shop-testing and -inspection revealed\r \r that the internal components were worn, misaligned, and binding, which likely prevented the alarm from\r \r working during the March 23 incident.\r \r \r \r S.2.5 Blowdown Drum High Level Alarm LSH-5020\r Operating data recovered after the incident and operator statements revealed that the high level alarm for\r \r the relief system blowdown drum did not activate when the level in the blowdown drum reached the set-\r \r point. The CSB found the displacer float for the alarm full of fluid; shop inspectio",
+  "source": {
+    "pdf": "CSB_exp/inputs/bp_texas_city/source_pdfs/01_csb_final_report.pdf",
+    "url": "https://www.csb.gov/assets/1/20/CSBFinalReportBP.pdf?13841"
+  },
+  "selection": {
+    "policy": "lead_plus_technical_and_governance_windows_v1",
+    "lead": [
+      0,
+      900
+    ],
+    "technical_window": [
+      7,
+      553250,
+      555850
+    ],
+    "governance_window": [
+      17,
+      68500,
+      71100
+    ],
+    "boost_windows": [
+      [
+        "feedback",
+        3,
+        548500,
+        549100
+      ],
+      [
+        "likely",
+        2,
+        619750,
+        620350
+      ]
+    ],
+    "selected_chars": 7303,
+    "source_chars": 646624
+  }
+}

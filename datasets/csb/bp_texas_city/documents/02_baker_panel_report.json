@@ -1,0 +1,43 @@
+{
+  "title": {
+    "eng": "BP Independent Refineries Safety Review Panel (Baker Panel) Report"
+  },
+  "summary": "JANUARY 2007\r \r \r \r \r  THE REPORT OF\r THE BP U.S. REFINERIES INDEPENDENT SAFETY REVIEW PANEL\r  James A. Baker, III Nancy Leveson\r \r \r \r \r  Frank L. \"Skip\" Bowman Sharon Priest\r \r \r \r \r  Glenn Erwin Isadore \"Irv\" Rosenthal\r \r \r \r \r  Slade Gorton Paul V. Tebo\r \r \r \r \r  Dennis Hendershot Douglas A. Wiegmann\r \r \r \r \r  L. Duane Wilson\r \r \r \r \r From left to right: Glenn Erwin,\r Sharon Priest, Paul V. Tebo,\r James A. Baker, III,\r Isadore \"Irv\" Rosenthal,\r Frank L. \"Skip\" Bowman,\r Dennis Hendershot,\r Nancy Leveson, L. Duane Wilson.\r \r Not pictured: Slade Gorton and\r Douglas A. Wiegmann\r PANEL STATEMENT\r Process safety accidents can be prevented.\r On March 23, 2005, the BP Texas City refinery experienced a catastrophic process accident.\r It was one of the most serious U.S. workplace disasters of the past two decades, resulting\r in 15 deaths and more than 170 injuries.\r In the aftermath of the acc\n\nits\r work with a project on the development of process safety metrics.16\r \r \r Reactive monitoring: use of lagging indicators. When considering the measurement element of the continuous improvement cycle for\r process safety, it is critical to distinguish between reactive versus active measuring and monitoring. Reactive monitoring of process safety\r includes the identification, reporting, and investigation of process-related injuries, incidents, and property damage.17 Reactive monitoring\r allows an organization to identify and correct deficiencies in response to specific incidents or trends. Reactive monitoring uses lagging\r indicators to measure historical, after-the-fact performance.18 These indicators show when the desired safety outcome has not been achieved\r and the safety control system has failed to prevent an incident. Examples of lagging indicators include the number of unexpected\r loss-of-containment incidents and failures of safety critical instrumentation/alarms.19 Because of their nature, lagging indicators of process\r safety performance suffer from the disadvantage that they only suggest corrective actions after an accident.\r \r \r The refining industry commonly uses personal safety lagging indicators or injury rates. Largely derived from OSHA reporting, injury rates such\r as days away from work and recordable injury frequency have become established and generally accepted measures of personal safety\r performance. Companies collect and report these metrics at regular intervals. Additionally, many companies set goals based upon reducing\r lagging indicators such as recordable injury frequency. Although companies may set performance targets based upon reducing lagging\r indicators related to personal injury rates, the Panel believes (as BP aspires) that the ultimate goal for safety performance should be zero\r incidents.\r \r \r Although recognized and generally accepted lagging indicators exist in the United States for personal safety, there is no universally agreed\r upon lagging indicator for process safety. Because process safety accidents occur infrequently and are often unrelated to each other in their\r causal factors, past process safety accidents have limited value in predicting future process-related incidents. Consequently, for purposes of\r managing process risks, organizations should develop leading process safety performance indicators that, if monitored, can be used to avoid or\r prevent process incidents.\r \r \r Active monitoring: use of leading indicators. Active monitoring evaluates the present state of a facility through the routine and s\n\nrate Safety Culture C 129\r B. Process Safety Management Systems\r Safety culture, as discussed elsewhere in this report,1 plays an important role in process safety performance. A positive process safety culture is\r a necessary but not sufficient condition for effective process safety performance. Unless an organization also has a system-a \"network of\r interdependent components that work together to try to accomplish the aim of the system\"2-by which the organization's desire for effective\r process safety performance is translated into processes and procedures that can be managed, then the organization will not likely achieve or\r sustain a high level of process safety performance. As a result, if management has not implemented an effective process safety management\r system, an organization may have an overall positive process safety culture but still have relatively poor process safety performance. The\r literature3 suggests, and the Panel believes, that the underlying or root causes of the large majority of process accidents are deficiencies in the\r systems that a facility uses to prevent these process-related accidents.\r \r \r An effective process safety management system identifies, assesses, and prioritizes process hazards so that management can take\r appropriate measures to reduce the likelihood and/or severity of process-related incidents. The compliance guidelines to OSHA's process safety\r management standard describe process safety management as \"the proactive identification, evaluation and mitigation or prevention of\r chemical releases that could occur as a result of failures in process, procedures or equipment.\"4\r \r \r A management system has design, execution, and monitoring elements. Design elements lay out the structure and requirements for\r implementing process safety management activities. Execution elements describe the method and quality requirements for doing process\r safety work under the management system. Monitoring elements lay out the control system for ensuring that management system results meet\r the designed expectations. The failure to execute or monitor effectively a process safety management system, even if properly designed and\r even if an overall positive process safety culture exists, can result in poor process safety performance. Additionally, if the management system\r is to improve over time, the system should include a process for reviewing performance and ensuring the continued suitability, adequacy, and\r effectiveness of the system.5\r \r \r Process risk management involves the interaction of various systems operating within an\n\nmatter experts periodically updates\r BP's ETPs. To assist both ETP users and maintenance teams, BP has developed an ETP shared learning system to collect feedback and capture\r practical experiences from users. Shared learning system feedback provides input to those who update ETPs to identify areas for development\r of new ETPs.\r \r \r \r \r  BP's HSSE Management Framework and Process Safety Related Standards C 52\r Approximately 50 major categories of and more than 400 individual ETPs exist. The Panel has not reviewed all of the ETPs because most of them\r are not relevant to the Panel's charter. Tw\n\nta indicating the contrary.114\r \r \r Texas City. A third-party review of process safety issues at the Texas City refinery in 2006 also revealed deficiencies in the timely completion\r of corrective actions. For example, based upon a review of recommendations from four OSHA process safety management incident investigation\r reports from 2004 through 2006, the third-party auditor concluded that recommendations were not being resolved promptly. The auditor also\r observed that recommendations from PHAs were not always resolved in a timely manner. Eight of 29 operating units had open PHA safety action",
+  "source": {
+    "pdf": "CSB_exp/inputs/bp_texas_city/source_pdfs/02_baker_panel_report.pdf",
+    "url": "https://www.csb.gov/assets/1/20/Baker_panel_report1.pdf?13842"
+  },
+  "selection": {
+    "policy": "lead_plus_technical_and_governance_windows_v1",
+    "lead": [
+      0,
+      900
+    ],
+    "technical_window": [
+      15,
+      699000,
+      701600
+    ],
+    "governance_window": [
+      24,
+      514500,
+      517100
+    ],
+    "boost_windows": [
+      [
+        "feedback",
+        2,
+        267500,
+        268100
+      ],
+      [
+        "contrary",
+        1,
+        826000,
+        826600
+      ]
+    ],
+    "selected_chars": 7307,
+    "source_chars": 1145237
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "version": "CSB_exp_macondo_q7_corpus_v1",
+  "source": "U.S. Chemical Safety and Hazard Investigation Board public reports",
+  "selection_policy": "lead_plus_technical_and_governance_windows_v1",
+  "parameters": {
+    "lead_chars": 900,
+    "window_chars": 2600
+  },
+  "total_documents": 9,
+  "total_selected_chars": 64555,
+  "documents": [
+    {
+      "file": "01_macondo_overview.json",
+      "title": "CSB Macondo Investigation Overview",
+      "source_pdf": "01_macondo_overview.pdf",
+      "source_url": "https://www.csb.gov/assets/1/6/Overview_-_Final.pdf?15256",
+      "selected_chars": 6101,
+      "source_chars": 22354,
+      "technical_window": [
+        17,
+        13000,
+        15600
+      ],
+      "governance_window": [
+        11,
+        15500,
+        18100
+      ],
+      "boost_windows": []
+    },
+    {
+      "file": "02_macondo_vol1.json",
+      "title": "CSB Macondo Investigation Report Volume 1",
+      "source_pdf": "02_macondo_vol1.pdf",
+      "source_url": "https://www.csb.gov/assets/1/6/Vol_1_Final.pdf?15255",
+      "selected_chars": 7307,
+      "source_chars": 77175,
+      "technical_window": [
+        22,
+        52750,
+        55350
+      ],
+      "governance_window": [
+        13,
+        64250,
+        66850
+      ],
+      "boost_windows": [
+        [
+          "likely",
+          3,
+          59250,
+          59850
+        ],
+        [
+          "unless",
+          1,
+          44500,
+          45100
+        ]
+      ]
+    },
+    {
+      "file": "03_macondo_vol2.json",
+      "title": "CSB Macondo Investigation Report Volume 2: Well Control and Blowout Preventer",
+      "source_pdf": "03_macondo_vol2.pdf",
+      "source_url": "https://www.csb.gov/assets/1/6/20140605_Macondo_Vol2_(0605v1).pdf?15265",
+      "selected_chars": 7307,
+      "source_chars": 291946,
+      "technical_window": [
+        30,
+        39500,
+        42100
+      ],
+      "governance_window": [
+        16,
+        20000,
+        22600
+      ],
+      "boost_windows": [
+        [
+          "pipe buckling",
+          2,
+          186000,
+          186600
+        ],
+        [
+          "feedback",
+          1,
+          81250,
+          81850
+        ]
+      ]
+    },
+    {
+      "file": "04_macondo_vol3.json",
+      "title": "CSB Macondo Investigation Report Volume 3: Human Factors and Risk Management",
+      "source_pdf": "04_macondo_vol3.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/Macondo_Vol3_Final_20160527.pdf?15658",
+      "selected_chars": 7307,
+      "source_chars": 763124,
+      "technical_window": [
+        28,
+        38250,
+        40850
+      ],
+      "governance_window": [
+        18,
+        388500,
+        391100
+      ],
+      "boost_windows": [
+        [
+          "feedback",
+          1,
+          407750,
+          408350
+        ],
+        [
+          "loop",
+          1,
+          48000,
+          48600
+        ]
+      ]
+    },
+    {
+      "file": "05_macondo_vol4.json",
+      "title": "CSB Macondo Investigation Report Volume 4: Safety Management and Regulation",
+      "source_pdf": "05_macondo_vol4.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/Macondo_Vol4_Final_20160527.pdf?15659",
+      "selected_chars": 7308,
+      "source_chars": 431861,
+      "technical_window": [
+        18,
+        267500,
+        270100
+      ],
+      "governance_window": [
+        25,
+        286750,
+        289350
+      ],
+      "boost_windows": [
+        [
+          "feedback",
+          3,
+          43250,
+          43850
+        ],
+        [
+          "loop",
+          1,
+          401000,
+          401600
+        ]
+      ]
+    },
+    {
+      "file": "06_macondo_exec_summary.json",
+      "title": "CSB Macondo Executive Summary",
+      "source_pdf": "06_macondo_exec_summary.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/20160412_Macondo_Full_Exec_Summary.pdf?15671",
+      "selected_chars": 7306,
+      "source_chars": 60551,
+      "technical_window": [
+        22,
+        4250,
+        6850
+      ],
+      "governance_window": [
+        17,
+        39750,
+        42350
+      ],
+      "boost_windows": [
+        [
+          "likely",
+          1,
+          51750,
+          52350
+        ],
+        [
+          "unless",
+          1,
+          10000,
+          10600
+        ]
+      ]
+    },
+    {
+      "file": "07_macondo_public_meeting_2014.json",
+      "title": "CSB Macondo Public Meeting Transcript, June 5, 2014",
+      "source_pdf": "07_macondo_public_meeting_2014.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/0616CSB-Macondo.pdf?15272",
+      "selected_chars": 7307,
+      "source_chars": 232555,
+      "technical_window": [
+        18,
+        56000,
+        58600
+      ],
+      "governance_window": [
+        12,
+        80000,
+        82600
+      ],
+      "boost_windows": [
+        [
+          "pipe buckling",
+          2,
+          51500,
+          52100
+        ],
+        [
+          "feedback",
+          1,
+          182000,
+          182600
+        ]
+      ]
+    },
+    {
+      "file": "08_macondo_safety_indicators_2012.json",
+      "title": "CSB Safety Indicators Public Hearing Transcript, July 23-24, 2012",
+      "source_pdf": "08_macondo_safety_indicators_2012.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/CSB_20Public_20Hearing.pdf?14811",
+      "selected_chars": 7307,
+      "source_chars": 696920,
+      "technical_window": [
+        19,
+        575500,
+        578100
+      ],
+      "governance_window": [
+        18,
+        353250,
+        355850
+      ],
+      "boost_windows": [
+        [
+          "feedback",
+          2,
+          525000,
+          525600
+        ],
+        [
+          "loop",
+          1,
+          284500,
+          285100
+        ]
+      ]
+    },
+    {
+      "file": "09_macondo_monitoring.json",
+      "title": "The Failure of Monitoring Prior to Blowout, prepared for the CSB by Andrew Hopkins",
+      "source_pdf": "09_hopkins_monitoring.pdf",
+      "source_url": "https://www.csb.gov/assets/1/20/Hopkins_-_Failure_of_Monitoring_FINAL.pdf?15643",
+      "selected_chars": 7305,
+      "source_chars": 30800,
+      "technical_window": [
+        22,
+        22250,
+        24850
+      ],
+      "governance_window": [
+        11,
+        14250,
+        16850
+      ],
+      "boost_windows": [
+        [
+          "likely",
+          1,
+          3500,
+          4100
+        ],
+        [
+          "contrary",
+          1,
+          29500,
+          30100
+        ]
+      ]
+    }
+  ]
+}

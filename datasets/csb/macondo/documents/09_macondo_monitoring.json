@@ -1,0 +1,43 @@
+{
+  "title": {
+    "eng": "The Failure of Monitoring Prior to Blowout, prepared for the CSB by Andrew Hopkins"
+  },
+  "summary": "1\r Working paper: The failure of monitoring\r \r \r \r \r  THE FAILURE OF MONITORING\r  PRIOR TO BLOWOUT\r \r \r \r \r  A working paper prepared for the CSB\r \r  by Andrew Hopkins\r \r \r \r \r  February 23, 2011\r  2\r Working paper: The failure of monitoring\r \r \r Introduction\r \r The Macondo well accident happened because of the failure of several defences. One of\r those defences was a system designed to provide early warning of impending blowouts.\r The purpose of this paper is to examine how and why this early warning system failed.\r The argument will be that neither Transocean nor BP was serious about making it work.\r \r Drilling operations require a constant circulation of fluids into and out of the well.\r Normally these flows are in balance, and any imbalance means trouble. The Macondo\r well began \"flowing\" a little less than an hour before the blowout, meaning that oil and\r gas had begun entering the\n\ntest on the well\r which they declared a success, just as happened at Macondo. They then apparently\r stopped monitoring and were caught by surprise when mud overflowed onto the rig floor.\r Fortunately, they were able to shut in the well before an uncontrolled blowout or fire\r occurred31.\r \r After the 2009 incident Transocean created a powerpoint presentation warning that\r \"tested barriers can fail\" and noting that the \"risk perception of barrier failure was\r blinkered by the\" negative pressure test. It concluded that high vigilance is necessary\r when operating underbalanced with one barrier, exactly the situation at Macondo32.\r Transocean eventually issued another operations advisory to its North Sea fleet on April\r 14, six days before the Macondo incident. Among other things the advisory admonished:\r \r  \"do not be complacent because the reservoir has been isolated and tested. Remain\r focused on well control and good well control procedures\"33.\r \r Apparently neither the power point nor the advisory had been sent to the Deepwater\r Horizon. Indeed a Transocean executive with responsibility for the Deepwater Horizon\r was not even aware of the incident until some time after the Macondo event34.\r \r It is clear that Transocean had not done nearly enough to embed the lessons of either\r 2001 or 2009 in its organization. In particular, after the 2009 incident, it failed to ensure\r that drillers in its fleet were effectively monitoring wells in the final stages, and it failed\r even to ensure that information about this incident arrived on its rigs in the Gulf of\r Mexico. So it was that those responsible for Deepwater Horizon operations could\r continue to view monitoring as dispensable during the final riser displacement stage. The\r policy of issuing advisories is clearly vacuous. What is need is a commitment to\r enforcing those advisories. Transocean evidently had no such commitment.\r \r Inadequate technology\r \r One other factor contributed to the monitoring failure, namely, the very technology by\r which the monitoring was done. The Presidential Commission put it well35:\r 29\r  DWI Dec 9 am Caducci, p170,1\r 30\r  DWI Dec 9 pm Caducci, p76\r 31\r  Most of the information on this incident and the response to it comes from the Presidential Commission\r report, p 124\r 32\r  The exact meaning of the 2-physical-barrier policy is not discussed here.\r 33\r  DWI Dec 9 pm Caducci, p99\r 34\r  DWHI Aug24Winslow, p122\r  10\r Working paper: The failure of monitoring\r \r \r  In the future, the instrumentation and displays used for well monitoring must be\r  improved. There is no apparent reas\n\ns need to be able to\r take breaks of this nature and it is just a tragic irony that this break occurred at a time\r when telltale indications were emerging that something was amiss. It cannot be\r concluded however that had he been on station during this period he would have\r identified what was happening. A subsequent expert analysis of the flow and pressure\r data that were available to the mudlogger at the time concluded that these data did not\r unequivocally indicate that the well was flowing. Moreover, the analyst said that if he\r himself had been confronted with the data available at the time, he could not be sure that\r his own behavior would have been any different from that of mudlogger18.\r \r To recapitulate, during the 48 minute period before the blowout when the well was\r flowing, the pit level monitoring system and the Sperry Sun flow meter were effectively\r out of action for all but a couple of minutes. Activities on the rig had defeated the two\r most important monitoring systems available to the mudlogger. This is the principle\r reason the mud logger failed to detect that the well was flowing.\r \r Other simultaneous activity\r \r Earlier in the afternoon another activity took place on the rig which prevented the\r mudlogger from monitoring the flow out of the well. For nearly four hours, from 1.28pm\r \r 17\r  DWI, Dec 8 Robinson, p150, 285\r 18\r  DWI Dec7 pm Gisclair, p63,4\r  7\r Working paper: The failure of monitoring\r \r to 5.17 pm mud from the well was transferred directly over the side of the rig to a supply\r vessel, the Bankston, without passing through the active pit. Again this meant the\r mudlogger's capacity to monitor the well was severely limited. This was outside the\r critical 48 minute window when the well was flowing, so there is no suggestion here that\r had this transfer not been occurring the outcome would have been different. However it is\r symptomatic of the attitude of the rig staff. They clearly did not see a need to monitor the\r well carefully during these final stages and were happy to allow other activities to\r interfere with the capacity of the loggers to do their work.\r \r Interestingly the mudlogger on duty at this earlier time expressed concern about this at a\r start of shift meeting. Her concern was effectively dismissed. However she was told that\r she would be notified when mud transfer to the Bankston had been completed, so that she\r could resume her duties. She was never so notified.\r \r Despite the reservations of the mudloggers19 simultaneous activity of this nature appears\r to have been the norm. As one Transocean employe\n\nme rate as volume in the pit delivering fluid to the well decreases. If it increases at a\r faster rate, the well is likely to be flowing. There is even an alarm that can be set to\r indicate when volume changes in one pit are significantly different from volume changes\r in the other. This comparison of volume in with volume out is the most basic and also the\r most reliable indicator of whether a well is \"flowing\".\r \r A second type of instrument measures the rate of flow in the line coming out of the well.\r Transocean and Sperry Sun each had their own flow meters located at different points in\n\ne in these finals stages of\r drilling a well, but it did not enforce these advisories and the practice appeared to be\r completely contrary to these advisories. Likewise, although it had employed Sperry Sun\r to provide additional monitoring services, BP seemed unconcerned about whether the\r mudloggers were in a position to provide these services. Apart from the mudloggers\r themselves, no one seemed interested in monitoring the well in the final hours. People\r had been lulled into a false sense of security by the presumed success of both the cement\r job and the negative pressure test. All that r",
+  "source": {
+    "pdf": "CSB_exp/inputs/macondo_q7/source_pdfs/09_hopkins_monitoring.pdf",
+    "url": "https://www.csb.gov/assets/1/20/Hopkins_-_Failure_of_Monitoring_FINAL.pdf?15643"
+  },
+  "selection": {
+    "policy": "lead_plus_technical_and_governance_windows_v1",
+    "lead": [
+      0,
+      900
+    ],
+    "technical_window": [
+      22,
+      22250,
+      24850
+    ],
+    "governance_window": [
+      11,
+      14250,
+      16850
+    ],
+    "boost_windows": [
+      [
+        "likely",
+        1,
+        3500,
+        4100
+      ],
+      [
+        "contrary",
+        1,
+        29500,
+        30100
+      ]
+    ],
+    "selected_chars": 7305,
+    "source_chars": 30800
+  }
+}
