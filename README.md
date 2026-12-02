@@ -31,7 +31,7 @@ Doc2Causal converts a collection of engineering documents into an evidence-beari
 |   |-- tools/        Consumer, replay, validation, and analysis tools
 |   |-- config.json   Default API/model configuration
 |   `-- pyproject.toml
-|-- vendor/           LangExtract runtime compatibility stack
+|-- datasets/         Experiment documents and source PDFs\n|-- vendor/           LangExtract runtime compatibility stack
 |-- CITATION.cff
 |-- LICENSE
 |-- NOTICE.md
@@ -40,6 +40,22 @@ Doc2Causal converts a collection of engineering documents into an evidence-beari
 `-- requirements.txt
 ```
 
+## Bundled experiment documents
+
+The exact document sets used in the experiments are included under `datasets/`:
+
+| Group | Input | Purpose |
+|---|---|---|
+| water | `datasets/controlled/water/documents/` | gold-by-construction controlled corpus |
+| win95pts | `datasets/controlled/win95pts/documents/` | gold-by-construction controlled corpus |
+| bp_texas_city | `datasets/csb/bp_texas_city/documents/` | real CSB report group |
+| dust | `datasets/csb/dust/documents/` | real CSB report group |
+| hotwork | `datasets/csb/hotwork/documents/` | real CSB report group and case study |
+| macondo | `datasets/csb/macondo/documents/` | real CSB report group |
+| reactive | `datasets/csb/reactive/documents/` | real CSB report group |
+| west_fertilizer | `datasets/csb/west_fertilizer/documents/` | real CSB report group |
+
+Each controlled corpus provides five JSON documents and a `gold_manifest.json`. Each CSB group provides the extracted JSON documents plus its original public CSB PDFs under `source_pdfs/`; the extraction command consumes `documents/*.json`, not the PDFs directly. See `datasets/README.md` and `datasets/manifest.json` for the complete inventory and usage commands.
 ## Requirements
 
 - Git

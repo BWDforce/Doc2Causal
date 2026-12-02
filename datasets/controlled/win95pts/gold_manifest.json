@@ -1,0 +1,5938 @@
+{
+  "dag": "win95pts",
+  "seed": 1,
+  "n_docs": 5,
+  "temperature": 0.8,
+  "model": "deepseek-v4-pro",
+  "base_url": "https://api.deepseek.com",
+  "input_dir": "data\\Test-text\\input\\goldgen_gen5\\win95pts",
+  "generator_version": "gen2",
+  "alias_mode": "dict",
+  "context_window": 131072,
+  "max_words": null,
+  "variant_level": 2,
+  "spurious_policy": "contradiction bait: reversed-direction claims of true gold edges, planted in a later document so cross-document conflict arbitration can resolve them (majority vote, earliest tie-break)",
+  "theme": {
+    "id": "win95pts",
+    "label": "printer hardware/software troubleshooting",
+    "extract_theme": "printer hardware and software troubleshooting"
+  },
+  "gold_nodes": [
+    "AppOK",
+    "DataFile",
+    "AppData",
+    "DskLocal",
+    "PrtSpool",
+    "PrtOn",
+    "PrtPaper",
+    "NetPrint",
+    "PrtDriver",
+    "PrtThread",
+    "EMFOK",
+    "GDIIN",
+    "DrvSet",
+    "DrvOK",
+    "GDIOUT",
+    "PrtSel",
+    "PrtDataOut",
+    "PrtPath",
+    "NtwrkCnfg",
+    "PTROFFLINE",
+    "NetOK",
+    "PrtCbl",
+    "PrtPort",
+    "CblPrtHrdwrOK",
+    "LclOK",
+    "DSApplctn",
+    "PrtMpTPth",
+    "DS_NTOK",
+    "DS_LCLOK",
+    "PC2PRT",
+    "PrtMem",
+    "PrtTimeOut",
+    "FllCrrptdBffr",
+    "TnrSpply",
+    "PrtData",
+    "Problem1",
+    "AppDtGnTm",
+    "PrntPrcssTm",
+    "DeskPrntSpd",
+    "PgOrnttnOK",
+    "PrntngArOK",
+    "ScrnFntNtPrntrFnt",
+    "CmpltPgPrntd",
+    "GrphcsRltdDrvrSttngs",
+    "EPSGrphc",
+    "NnPSGrphc",
+    "PrtPScript",
+    "PSGRAPHIC",
+    "Problem4",
+    "TrTypFnts",
+    "FntInstlltn",
+    "PrntrAccptsTrtyp",
+    "TTOK",
+    "NnTTOK",
+    "Problem5",
+    "LclGrbld",
+    "NtGrbld",
+    "GrbldOtpt",
+    "HrglssDrtnAftrPrnt",
+    "REPEAT",
+    "AvlblVrtlMmry",
+    "PSERRMEM",
+    "TstpsTxt",
+    "GrbldPS",
+    "IncmpltPS",
+    "PrtFile",
+    "PrtIcon",
+    "Problem6",
+    "Problem3",
+    "PrtQueue",
+    "NtSpd",
+    "Problem2",
+    "PrtStatPaper",
+    "PrtStatToner",
+    "PrtStatMem",
+    "PrtStatOff"
+  ],
+  "gold_edges": [
+    [
+      "AppOK",
+      "AppData"
+    ],
+    [
+      "DataFile",
+      "AppData"
+    ],
+    [
+      "AppData",
+      "EMFOK"
+    ],
+    [
+      "DskLocal",
+      "EMFOK"
+    ],
+    [
+      "PrtThread",
+      "EMFOK"
+    ],
+    [
+      "AppData",
+      "GDIIN"
+    ],
+    [
+      "PrtSpool",
+      "GDIIN"
+    ],
+    [
+      "EMFOK",
+      "GDIIN"
+    ],
+    [
+      "PrtDriver",
+      "GDIOUT"
+    ],
+    [
+      "GDIIN",
+      "GDIOUT"
+    ],
+    [
+      "DrvSet",
+      "GDIOUT"
+    ],
+    [
+      "DrvOK",
+      "GDIOUT"
+    ],
+    [
+      "GDIOUT",
+      "PrtDataOut"
+    ],
+    [
+      "PrtSel",
+      "PrtDataOut"
+    ],
+    [
+      "PrtPath",
+      "NetOK"
+    ],
+    [
+      "NtwrkCnfg",
+      "NetOK"
+    ],
+    [
+      "PTROFFLINE",
+      "NetOK"
+    ],
+    [
+      "PrtCbl",
+      "LclOK"
+    ],
+    [
+      "PrtPort",
+      "LclOK"
+    ],
+    [
+      "CblPrtHrdwrOK",
+      "LclOK"
+    ],
+    [
+      "AppData",
+      "DS_NTOK"
+    ],
+    [
+      "PrtPath",
+      "DS_NTOK"
+    ],
+    [
+      "PrtMpTPth",
+      "DS_NTOK"
+    ],
+    [
+      "NtwrkCnfg",
+      "DS_NTOK"
+    ],
+    [
+      "PTROFFLINE",
+      "DS_NTOK"
+    ],
+    [
+      "AppData",
+      "DS_LCLOK"
+    ],
+    [
+      "PrtCbl",
+      "DS_LCLOK"
+    ],
+    [
+      "PrtPort",
+      "DS_LCLOK"
+    ],
+    [
+      "CblPrtHrdwrOK",
+      "DS_LCLOK"
+    ],
+    [
+      "NetPrint",
+      "PC2PRT"
+    ],
+    [
+      "PrtDataOut",
+      "PC2PRT"
+    ],
+    [
+      "NetOK",
+      "PC2PRT"
+    ],
+    [
+      "LclOK",
+      "PC2PRT"
+    ],
+    [
+      "DSApplctn",
+      "PC2PRT"
+    ],
+    [
+      "DS_NTOK",
+      "PC2PRT"
+    ],
+    [
+      "DS_LCLOK",
+      "PC2PRT"
+    ],
+    [
+      "PrtOn",
+      "PrtData"
+    ],
+    [
+      "PrtPaper",
+      "PrtData"
+    ],
+    [
+      "PC2PRT",
+      "PrtData"
+    ],
+    [
+      "PrtMem",
+      "PrtData"
+    ],
+    [
+      "PrtTimeOut",
+      "PrtData"
+    ],
+    [
+      "FllCrrptdBffr",
+      "PrtData"
+    ],
+    [
+      "TnrSpply",
+      "PrtData"
+    ],
+    [
+      "PrtData",
+      "Problem1"
+    ],
+    [
+      "PrtSpool",
+      "AppDtGnTm"
+    ],
+    [
+      "PrtSpool",
+      "PrntPrcssTm"
+    ],
+    [
+      "PrtMem",
+      "DeskPrntSpd"
+    ],
+    [
+      "AppDtGnTm",
+      "DeskPrntSpd"
+    ],
+    [
+      "PrntPrcssTm",
+      "DeskPrntSpd"
+    ],
+    [
+      "PrtMem",
+      "CmpltPgPrntd"
+    ],
+    [
+      "PgOrnttnOK",
+      "CmpltPgPrntd"
+    ],
+    [
+      "PrntngArOK",
+      "CmpltPgPrntd"
+    ],
+    [
+      "PrtMem",
+      "NnPSGrphc"
+    ],
+    [
+      "GrphcsRltdDrvrSttngs",
+      "NnPSGrphc"
+    ],
+    [
+      "EPSGrphc",
+      "NnPSGrphc"
+    ],
+    [
+      "PrtMem",
+      "PSGRAPHIC"
+    ],
+    [
+      "GrphcsRltdDrvrSttngs",
+      "PSGRAPHIC"
+    ],
+    [
+      "EPSGrphc",
+      "PSGRAPHIC"
+    ],
+    [
+      "NnPSGrphc",
+      "Problem4"
+    ],
+    [
+      "PrtPScript",
+      "Problem4"
+    ],
+    [
+      "PSGRAPHIC",
+      "Problem4"
+    ],
+    [
+      "PrtMem",
+      "TTOK"
+    ],
+    [
+      "FntInstlltn",
+      "TTOK"
+    ],
+    [
+      "PrntrAccptsTrtyp",
+      "TTOK"
+    ],
+    [
+      "PrtMem",
+      "NnTTOK"
+    ],
+    [
+      "ScrnFntNtPrntrFnt",
+      "NnTTOK"
+    ],
+    [
+      "FntInstlltn",
+      "NnTTOK"
+    ],
+    [
+      "TrTypFnts",
+      "Problem5"
+    ],
+    [
+      "TTOK",
+      "Problem5"
+    ],
+    [
+      "NnTTOK",
+      "Problem5"
+    ],
+    [
+      "AppData",
+      "LclGrbld"
+    ],
+    [
+      "PrtDriver",
+      "LclGrbld"
+    ],
+    [
+      "PrtMem",
+      "LclGrbld"
+    ],
+    [
+      "CblPrtHrdwrOK",
+      "LclGrbld"
+    ],
+    [
+      "AppData",
+      "NtGrbld"
+    ],
+    [
+      "PrtDriver",
+      "NtGrbld"
+    ],
+    [
+      "PrtMem",
+      "NtGrbld"
+    ],
+    [
+      "NtwrkCnfg",
+      "NtGrbld"
+    ],
+    [
+      "NetPrint",
+      "GrbldOtpt"
+    ],
+    [
+      "LclGrbld",
+      "GrbldOtpt"
+    ],
+    [
+      "NtGrbld",
+      "GrbldOtpt"
+    ],
+    [
+      "AppDtGnTm",
+      "HrglssDrtnAftrPrnt"
+    ],
+    [
+      "CblPrtHrdwrOK",
+      "REPEAT"
+    ],
+    [
+      "NtwrkCnfg",
+      "REPEAT"
+    ],
+    [
+      "PrtPScript",
+      "AvlblVrtlMmry"
+    ],
+    [
+      "PrtPScript",
+      "PSERRMEM"
+    ],
+    [
+      "AvlblVrtlMmry",
+      "PSERRMEM"
+    ],
+    [
+      "PrtPScript",
+      "TstpsTxt"
+    ],
+    [
+      "AvlblVrtlMmry",
+      "TstpsTxt"
+    ],
+    [
+      "GrbldOtpt",
+      "GrbldPS"
+    ],
+    [
+      "AvlblVrtlMmry",
+      "GrbldPS"
+    ],
+    [
+      "CmpltPgPrntd",
+      "IncmpltPS"
+    ],
+    [
+      "AvlblVrtlMmry",
+      "IncmpltPS"
+    ],
+    [
+      "PrtDataOut",
+      "PrtFile"
+    ],
+    [
+      "NtwrkCnfg",
+      "PrtIcon"
+    ],
+    [
+      "PTROFFLINE",
+      "PrtIcon"
+    ],
+    [
+      "GrbldOtpt",
+      "Problem6"
+    ],
+    [
+      "PrtPScript",
+      "Problem6"
+    ],
+    [
+      "GrbldPS",
+      "Problem6"
+    ],
+    [
+      "CmpltPgPrntd",
+      "Problem3"
+    ],
+    [
+      "PrtPScript",
+      "Problem3"
+    ],
+    [
+      "IncmpltPS",
+      "Problem3"
+    ],
+    [
+      "DeskPrntSpd",
+      "NtSpd"
+    ],
+    [
+      "NtwrkCnfg",
+      "NtSpd"
+    ],
+    [
+      "PrtQueue",
+      "NtSpd"
+    ],
+    [
+      "NetPrint",
+      "Problem2"
+    ],
+    [
+      "DeskPrntSpd",
+      "Problem2"
+    ],
+    [
+      "NtSpd",
+      "Problem2"
+    ],
+    [
+      "PrtPaper",
+      "PrtStatPaper"
+    ],
+    [
+      "TnrSpply",
+      "PrtStatToner"
+    ],
+    [
+      "PrtMem",
+      "PrtStatMem"
+    ],
+    [
+      "PrtOn",
+      "PrtStatOff"
+    ]
+  ],
+  "chains": [
+    {
+      "id": 0,
+      "path": [
+        "AppOK",
+        "AppData",
+        "EMFOK",
+        "GDIIN",
+        "GDIOUT",
+        "PrtDataOut",
+        "PC2PRT",
+        "PrtData",
+        "Problem1"
+      ],
+      "edges": [
+        [
+          "AppOK",
+          "AppData"
+        ],
+        [
+          "AppData",
+          "EMFOK"
+        ],
+        [
+          "EMFOK",
+          "GDIIN"
+        ],
+        [
+          "GDIIN",
+          "GDIOUT"
+        ],
+        [
+          "GDIOUT",
+          "PrtDataOut"
+        ],
+        [
+          "PrtDataOut",
+          "PC2PRT"
+        ],
+        [
+          "PC2PRT",
+          "PrtData"
+        ],
+        [
+          "PrtData",
+          "Problem1"
+        ]
+      ]
+    },
+    {
+      "id": 1,
+      "path": [
+        "DataFile",
+        "AppData",
+        "NtGrbld",
+        "GrbldOtpt",
+        "GrbldPS",
+        "Problem6"
+      ],
+      "edges": [
+        [
+          "DataFile",
+          "AppData"
+        ],
+        [
+          "AppData",
+          "NtGrbld"
+        ],
+        [
+          "NtGrbld",
+          "GrbldOtpt"
+        ],
+        [
+          "GrbldOtpt",
+          "GrbldPS"
+        ],
+        [
+          "GrbldPS",
+          "Problem6"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "path": [
+        "PrtSpool",
+        "PrntPrcssTm",
+        "DeskPrntSpd",
+        "NtSpd",
+        "Problem2"
+      ],
+      "edges": [
+        [
+          "PrtSpool",
+          "PrntPrcssTm"
+        ],
+        [
+          "PrntPrcssTm",
+          "DeskPrntSpd"
+        ],
+        [
+          "DeskPrntSpd",
+          "NtSpd"
+        ],
+        [
+          "NtSpd",
+          "Problem2"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "path": [
+        "AppData",
+        "LclGrbld",
+        "GrbldOtpt",
+        "Problem6"
+      ],
+      "edges": [
+        [
+          "AppData",
+          "LclGrbld"
+        ],
+        [
+          "LclGrbld",
+          "GrbldOtpt"
+        ],
+        [
+          "GrbldOtpt",
+          "Problem6"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "path": [
+        "PrtMem",
+        "CmpltPgPrntd",
+        "IncmpltPS",
+        "Problem3"
+      ],
+      "edges": [
+        [
+          "PrtMem",
+          "CmpltPgPrntd"
+        ],
+        [
+          "CmpltPgPrntd",
+          "IncmpltPS"
+        ],
+        [
+          "IncmpltPS",
+          "Problem3"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "path": [
+        "PrtSpool",
+        "AppDtGnTm",
+        "DeskPrntSpd",
+        "Problem2"
+      ],
+      "edges": [
+        [
+          "PrtSpool",
+          "AppDtGnTm"
+        ],
+        [
+          "AppDtGnTm",
+          "DeskPrntSpd"
+        ],
+        [
+          "DeskPrntSpd",
+          "Problem2"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "path": [
+        "PrtPath",
+        "NetOK",
+        "PC2PRT"
+      ],
+      "edges": [
+        [
+          "PrtPath",
+          "NetOK"
+        ],
+        [
+          "NetOK",
+          "PC2PRT"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "path": [
+        "PrtCbl",
+        "LclOK",
+        "PC2PRT"
+      ],
+      "edges": [
+        [
+          "PrtCbl",
+          "LclOK"
+        ],
+        [
+          "LclOK",
+          "PC2PRT"
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "path": [
+        "AppData",
+        "DS_LCLOK",
+        "PC2PRT"
+      ],
+      "edges": [
+        [
+          "AppData",
+          "DS_LCLOK"
+        ],
+        [
+          "DS_LCLOK",
+          "PC2PRT"
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "path": [
+        "AppData",
+        "DS_NTOK",
+        "PC2PRT"
+      ],
+      "edges": [
+        [
+          "AppData",
+          "DS_NTOK"
+        ],
+        [
+          "DS_NTOK",
+          "PC2PRT"
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "path": [
+        "PrtMem",
+        "NnPSGrphc",
+        "Problem4"
+      ],
+      "edges": [
+        [
+          "PrtMem",
+          "NnPSGrphc"
+        ],
+        [
+          "NnPSGrphc",
+          "Problem4"
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "path": [
+        "PrtMem",
+        "PSGRAPHIC",
+        "Problem4"
+      ],
+      "edges": [
+        [
+          "PrtMem",
+          "PSGRAPHIC"
+        ],
+        [
+          "PSGRAPHIC",
+          "Problem4"
+        ]
+      ]
+    },
+    {
+      "id": 12,
+      "path": [
+        "PrtMem",
+        "NnTTOK",
+        "Problem5"
+      ],
+      "edges": [
+        [
+          "PrtMem",
+          "NnTTOK"
+        ],
+        [
+          "NnTTOK",
+          "Problem5"
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "path": [
+        "PrtMem",
+        "TTOK",
+        "Problem5"
+      ],
+      "edges": [
+        [
+          "PrtMem",
+          "TTOK"
+        ],
+        [
+          "TTOK",
+          "Problem5"
+        ]
+      ]
+    },
+    {
+      "id": 14,
+      "path": [
+        "PrtPScript",
+        "AvlblVrtlMmry",
+        "PSERRMEM"
+      ],
+      "edges": [
+        [
+          "PrtPScript",
+          "AvlblVrtlMmry"
+        ],
+        [
+          "AvlblVrtlMmry",
+          "PSERRMEM"
+        ]
+      ]
+    },
+    {
+      "id": 15,
+      "path": [
+        "PrtSel",
+        "PrtDataOut",
+        "PrtFile"
+      ],
+      "edges": [
+        [
+          "PrtSel",
+          "PrtDataOut"
+        ],
+        [
+          "PrtDataOut",
+          "PrtFile"
+        ]
+      ]
+    },
+    {
+      "id": 16,
+      "path": [
+        "PgOrnttnOK",
+        "CmpltPgPrntd",
+        "Problem3"
+      ],
+      "edges": [
+        [
+          "PgOrnttnOK",
+          "CmpltPgPrntd"
+        ],
+        [
+          "CmpltPgPrntd",
+          "Problem3"
+        ]
+      ]
+    },
+    {
+      "id": 17,
+      "path": [
+        "DskLocal",
+        "EMFOK"
+      ],
+      "edges": [
+        [
+          "DskLocal",
+          "EMFOK"
+        ]
+      ]
+    },
+    {
+      "id": 18,
+      "path": [
+        "PrtThread",
+        "EMFOK"
+      ],
+      "edges": [
+        [
+          "PrtThread",
+          "EMFOK"
+        ]
+      ]
+    },
+    {
+      "id": 19,
+      "path": [
+        "AppData",
+        "GDIIN"
+      ],
+      "edges": [
+        [
+          "AppData",
+          "GDIIN"
+        ]
+      ]
+    },
+    {
+      "id": 20,
+      "path": [
+        "PrtSpool",
+        "GDIIN"
+      ],
+      "edges": [
+        [
+          "PrtSpool",
+          "GDIIN"
+        ]
+      ]
+    },
+    {
+      "id": 21,
+      "path": [
+        "PrtDriver",
+        "GDIOUT"
+      ],
+      "edges": [
+        [
+          "PrtDriver",
+          "GDIOUT"
+        ]
+      ]
+    },
+    {
+      "id": 22,
+      "path": [
+        "DrvSet",
+        "GDIOUT"
+      ],
+      "edges": [
+        [
+          "DrvSet",
+          "GDIOUT"
+        ]
+      ]
+    },
+    {
+      "id": 23,
+      "path": [
+        "DrvOK",
+        "GDIOUT"
+      ],
+      "edges": [
+        [
+          "DrvOK",
+          "GDIOUT"
+        ]
+      ]
+    },
+    {
+      "id": 24,
+      "path": [
+        "NtwrkCnfg",
+        "NetOK"
+      ],
+      "edges": [
+        [
+          "NtwrkCnfg",
+          "NetOK"
+        ]
+      ]
+    },
+    {
+      "id": 25,
+      "path": [
+        "PTROFFLINE",
+        "NetOK"
+      ],
+      "edges": [
+        [
+          "PTROFFLINE",
+          "NetOK"
+        ]
+      ]
+    },
+    {
+      "id": 26,
+      "path": [
+        "PrtPort",
+        "LclOK"
+      ],
+      "edges": [
+        [
+          "PrtPort",
+          "LclOK"
+        ]
+      ]
+    },
+    {
+      "id": 27,
+      "path": [
+        "CblPrtHrdwrOK",
+        "LclOK"
+      ],
+      "edges": [
+        [
+          "CblPrtHrdwrOK",
+          "LclOK"
+        ]
+      ]
+    },
+    {
+      "id": 28,
+      "path": [
+        "PrtPath",
+        "DS_NTOK"
+      ],
+      "edges": [
+        [
+          "PrtPath",
+          "DS_NTOK"
+        ]
+      ]
+    },
+    {
+      "id": 29,
+      "path": [
+        "NtwrkCnfg",
+        "DS_NTOK"
+      ],
+      "edges": [
+        [
+          "NtwrkCnfg",
+          "DS_NTOK"
+        ]
+      ]
+    },
+    {
+      "id": 30,
+      "path": [
+        "PTROFFLINE",
+        "DS_NTOK"
+      ],
+      "edges": [
+        [
+          "PTROFFLINE",
+          "DS_NTOK"
+        ]
+      ]
+    },
+    {
+      "id": 31,
+      "path": [
+        "PrtMpTPth",
+        "DS_NTOK"
+      ],
+      "edges": [
+        [
+          "PrtMpTPth",
+          "DS_NTOK"
+        ]
+      ]
+    },
+    {
+      "id": 32,
+      "path": [
+        "PrtCbl",
+        "DS_LCLOK"
+      ],
+      "edges": [
+        [
+          "PrtCbl",
+          "DS_LCLOK"
+        ]
+      ]
+    },
+    {
+      "id": 33,
+      "path": [
+        "PrtPort",
+        "DS_LCLOK"
+      ],
+      "edges": [
+        [
+          "PrtPort",
+          "DS_LCLOK"
+        ]
+      ]
+    },
+    {
+      "id": 34,
+      "path": [
+        "CblPrtHrdwrOK",
+        "DS_LCLOK"
+      ],
+      "edges": [
+        [
+          "CblPrtHrdwrOK",
+          "DS_LCLOK"
+        ]
+      ]
+    },
+    {
+      "id": 35,
+      "path": [
+        "NetPrint",
+        "PC2PRT"
+      ],
+      "edges": [
+        [
+          "NetPrint",
+          "PC2PRT"
+        ]
+      ]
+    },
+    {
+      "id": 36,
+      "path": [
+        "DSApplctn",
+        "PC2PRT"
+      ],
+      "edges": [
+        [
+          "DSApplctn",
+          "PC2PRT"
+        ]
+      ]
+    },
+    {
+      "id": 37,
+      "path": [
+        "PrtOn",
+        "PrtData"
+      ],
+      "edges": [
+        [
+          "PrtOn",
+          "PrtData"
+        ]
+      ]
+    },
+    {
+      "id": 38,
+      "path": [
+        "PrtPaper",
+        "PrtData"
+      ],
+      "edges": [
+        [
+          "PrtPaper",
+          "PrtData"
+        ]
+      ]
+    },
+    {
+      "id": 39,
+      "path": [
+        "PrtMem",
+        "PrtData"
+      ],
+      "edges": [
+        [
+          "PrtMem",
+          "PrtData"
+        ]
+      ]
+    },
+    {
+      "id": 40,
+      "path": [
+        "PrtTimeOut",
+        "PrtData"
+      ],
+      "edges": [
+        [
+          "PrtTimeOut",
+          "PrtData"
+        ]
+      ]
+    },
+    {
+      "id": 41,
+      "path": [
+        "FllCrrptdBffr",
+        "PrtData"
+      ],
+      "edges": [
+        [
+          "FllCrrptdBffr",
+          "PrtData"
+        ]
+      ]
+    },
+    {
+      "id": 42,
+      "path": [
+        "TnrSpply",
+        "PrtData"
+      ],
+      "edges": [
+        [
+          "TnrSpply",
+          "PrtData"
+        ]
+      ]
+    },
+    {
+      "id": 43,
+      "path": [
+        "PrtMem",
+        "DeskPrntSpd"
+      ],
+      "edges": [
+        [
+          "PrtMem",
+          "DeskPrntSpd"
+        ]
+      ]
+    },
+    {
+      "id": 44,
+      "path": [
+        "PrntngArOK",
+        "CmpltPgPrntd"
+      ],
+      "edges": [
+        [
+          "PrntngArOK",
+          "CmpltPgPrntd"
+        ]
+      ]
+    },
+    {
+      "id": 45,
+      "path": [
+        "GrphcsRltdDrvrSttngs",
+        "NnPSGrphc"
+      ],
+      "edges": [
+        [
+          "GrphcsRltdDrvrSttngs",
+          "NnPSGrphc"
+        ]
+      ]
+    },
+    {
+      "id": 46,
+      "path": [
+        "EPSGrphc",
+        "NnPSGrphc"
+      ],
+      "edges": [
+        [
+          "EPSGrphc",
+          "NnPSGrphc"
+        ]
+      ]
+    },
+    {
+      "id": 47,
+      "path": [
+        "GrphcsRltdDrvrSttngs",
+        "PSGRAPHIC"
+      ],
+      "edges": [
+        [
+          "GrphcsRltdDrvrSttngs",
+          "PSGRAPHIC"
+        ]
+      ]
+    },
+    {
+      "id": 48,
+      "path": [
+        "EPSGrphc",
+        "PSGRAPHIC"
+      ],
+      "edges": [
+        [
+          "EPSGrphc",
+          "PSGRAPHIC"
+        ]
+      ]
+    },
+    {
+      "id": 49,
+      "path": [
+        "PrtPScript",
+        "Problem4"
+      ],
+      "edges": [
+        [
+          "PrtPScript",
+          "Problem4"
+        ]
+      ]
+    },
+    {
+      "id": 50,
+      "path": [
+        "FntInstlltn",
+        "TTOK"
+      ],
+      "edges": [
+        [
+          "FntInstlltn",
+          "TTOK"
+        ]
+      ]
+    },
+    {
+      "id": 51,
+      "path": [
+        "PrntrAccptsTrtyp",
+        "TTOK"
+      ],
+      "edges": [
+        [
+          "PrntrAccptsTrtyp",
+          "TTOK"
+        ]
+      ]
+    },
+    {
+      "id": 52,
+      "path": [
+        "ScrnFntNtPrntrFnt",
+        "NnTTOK"
+      ],
+      "edges": [
+        [
+          "ScrnFntNtPrntrFnt",
+          "NnTTOK"
+        ]
+      ]
+    },
+    {
+      "id": 53,
+      "path": [
+        "FntInstlltn",
+        "NnTTOK"
+      ],
+      "edges": [
+        [
+          "FntInstlltn",
+          "NnTTOK"
+        ]
+      ]
+    },
+    {
+      "id": 54,
+      "path": [
+        "TrTypFnts",
+        "Problem5"
+      ],
+      "edges": [
+        [
+          "TrTypFnts",
+          "Problem5"
+        ]
+      ]
+    },
+    {
+      "id": 55,
+      "path": [
+        "PrtDriver",
+        "LclGrbld"
+      ],
+      "edges": [
+        [
+          "PrtDriver",
+          "LclGrbld"
+        ]
+      ]
+    },
+    {
+      "id": 56,
+      "path": [
+        "CblPrtHrdwrOK",
+        "LclGrbld"
+      ],
+      "edges": [
+        [
+          "CblPrtHrdwrOK",
+          "LclGrbld"
+        ]
+      ]
+    },
+    {
+      "id": 57,
+      "path": [
+        "PrtMem",
+        "LclGrbld"
+      ],
+      "edges": [
+        [
+          "PrtMem",
+          "LclGrbld"
+        ]
+      ]
+    },
+    {
+      "id": 58,
+      "path": [
+        "PrtDriver",
+        "NtGrbld"
+      ],
+      "edges": [
+        [
+          "PrtDriver",
+          "NtGrbld"
+        ]
+      ]
+    },
+    {
+      "id": 59,
+      "path": [
+        "NtwrkCnfg",
+        "NtGrbld"
+      ],
+      "edges": [
+        [
+          "NtwrkCnfg",
+          "NtGrbld"
+        ]
+      ]
+    },
+    {
+      "id": 60,
+      "path": [
+        "PrtMem",
+        "NtGrbld"
+      ],
+      "edges": [
+        [
+          "PrtMem",
+          "NtGrbld"
+        ]
+      ]
+    },
+    {
+      "id": 61,
+      "path": [
+        "NetPrint",
+        "GrbldOtpt"
+      ],
+      "edges": [
+        [
+          "NetPrint",
+          "GrbldOtpt"
+        ]
+      ]
+    },
+    {
+      "id": 62,
+      "path": [
+        "AppDtGnTm",
+        "HrglssDrtnAftrPrnt"
+      ],
+      "edges": [
+        [
+          "AppDtGnTm",
+          "HrglssDrtnAftrPrnt"
+        ]
+      ]
+    },
+    {
+      "id": 63,
+      "path": [
+        "NtwrkCnfg",
+        "REPEAT"
+      ],
+      "edges": [
+        [
+          "NtwrkCnfg",
+          "REPEAT"
+        ]
+      ]
+    },
+    {
+      "id": 64,
+      "path": [
+        "CblPrtHrdwrOK",
+        "REPEAT"
+      ],
+      "edges": [
+        [
+          "CblPrtHrdwrOK",
+          "REPEAT"
+        ]
+      ]
+    },
+    {
+      "id": 65,
+      "path": [
+        "PrtPScript",
+        "PSERRMEM"
+      ],
+      "edges": [
+        [
+          "PrtPScript",
+          "PSERRMEM"
+        ]
+      ]
+    },
+    {
+      "id": 66,
+      "path": [
+        "PrtPScript",
+        "TstpsTxt"
+      ],
+      "edges": [
+        [
+          "PrtPScript",
+          "TstpsTxt"
+        ]
+      ]
+    },
+    {
+      "id": 67,
+      "path": [
+        "AvlblVrtlMmry",
+        "TstpsTxt"
+      ],
+      "edges": [
+        [
+          "AvlblVrtlMmry",
+          "TstpsTxt"
+        ]
+      ]
+    },
+    {
+      "id": 68,
+      "path": [
+        "AvlblVrtlMmry",
+        "GrbldPS"
+      ],
+      "edges": [
+        [
+          "AvlblVrtlMmry",
+          "GrbldPS"
+        ]
+      ]
+    },
+    {
+      "id": 69,
+      "path": [
+        "AvlblVrtlMmry",
+        "IncmpltPS"
+      ],
+      "edges": [
+        [
+          "AvlblVrtlMmry",
+          "IncmpltPS"
+        ]
+      ]
+    },
+    {
+      "id": 70,
+      "path": [
+        "NtwrkCnfg",
+        "PrtIcon"
+      ],
+      "edges": [
+        [
+          "NtwrkCnfg",
+          "PrtIcon"
+        ]
+      ]
+    },
+    {
+      "id": 71,
+      "path": [
+        "PTROFFLINE",
+        "PrtIcon"
+      ],
+      "edges": [
+        [
+          "PTROFFLINE",
+          "PrtIcon"
+        ]
+      ]
+    },
+    {
+      "id": 72,
+      "path": [
+        "PrtPScript",
+        "Problem6"
+      ],
+      "edges": [
+        [
+          "PrtPScript",
+          "Problem6"
+        ]
+      ]
+    },
+    {
+      "id": 73,
+      "path": [
+        "PrtPScript",
+        "Problem3"
+      ],
+      "edges": [
+        [
+          "PrtPScript",
+          "Problem3"
+        ]
+      ]
+    },
+    {
+      "id": 74,
+      "path": [
+        "NtwrkCnfg",
+        "NtSpd"
+      ],
+      "edges": [
+        [
+          "NtwrkCnfg",
+          "NtSpd"
+        ]
+      ]
+    },
+    {
+      "id": 75,
+      "path": [
+        "PrtQueue",
+        "NtSpd"
+      ],
+      "edges": [
+        [
+          "PrtQueue",
+          "NtSpd"
+        ]
+      ]
+    },
+    {
+      "id": 76,
+      "path": [
+        "NetPrint",
+        "Problem2"
+      ],
+      "edges": [
+        [
+          "NetPrint",
+          "Problem2"
+        ]
+      ]
+    },
+    {
+      "id": 77,
+      "path": [
+        "PrtPaper",
+        "PrtStatPaper"
+      ],
+      "edges": [
+        [
+          "PrtPaper",
+          "PrtStatPaper"
+        ]
+      ]
+    },
+    {
+      "id": 78,
+      "path": [
+        "TnrSpply",
+        "PrtStatToner"
+      ],
+      "edges": [
+        [
+          "TnrSpply",
+          "PrtStatToner"
+        ]
+      ]
+    },
+    {
+      "id": 79,
+      "path": [
+        "PrtMem",
+        "PrtStatMem"
+      ],
+      "edges": [
+        [
+          "PrtMem",
+          "PrtStatMem"
+        ]
+      ]
+    },
+    {
+      "id": 80,
+      "path": [
+        "PrtOn",
+        "PrtStatOff"
+      ],
+      "edges": [
+        [
+          "PrtOn",
+          "PrtStatOff"
+        ]
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "file": "01_manual.json",
+      "style": "manual",
+      "assigned_chain_ids": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80
+      ],
+      "extra_edges": [
+        [
+          "AppData",
+          "LclGrbld"
+        ],
+        [
+          "PrtMem",
+          "PSGRAPHIC"
+        ],
+        [
+          "PrntrAccptsTrtyp",
+          "TTOK"
+        ],
+        [
+          "AvlblVrtlMmry",
+          "PSERRMEM"
+        ]
+      ],
+      "planted_edges": [
+        [
+          "GDIOUT",
+          "PrtDataOut"
+        ],
+        [
+          "EMFOK",
+          "GDIIN"
+        ],
+        [
+          "PrtDataOut",
+          "PrtFile"
+        ],
+        [
+          "PTROFFLINE",
+          "DS_NTOK"
+        ],
+        [
+          "PrtTimeOut",
+          "PrtData"
+        ],
+        [
+          "AppData",
+          "LclGrbld"
+        ],
+        [
+          "DeskPrntSpd",
+          "Problem2"
+        ],
+        [
+          "NtwrkCnfg",
+          "PrtIcon"
+        ],
+        [
+          "PrtQueue",
+          "NtSpd"
+        ],
+        [
+          "AppData",
+          "EMFOK"
+        ],
+        [
+          "GDIIN",
+          "GDIOUT"
+        ],
+        [
+          "PrtSel",
+          "PrtDataOut"
+        ],
+        [
+          "PrtPScript",
+          "PSERRMEM"
+        ],
+        [
+          "AvlblVrtlMmry",
+          "PSERRMEM"
+        ],
+        [
+          "NnPSGrphc",
+          "Problem4"
+        ],
+        [
+          "PTROFFLINE",
+          "NetOK"
+        ],
+        [
+          "PC2PRT",
+          "PrtData"
+        ],
+        [
+          "NetPrint",
+          "PC2PRT"
+        ],
+        [
+          "PrtOn",
+          "PrtStatOff"
+        ],
+        [
+          "AppDtGnTm",
+          "DeskPrntSpd"
+        ],
+        [
+          "PrtMem",
+          "NtGrbld"
+        ],
+        [
+          "AppOK",
+          "AppData"
+        ],
+        [
+          "PrntrAccptsTrtyp",
+          "TTOK"
+        ],
+        [
+          "PrtSpool",
+          "GDIIN"
+        ],
+        [
+          "PrtMem",
+          "NnPSGrphc"
+        ],
+        [
+          "PrtDriver",
+          "LclGrbld"
+        ],
+        [
+          "PrtData",
+          "Problem1"
+        ],
+        [
+          "FntInstlltn",
+          "TTOK"
+        ],
+        [
+          "PrtSpool",
+          "AppDtGnTm"
+        ],
+        [
+          "PrtMem",
+          "PSGRAPHIC"
+        ],
+        [
+          "PrtDataOut",
+          "PC2PRT"
+        ],
+        [
+          "GrphcsRltdDrvrSttngs",
+          "NnPSGrphc"
+        ]
+      ],
+      "spurious_edges": [],
+      "contradiction_bait_edges": [],
+      "aliases": [
+        {
+          "canonical": "AppData",
+          "surface": "content of the application data"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "application data payload"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "application data contents present"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "data values within the application"
+        },
+        {
+          "canonical": "AppDtGnTm",
+          "surface": "application data generation time"
+        },
+        {
+          "canonical": "AppDtGnTm",
+          "surface": "time when application data was generated"
+        },
+        {
+          "canonical": "AppDtGnTm",
+          "surface": "generation timestamp for application data"
+        },
+        {
+          "canonical": "AppDtGnTm",
+          "surface": "application data creation time"
+        },
+        {
+          "canonical": "AppOK",
+          "surface": "overall application health is normal"
+        },
+        {
+          "canonical": "AppOK",
+          "surface": "primary application is functioning correctly"
+        },
+        {
+          "canonical": "AppOK",
+          "surface": "application operates without errors"
+        },
+        {
+          "canonical": "AppOK",
+          "surface": "application ready state confirmed"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "available virtual memory"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "amount of free virtual memory"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "virtual memory available capacity"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "free virtual memory space"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop system network status is okay"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop network connection healthy"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop system connected to network correctly"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop network status normal"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "desktop print speed"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "printing speed on desktop"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "speed of desktop printer output"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "desktop print rate"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "Enhanced Metafile output is valid"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "Enhanced Metafile output integrity confirmed"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "Enhanced Metafile format is acceptable"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "valid Enhanced Metafile output generated"
+        },
+        {
+          "canonical": "FntInstlltn",
+          "surface": "font installation status"
+        },
+        {
+          "canonical": "FntInstlltn",
+          "surface": "fonts installed correctly"
+        },
+        {
+          "canonical": "FntInstlltn",
+          "surface": "status of font installation"
+        },
+        {
+          "canonical": "FntInstlltn",
+          "surface": "font installation condition"
+        },
+        {
+          "canonical": "GDIIN",
+          "surface": "Graphics Device Interface input available"
+        },
+        {
+          "canonical": "GDIIN",
+          "surface": "Graphics Device Interface input stream present"
+        },
+        {
+          "canonical": "GDIIN",
+          "surface": "incoming Graphics Device Interface data received"
+        },
+        {
+          "canonical": "GDIIN",
+          "surface": "Graphics Device Interface input to print pipeline"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output produced"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output from print pipeline"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "outgoing Graphics Device Interface data sent"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output stage active"
+        },
+        {
+          "canonical": "GrphcsRltdDrvrSttngs",
+          "surface": "graphics-related driver settings"
+        },
+        {
+          "canonical": "GrphcsRltdDrvrSttngs",
+          "surface": "driver settings for graphics output"
+        },
+        {
+          "canonical": "GrphcsRltdDrvrSttngs",
+          "surface": "graphics driver configuration parameters"
+        },
+        {
+          "canonical": "GrphcsRltdDrvrSttngs",
+          "surface": "settings for graphics driver"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local garbled output status"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local output is garbled"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "garbled local print output"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local garbling condition"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network functioning correctly"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network connection healthy"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network status is normal"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network operates without issues"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "network printing capability enabled"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "can print over the network"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "network print functionality available"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "ability to send print jobs via network"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "Non-PostScript graphic present"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "graphic in non-PostScript format detected"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "non-PostScript graphic content included"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "presence of non-PostScript graphic"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network garbled output status"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network output is garbled"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "garbled network print output"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network garbling condition"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network speed"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network transmission speed"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "speed of network connection"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network data rate"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network configuration settings"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network setup parameters"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "configuration of network connection"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network settings profile"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC to printer connection established"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "link between computer and printer present"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "connection from PC to printer is active"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC-to-printer data link works"
+        },
+        {
+          "canonical": "PSERRMEM",
+          "surface": "PostScript memory error"
+        },
+        {
+          "canonical": "PSERRMEM",
+          "surface": "PostScript memory fault"
+        },
+        {
+          "canonical": "PSERRMEM",
+          "surface": "memory error in PostScript processing"
+        },
+        {
+          "canonical": "PSERRMEM",
+          "surface": "PostScript out-of-memory condition"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic status"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "status of PostScript graphic rendering"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic processing condition"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic state"
+        },
+        {
+          "canonical": "PTROFFLINE",
+          "surface": "printer offline status"
+        },
+        {
+          "canonical": "PTROFFLINE",
+          "surface": "printer is offline"
+        },
+        {
+          "canonical": "PTROFFLINE",
+          "surface": "printer offline state indicated"
+        },
+        {
+          "canonical": "PTROFFLINE",
+          "surface": "printer marked offline"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "printer accepts TrueType fonts"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "printer supports TrueType font format"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "TrueType fonts accepted by printer"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "printer can handle TrueType fonts"
+        },
+        {
+          "canonical": "Problem1",
+          "surface": "first identified problem indicator"
+        },
+        {
+          "canonical": "Problem1",
+          "surface": "initial problem flag"
+        },
+        {
+          "canonical": "Problem1",
+          "surface": "first issue indicator"
+        },
+        {
+          "canonical": "Problem1",
+          "surface": "problem number one marker"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second identified problem indicator"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second issue flag"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "problem number two marker"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second problem indicator"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "fourth identified problem indicator"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "fourth issue flag"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "problem number four marker"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "fourth problem indicator"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "print data content"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "data content of print job"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "print data payload"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "contents to be printed"
+        },
+        {
+          "canonical": "PrtDataOut",
+          "surface": "print data output generated"
+        },
+        {
+          "canonical": "PrtDataOut",
+          "surface": "data sent to printer output"
+        },
+        {
+          "canonical": "PrtDataOut",
+          "surface": "print output data stream"
+        },
+        {
+          "canonical": "PrtDataOut",
+          "surface": "outbound print data"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "printer driver installed and operational"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "status of the printer driver software"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "printer driver component status"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "printer driver health"
+        },
+        {
+          "canonical": "PrtFile",
+          "surface": "print file"
+        },
+        {
+          "canonical": "PrtFile",
+          "surface": "file to be printed"
+        },
+        {
+          "canonical": "PrtFile",
+          "surface": "print job file"
+        },
+        {
+          "canonical": "PrtFile",
+          "surface": "print file content"
+        },
+        {
+          "canonical": "PrtIcon",
+          "surface": "print icon status"
+        },
+        {
+          "canonical": "PrtIcon",
+          "surface": "printer icon state"
+        },
+        {
+          "canonical": "PrtIcon",
+          "surface": "print icon display condition"
+        },
+        {
+          "canonical": "PrtIcon",
+          "surface": "status of printer icon"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory status"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "available memory in printer"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory condition"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory resource status"
+        },
+        {
+          "canonical": "PrtOn",
+          "surface": "printer power is switched on"
+        },
+        {
+          "canonical": "PrtOn",
+          "surface": "printer unit powered up"
+        },
+        {
+          "canonical": "PrtOn",
+          "surface": "printer power state on"
+        },
+        {
+          "canonical": "PrtOn",
+          "surface": "printer is powered and ready"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "printer PostScript support enabled"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "PostScript capability on printer"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "printer can process PostScript"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "PostScript support available on printer"
+        },
+        {
+          "canonical": "PrtQueue",
+          "surface": "print queue status"
+        },
+        {
+          "canonical": "PrtQueue",
+          "surface": "print queue condition"
+        },
+        {
+          "canonical": "PrtQueue",
+          "surface": "status of queued print jobs"
+        },
+        {
+          "canonical": "PrtQueue",
+          "surface": "print queue backlog state"
+        },
+        {
+          "canonical": "PrtSel",
+          "surface": "printer selection status"
+        },
+        {
+          "canonical": "PrtSel",
+          "surface": "selected printer determined"
+        },
+        {
+          "canonical": "PrtSel",
+          "surface": "choice of printer is set"
+        },
+        {
+          "canonical": "PrtSel",
+          "surface": "printer selection configured"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "print spooler service status"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "spooler for print jobs is running"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "print spool queue handler status"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "status of the print spooler subsystem"
+        },
+        {
+          "canonical": "PrtStatOff",
+          "surface": "offline status on printer"
+        },
+        {
+          "canonical": "PrtStatOff",
+          "surface": "printer status offline condition"
+        },
+        {
+          "canonical": "PrtStatOff",
+          "surface": "offline-related printer status"
+        },
+        {
+          "canonical": "PrtStatOff",
+          "surface": "printer offline state indicator"
+        },
+        {
+          "canonical": "PrtTimeOut",
+          "surface": "printer timeout setting"
+        },
+        {
+          "canonical": "PrtTimeOut",
+          "surface": "printer timeout value configured"
+        },
+        {
+          "canonical": "PrtTimeOut",
+          "surface": "timeout period for printer"
+        },
+        {
+          "canonical": "PrtTimeOut",
+          "surface": "printer response timeout setting"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font status is okay"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType fonts functioning correctly"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font rendering normal"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font condition healthy"
+        },
+        {
+          "canonical": "AppOK",
+          "surface": "application ready state"
+        },
+        {
+          "canonical": "GDIIN",
+          "surface": "Incoming Graphics Device Interface data received"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC-to-printer link"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "print spooler service"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "spooler"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "Printer memory status"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "Available memory in printer"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "Low printer memory condition"
+        },
+        {
+          "canonical": "PTROFFLINE",
+          "surface": "Printer offline state indicated"
+        },
+        {
+          "canonical": "PTROFFLINE",
+          "surface": "printer offline condition"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "Network printing capability enabled"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "network print functionality"
+        },
+        {
+          "canonical": "PrtTimeOut",
+          "surface": "Printer timeout value configured"
+        },
+        {
+          "canonical": "GrphcsRltdDrvrSttngs",
+          "surface": "Graphics driver configuration parameters"
+        },
+        {
+          "canonical": "FntInstlltn",
+          "surface": "Font installation status"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "Printer driver installed and operational"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "Network configuration settings"
+        },
+        {
+          "canonical": "PrtOn",
+          "surface": "Printer unit powered up"
+        }
+      ],
+      "words": 557,
+      "title": "Print Output Path and Diagnostic Status Manual"
+    },
+    {
+      "file": "02_fault_report.json",
+      "style": "fault_report",
+      "assigned_chain_ids": [
+        1,
+        6,
+        11,
+        16,
+        21,
+        26,
+        31,
+        36,
+        41,
+        46,
+        51,
+        56,
+        61,
+        66,
+        71,
+        76
+      ],
+      "extra_edges": [
+        [
+          "AppOK",
+          "AppData"
+        ],
+        [
+          "NetPrint",
+          "PC2PRT"
+        ],
+        [
+          "CblPrtHrdwrOK",
+          "DS_LCLOK"
+        ],
+        [
+          "PC2PRT",
+          "PrtData"
+        ],
+        [
+          "CmpltPgPrntd",
+          "IncmpltPS"
+        ],
+        [
+          "TrTypFnts",
+          "Problem5"
+        ],
+        [
+          "NtSpd",
+          "Problem2"
+        ]
+      ],
+      "planted_edges": [
+        [
+          "TrTypFnts",
+          "Problem5"
+        ],
+        [
+          "GrbldPS",
+          "Problem6"
+        ],
+        [
+          "CmpltPgPrntd",
+          "IncmpltPS"
+        ],
+        [
+          "CblPrtHrdwrOK",
+          "DS_LCLOK"
+        ],
+        [
+          "PTROFFLINE",
+          "PrtIcon"
+        ],
+        [
+          "PgOrnttnOK",
+          "CmpltPgPrntd"
+        ],
+        [
+          "AppData",
+          "NtGrbld"
+        ],
+        [
+          "EPSGrphc",
+          "NnPSGrphc"
+        ],
+        [
+          "NetOK",
+          "PC2PRT"
+        ],
+        [
+          "PrtPort",
+          "LclOK"
+        ],
+        [
+          "PC2PRT",
+          "PrtData"
+        ],
+        [
+          "NtSpd",
+          "Problem2"
+        ],
+        [
+          "NetPrint",
+          "PC2PRT"
+        ],
+        [
+          "DSApplctn",
+          "PC2PRT"
+        ],
+        [
+          "NetPrint",
+          "Problem2"
+        ],
+        [
+          "DataFile",
+          "AppData"
+        ],
+        [
+          "PrtDriver",
+          "GDIOUT"
+        ],
+        [
+          "PrtPScript",
+          "TstpsTxt"
+        ],
+        [
+          "NtGrbld",
+          "GrbldOtpt"
+        ],
+        [
+          "PSGRAPHIC",
+          "Problem4"
+        ],
+        [
+          "CblPrtHrdwrOK",
+          "LclGrbld"
+        ],
+        [
+          "NetPrint",
+          "GrbldOtpt"
+        ],
+        [
+          "PrntrAccptsTrtyp",
+          "TTOK"
+        ],
+        [
+          "AppOK",
+          "AppData"
+        ],
+        [
+          "FllCrrptdBffr",
+          "PrtData"
+        ],
+        [
+          "PrtMem",
+          "PSGRAPHIC"
+        ],
+        [
+          "PrtMpTPth",
+          "DS_NTOK"
+        ],
+        [
+          "CmpltPgPrntd",
+          "Problem3"
+        ],
+        [
+          "GrbldOtpt",
+          "GrbldPS"
+        ],
+        [
+          "PrtPath",
+          "NetOK"
+        ]
+      ],
+      "spurious_edges": [],
+      "contradiction_bait_edges": [
+        {
+          "gold_ref": [
+            "NtwrkCnfg",
+            "PrtIcon"
+          ],
+          "wrong_direction": [
+            "PrtIcon",
+            "NtwrkCnfg"
+          ],
+          "true_doc": 0
+        }
+      ],
+      "aliases": [
+        {
+          "canonical": "AppData",
+          "surface": "content of the application data"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "application data payload"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "application data contents present"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "data values within the application"
+        },
+        {
+          "canonical": "AppOK",
+          "surface": "overall application health is normal"
+        },
+        {
+          "canonical": "AppOK",
+          "surface": "primary application is functioning correctly"
+        },
+        {
+          "canonical": "AppOK",
+          "surface": "application operates without errors"
+        },
+        {
+          "canonical": "AppOK",
+          "surface": "application ready state confirmed"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "cable and printer hardware functioning correctly"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "printer hardware and cabling healthy"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "cable plus printer hardware operational"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "printer hardware including cable in good condition"
+        },
+        {
+          "canonical": "CmpltPgPrntd",
+          "surface": "complete page has been printed"
+        },
+        {
+          "canonical": "CmpltPgPrntd",
+          "surface": "full page output finished"
+        },
+        {
+          "canonical": "CmpltPgPrntd",
+          "surface": "entire page printed successfully"
+        },
+        {
+          "canonical": "CmpltPgPrntd",
+          "surface": "complete printed page produced"
+        },
+        {
+          "canonical": "DSApplctn",
+          "surface": "desktop application status"
+        },
+        {
+          "canonical": "DSApplctn",
+          "surface": "desktop application is running"
+        },
+        {
+          "canonical": "DSApplctn",
+          "surface": "desktop application process active"
+        },
+        {
+          "canonical": "DSApplctn",
+          "surface": "status of the desktop application"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop system local status is okay"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local resources healthy"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local connection functioning"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local subsystem normal"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop system network status is okay"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop network connection healthy"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop system connected to network correctly"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop network status normal"
+        },
+        {
+          "canonical": "DataFile",
+          "surface": "data file currently being processed"
+        },
+        {
+          "canonical": "DataFile",
+          "surface": "input data file is open and active"
+        },
+        {
+          "canonical": "DataFile",
+          "surface": "the file used as data source"
+        },
+        {
+          "canonical": "DataFile",
+          "surface": "data file under processing"
+        },
+        {
+          "canonical": "EPSGrphc",
+          "surface": "EPS graphic format present"
+        },
+        {
+          "canonical": "EPSGrphc",
+          "surface": "EPS graphics content detected"
+        },
+        {
+          "canonical": "EPSGrphc",
+          "surface": "EPS graphic file included"
+        },
+        {
+          "canonical": "EPSGrphc",
+          "surface": "presence of EPS graphic"
+        },
+        {
+          "canonical": "FllCrrptdBffr",
+          "surface": "fully corrupted buffer detected"
+        },
+        {
+          "canonical": "FllCrrptdBffr",
+          "surface": "buffer is completely corrupted"
+        },
+        {
+          "canonical": "FllCrrptdBffr",
+          "surface": "entire buffer corrupted state"
+        },
+        {
+          "canonical": "FllCrrptdBffr",
+          "surface": "full buffer corruption condition"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output produced"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output from print pipeline"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "outgoing Graphics Device Interface data sent"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output stage active"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "garbled output status"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "output is garbled"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "garbled output condition"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "general garbled output state"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "garbled PostScript output"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "PostScript output garbled"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "garbled PostScript print data"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "PostScript garbling condition"
+        },
+        {
+          "canonical": "IncmpltPS",
+          "surface": "incomplete PostScript output"
+        },
+        {
+          "canonical": "IncmpltPS",
+          "surface": "PostScript output incomplete"
+        },
+        {
+          "canonical": "IncmpltPS",
+          "surface": "partial PostScript output"
+        },
+        {
+          "canonical": "IncmpltPS",
+          "surface": "PostScript output missing data"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local garbled output status"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local output is garbled"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "garbled local print output"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local garbling condition"
+        },
+        {
+          "canonical": "LclOK",
+          "surface": "local connection functioning correctly"
+        },
+        {
+          "canonical": "LclOK",
+          "surface": "local connection status healthy"
+        },
+        {
+          "canonical": "LclOK",
+          "surface": "local link operates normally"
+        },
+        {
+          "canonical": "LclOK",
+          "surface": "local connection is up"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network functioning correctly"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network connection healthy"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network status is normal"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network operates without issues"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "network printing capability enabled"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "can print over the network"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "network print functionality available"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "ability to send print jobs via network"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "Non-PostScript graphic present"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "graphic in non-PostScript format detected"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "non-PostScript graphic content included"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "presence of non-PostScript graphic"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network garbled output status"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network output is garbled"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "garbled network print output"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network garbling condition"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network speed"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network transmission speed"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "speed of network connection"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network data rate"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network configuration settings"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network setup parameters"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "configuration of network connection"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network settings profile"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC to printer connection established"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "link between computer and printer present"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "connection from PC to printer is active"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC-to-printer data link works"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic status"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "status of PostScript graphic rendering"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic processing condition"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic state"
+        },
+        {
+          "canonical": "PTROFFLINE",
+          "surface": "printer offline status"
+        },
+        {
+          "canonical": "PTROFFLINE",
+          "surface": "printer is offline"
+        },
+        {
+          "canonical": "PTROFFLINE",
+          "surface": "printer offline state indicated"
+        },
+        {
+          "canonical": "PTROFFLINE",
+          "surface": "printer marked offline"
+        },
+        {
+          "canonical": "PgOrnttnOK",
+          "surface": "page orientation is correct"
+        },
+        {
+          "canonical": "PgOrnttnOK",
+          "surface": "page orientation setting correct"
+        },
+        {
+          "canonical": "PgOrnttnOK",
+          "surface": "paper orientation correctly set"
+        },
+        {
+          "canonical": "PgOrnttnOK",
+          "surface": "page orientation proper"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "printer accepts TrueType fonts"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "printer supports TrueType font format"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "TrueType fonts accepted by printer"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "printer can handle TrueType fonts"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second identified problem indicator"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second issue flag"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "problem number two marker"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second problem indicator"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "third identified problem indicator"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "third issue flag"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "problem number three marker"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "third problem indicator"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "fourth identified problem indicator"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "fourth issue flag"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "problem number four marker"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "fourth problem indicator"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth identified problem indicator"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth issue flag"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "problem number five marker"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth problem indicator"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "sixth identified problem indicator"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "sixth issue flag"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "problem number six marker"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "sixth problem indicator"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "print data content"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "data content of print job"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "print data payload"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "contents to be printed"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "printer driver installed and operational"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "status of the printer driver software"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "printer driver component status"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "printer driver health"
+        },
+        {
+          "canonical": "PrtIcon",
+          "surface": "print icon status"
+        },
+        {
+          "canonical": "PrtIcon",
+          "surface": "printer icon state"
+        },
+        {
+          "canonical": "PrtIcon",
+          "surface": "print icon display condition"
+        },
+        {
+          "canonical": "PrtIcon",
+          "surface": "status of printer icon"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory status"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "available memory in printer"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory condition"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory resource status"
+        },
+        {
+          "canonical": "PrtMpTPth",
+          "surface": "print mapping path configured"
+        },
+        {
+          "canonical": "PrtMpTPth",
+          "surface": "print map path is set"
+        },
+        {
+          "canonical": "PrtMpTPth",
+          "surface": "mapping route for print jobs defined"
+        },
+        {
+          "canonical": "PrtMpTPth",
+          "surface": "printer mapping pathway established"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "printer PostScript support enabled"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "PostScript capability on printer"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "printer can process PostScript"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "PostScript support available on printer"
+        },
+        {
+          "canonical": "PrtPath",
+          "surface": "print path configuration"
+        },
+        {
+          "canonical": "PrtPath",
+          "surface": "print routing path set"
+        },
+        {
+          "canonical": "PrtPath",
+          "surface": "configured print pathway"
+        },
+        {
+          "canonical": "PrtPath",
+          "surface": "printer data path defined"
+        },
+        {
+          "canonical": "PrtPort",
+          "surface": "printer port status"
+        },
+        {
+          "canonical": "PrtPort",
+          "surface": "printer port is active"
+        },
+        {
+          "canonical": "PrtPort",
+          "surface": "communication port for printer functional"
+        },
+        {
+          "canonical": "PrtPort",
+          "surface": "printer port configuration and status"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font status is okay"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType fonts functioning correctly"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font rendering normal"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font condition healthy"
+        },
+        {
+          "canonical": "TrTypFnts",
+          "surface": "TrueType fonts present"
+        },
+        {
+          "canonical": "TrTypFnts",
+          "surface": "TrueType font availability"
+        },
+        {
+          "canonical": "TrTypFnts",
+          "surface": "TrueType font files included"
+        },
+        {
+          "canonical": "TrTypFnts",
+          "surface": "presence of TrueType fonts"
+        },
+        {
+          "canonical": "TstpsTxt",
+          "surface": "test steps text"
+        },
+        {
+          "canonical": "TstpsTxt",
+          "surface": "text of test steps"
+        },
+        {
+          "canonical": "TstpsTxt",
+          "surface": "test procedure text"
+        },
+        {
+          "canonical": "TstpsTxt",
+          "surface": "test step instructions text"
+        },
+        {
+          "canonical": "DataFile",
+          "surface": "input data file under processing"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "application data content"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "general garbled output condition"
+        },
+        {
+          "canonical": "PrtPath",
+          "surface": "Print path configuration"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC-to-printer connection established"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "Network printing capability enabled"
+        },
+        {
+          "canonical": "PrtMpTPth",
+          "surface": "Printer mapping pathway established"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "Cable and printer hardware functioning correctly"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "Printer memory condition"
+        },
+        {
+          "canonical": "PgOrnttnOK",
+          "surface": "Page orientation proper"
+        },
+        {
+          "canonical": "CmpltPgPrntd",
+          "surface": "this complete page outcome"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "Printer supports TrueType font format"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "Printer can process PostScript"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "Network speed"
+        },
+        {
+          "canonical": "PTROFFLINE",
+          "surface": "Printer is offline"
+        },
+        {
+          "canonical": "PrtIcon",
+          "surface": "the icon changed"
+        }
+      ],
+      "words": 389,
+      "title": "Troubleshooting Report: Garbled Print Output and Associated Fault Indicators"
+    },
+    {
+      "file": "03_maintenance_log.json",
+      "style": "maintenance_log",
+      "assigned_chain_ids": [
+        2,
+        7,
+        12,
+        17,
+        22,
+        27,
+        32,
+        37,
+        42,
+        47,
+        52,
+        57,
+        62,
+        67,
+        72,
+        77
+      ],
+      "extra_edges": [
+        [
+          "NtwrkCnfg",
+          "DS_NTOK"
+        ],
+        [
+          "NtwrkCnfg",
+          "NtGrbld"
+        ],
+        [
+          "PrtTimeOut",
+          "PrtData"
+        ]
+      ],
+      "planted_edges": [
+        [
+          "PrtSpool",
+          "PrntPrcssTm"
+        ],
+        [
+          "NnTTOK",
+          "Problem5"
+        ],
+        [
+          "GrphcsRltdDrvrSttngs",
+          "PSGRAPHIC"
+        ],
+        [
+          "DrvSet",
+          "GDIOUT"
+        ],
+        [
+          "PrtTimeOut",
+          "PrtData"
+        ],
+        [
+          "PrtCbl",
+          "LclOK"
+        ],
+        [
+          "AppDtGnTm",
+          "HrglssDrtnAftrPrnt"
+        ],
+        [
+          "PrtMem",
+          "NnTTOK"
+        ],
+        [
+          "NtwrkCnfg",
+          "NtGrbld"
+        ],
+        [
+          "NtwrkCnfg",
+          "DS_NTOK"
+        ],
+        [
+          "LclOK",
+          "PC2PRT"
+        ],
+        [
+          "CblPrtHrdwrOK",
+          "LclOK"
+        ],
+        [
+          "NtSpd",
+          "Problem2"
+        ],
+        [
+          "PrtPaper",
+          "PrtStatPaper"
+        ],
+        [
+          "DeskPrntSpd",
+          "NtSpd"
+        ],
+        [
+          "AvlblVrtlMmry",
+          "TstpsTxt"
+        ],
+        [
+          "PrtOn",
+          "PrtData"
+        ],
+        [
+          "PrtMem",
+          "LclGrbld"
+        ],
+        [
+          "PrtCbl",
+          "DS_LCLOK"
+        ],
+        [
+          "PrntPrcssTm",
+          "DeskPrntSpd"
+        ],
+        [
+          "TnrSpply",
+          "PrtData"
+        ],
+        [
+          "PrtPScript",
+          "Problem6"
+        ],
+        [
+          "ScrnFntNtPrntrFnt",
+          "NnTTOK"
+        ],
+        [
+          "DskLocal",
+          "EMFOK"
+        ]
+      ],
+      "spurious_edges": [],
+      "contradiction_bait_edges": [
+        {
+          "gold_ref": [
+            "GrbldOtpt",
+            "GrbldPS"
+          ],
+          "wrong_direction": [
+            "GrbldPS",
+            "GrbldOtpt"
+          ],
+          "true_doc": 1
+        }
+      ],
+      "aliases": [
+        {
+          "canonical": "AppDtGnTm",
+          "surface": "application data generation time"
+        },
+        {
+          "canonical": "AppDtGnTm",
+          "surface": "time when application data was generated"
+        },
+        {
+          "canonical": "AppDtGnTm",
+          "surface": "generation timestamp for application data"
+        },
+        {
+          "canonical": "AppDtGnTm",
+          "surface": "application data creation time"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "available virtual memory"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "amount of free virtual memory"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "virtual memory available capacity"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "free virtual memory space"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "cable and printer hardware functioning correctly"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "printer hardware and cabling healthy"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "cable plus printer hardware operational"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "printer hardware including cable in good condition"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop system local status is okay"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local resources healthy"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local connection functioning"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local subsystem normal"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop system network status is okay"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop network connection healthy"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop system connected to network correctly"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop network status normal"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "desktop print speed"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "printing speed on desktop"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "speed of desktop printer output"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "desktop print rate"
+        },
+        {
+          "canonical": "DrvSet",
+          "surface": "driver settings have been configured"
+        },
+        {
+          "canonical": "DrvSet",
+          "surface": "driver configuration applied"
+        },
+        {
+          "canonical": "DrvSet",
+          "surface": "driver parameters set correctly"
+        },
+        {
+          "canonical": "DrvSet",
+          "surface": "driver settings present"
+        },
+        {
+          "canonical": "DskLocal",
+          "surface": "local disk available"
+        },
+        {
+          "canonical": "DskLocal",
+          "surface": "free space on local disk"
+        },
+        {
+          "canonical": "DskLocal",
+          "surface": "local storage availability"
+        },
+        {
+          "canonical": "DskLocal",
+          "surface": "disk space status for local drive"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "Enhanced Metafile output is valid"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "Enhanced Metafile output integrity confirmed"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "Enhanced Metafile format is acceptable"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "valid Enhanced Metafile output generated"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output produced"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output from print pipeline"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "outgoing Graphics Device Interface data sent"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output stage active"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "garbled output status"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "output is garbled"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "garbled output condition"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "general garbled output state"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "garbled PostScript output"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "PostScript output garbled"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "garbled PostScript print data"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "PostScript garbling condition"
+        },
+        {
+          "canonical": "GrphcsRltdDrvrSttngs",
+          "surface": "graphics-related driver settings"
+        },
+        {
+          "canonical": "GrphcsRltdDrvrSttngs",
+          "surface": "driver settings for graphics output"
+        },
+        {
+          "canonical": "GrphcsRltdDrvrSttngs",
+          "surface": "graphics driver configuration parameters"
+        },
+        {
+          "canonical": "GrphcsRltdDrvrSttngs",
+          "surface": "settings for graphics driver"
+        },
+        {
+          "canonical": "HrglssDrtnAftrPrnt",
+          "surface": "garbled output duration after printing"
+        },
+        {
+          "canonical": "HrglssDrtnAftrPrnt",
+          "surface": "time period of garbled output after print"
+        },
+        {
+          "canonical": "HrglssDrtnAftrPrnt",
+          "surface": "duration of garbling following printing"
+        },
+        {
+          "canonical": "HrglssDrtnAftrPrnt",
+          "surface": "elapsed time of garbled output post-print"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local garbled output status"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local output is garbled"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "garbled local print output"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local garbling condition"
+        },
+        {
+          "canonical": "LclOK",
+          "surface": "local connection functioning correctly"
+        },
+        {
+          "canonical": "LclOK",
+          "surface": "local connection status healthy"
+        },
+        {
+          "canonical": "LclOK",
+          "surface": "local link operates normally"
+        },
+        {
+          "canonical": "LclOK",
+          "surface": "local connection is up"
+        },
+        {
+          "canonical": "NnTTOK",
+          "surface": "Non-TrueType font status is okay"
+        },
+        {
+          "canonical": "NnTTOK",
+          "surface": "non-TrueType fonts functioning correctly"
+        },
+        {
+          "canonical": "NnTTOK",
+          "surface": "non-TrueType font rendering normal"
+        },
+        {
+          "canonical": "NnTTOK",
+          "surface": "non-TrueType font condition healthy"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network garbled output status"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network output is garbled"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "garbled network print output"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network garbling condition"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network speed"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network transmission speed"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "speed of network connection"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network data rate"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network configuration settings"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network setup parameters"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "configuration of network connection"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network settings profile"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC to printer connection established"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "link between computer and printer present"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "connection from PC to printer is active"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC-to-printer data link works"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic status"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "status of PostScript graphic rendering"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic processing condition"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic state"
+        },
+        {
+          "canonical": "PrntPrcssTm",
+          "surface": "print processing time"
+        },
+        {
+          "canonical": "PrntPrcssTm",
+          "surface": "duration of print processing"
+        },
+        {
+          "canonical": "PrntPrcssTm",
+          "surface": "time taken to process print job"
+        },
+        {
+          "canonical": "PrntPrcssTm",
+          "surface": "print processing elapsed time"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second identified problem indicator"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second issue flag"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "problem number two marker"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second problem indicator"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth identified problem indicator"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth issue flag"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "problem number five marker"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth problem indicator"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "sixth identified problem indicator"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "sixth issue flag"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "problem number six marker"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "sixth problem indicator"
+        },
+        {
+          "canonical": "PrtCbl",
+          "surface": "printer cable connection present"
+        },
+        {
+          "canonical": "PrtCbl",
+          "surface": "printer cable is connected"
+        },
+        {
+          "canonical": "PrtCbl",
+          "surface": "physical printer cable attached"
+        },
+        {
+          "canonical": "PrtCbl",
+          "surface": "cable connection to printer established"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "print data content"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "data content of print job"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "print data payload"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "contents to be printed"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory status"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "available memory in printer"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory condition"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory resource status"
+        },
+        {
+          "canonical": "PrtOn",
+          "surface": "printer power is switched on"
+        },
+        {
+          "canonical": "PrtOn",
+          "surface": "printer unit powered up"
+        },
+        {
+          "canonical": "PrtOn",
+          "surface": "printer power state on"
+        },
+        {
+          "canonical": "PrtOn",
+          "surface": "printer is powered and ready"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "printer PostScript support enabled"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "PostScript capability on printer"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "printer can process PostScript"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "PostScript support available on printer"
+        },
+        {
+          "canonical": "PrtPaper",
+          "surface": "printer paper supply available"
+        },
+        {
+          "canonical": "PrtPaper",
+          "surface": "paper tray has stock"
+        },
+        {
+          "canonical": "PrtPaper",
+          "surface": "printer paper level adequate"
+        },
+        {
+          "canonical": "PrtPaper",
+          "surface": "availability of paper in the printer"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "print spooler service status"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "spooler for print jobs is running"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "print spool queue handler status"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "status of the print spooler subsystem"
+        },
+        {
+          "canonical": "PrtStatPaper",
+          "surface": "paper status on printer"
+        },
+        {
+          "canonical": "PrtStatPaper",
+          "surface": "printer paper condition"
+        },
+        {
+          "canonical": "PrtStatPaper",
+          "surface": "paper-related printer status"
+        },
+        {
+          "canonical": "PrtStatPaper",
+          "surface": "printer paper state indicator"
+        },
+        {
+          "canonical": "PrtTimeOut",
+          "surface": "printer timeout setting"
+        },
+        {
+          "canonical": "PrtTimeOut",
+          "surface": "printer timeout value configured"
+        },
+        {
+          "canonical": "PrtTimeOut",
+          "surface": "timeout period for printer"
+        },
+        {
+          "canonical": "PrtTimeOut",
+          "surface": "printer response timeout setting"
+        },
+        {
+          "canonical": "ScrnFntNtPrntrFnt",
+          "surface": "screen font differs from printer font"
+        },
+        {
+          "canonical": "ScrnFntNtPrntrFnt",
+          "surface": "screen font and printer font mismatch"
+        },
+        {
+          "canonical": "ScrnFntNtPrntrFnt",
+          "surface": "display font does not match printer font"
+        },
+        {
+          "canonical": "ScrnFntNtPrntrFnt",
+          "surface": "difference between screen font and printer font"
+        },
+        {
+          "canonical": "TnrSpply",
+          "surface": "toner supply level"
+        },
+        {
+          "canonical": "TnrSpply",
+          "surface": "remaining toner amount"
+        },
+        {
+          "canonical": "TnrSpply",
+          "surface": "toner cartridge fill level"
+        },
+        {
+          "canonical": "TnrSpply",
+          "surface": "toner supply quantity"
+        },
+        {
+          "canonical": "TstpsTxt",
+          "surface": "test steps text"
+        },
+        {
+          "canonical": "TstpsTxt",
+          "surface": "text of test steps"
+        },
+        {
+          "canonical": "TstpsTxt",
+          "surface": "test procedure text"
+        },
+        {
+          "canonical": "TstpsTxt",
+          "surface": "test step instructions text"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "Print spooler service status"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "spool for print jobs running normally"
+        },
+        {
+          "canonical": "PrtSpool",
+          "surface": "active print spool queue handler"
+        },
+        {
+          "canonical": "LclOK",
+          "surface": "healthy local link operates normally"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "connection from PC to printer active"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC-to-printer data link remained active"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "Printer memory status"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "problem number five"
+        },
+        {
+          "canonical": "ScrnFntNtPrntrFnt",
+          "surface": "display font did not match printer font"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "Enhanced Metafile output integrity was confirmed"
+        },
+        {
+          "canonical": "DrvSet",
+          "surface": "Driver settings have been configured"
+        },
+        {
+          "canonical": "DrvSet",
+          "surface": "applied driver configuration"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output from the print pipeline"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic processing condition normal"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic state remained stable"
+        },
+        {
+          "canonical": "PrtOn",
+          "surface": "printer unit powered up normally"
+        },
+        {
+          "canonical": "TnrSpply",
+          "surface": "remaining toner amount stayed above 20%"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "data content of the print job"
+        },
+        {
+          "canonical": "AppDtGnTm",
+          "surface": "Application data generation time"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "Available virtual memory"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "Printer PostScript support enabled"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "general garbled output status"
+        },
+        {
+          "canonical": "PrtPaper",
+          "surface": "Printer paper supply available"
+        },
+        {
+          "canonical": "PrtPaper",
+          "surface": "adequate paper tray stock"
+        },
+        {
+          "canonical": "PrtStatPaper",
+          "surface": "paper-related printer status alert"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network output garbled"
+        }
+      ],
+      "words": 601,
+      "title": "Print Subsystem Maintenance Log — Desktop Print Path, Local Interfaces, and Network Indicators"
+    },
+    {
+      "file": "04_test_report.json",
+      "style": "test_report",
+      "assigned_chain_ids": [
+        3,
+        8,
+        13,
+        18,
+        23,
+        28,
+        33,
+        38,
+        43,
+        48,
+        53,
+        58,
+        63,
+        68,
+        73,
+        78
+      ],
+      "extra_edges": [
+        [
+          "PrtPaper",
+          "PrtStatPaper"
+        ],
+        [
+          "NetOK",
+          "PC2PRT"
+        ],
+        [
+          "EPSGrphc",
+          "NnPSGrphc"
+        ],
+        [
+          "PrtQueue",
+          "NtSpd"
+        ]
+      ],
+      "planted_edges": [
+        [
+          "AvlblVrtlMmry",
+          "GrbldPS"
+        ],
+        [
+          "PrtPaper",
+          "PrtData"
+        ],
+        [
+          "TTOK",
+          "Problem5"
+        ],
+        [
+          "AppData",
+          "LclGrbld"
+        ],
+        [
+          "LclGrbld",
+          "GrbldOtpt"
+        ],
+        [
+          "FntInstlltn",
+          "NnTTOK"
+        ],
+        [
+          "EPSGrphc",
+          "NnPSGrphc"
+        ],
+        [
+          "PrtQueue",
+          "NtSpd"
+        ],
+        [
+          "EPSGrphc",
+          "PSGRAPHIC"
+        ],
+        [
+          "NetOK",
+          "PC2PRT"
+        ],
+        [
+          "PrtThread",
+          "EMFOK"
+        ],
+        [
+          "TnrSpply",
+          "PrtStatToner"
+        ],
+        [
+          "PrtPaper",
+          "PrtStatPaper"
+        ],
+        [
+          "GrbldOtpt",
+          "Problem6"
+        ],
+        [
+          "AppData",
+          "DS_LCLOK"
+        ],
+        [
+          "PrtPath",
+          "DS_NTOK"
+        ],
+        [
+          "DS_LCLOK",
+          "PC2PRT"
+        ],
+        [
+          "PrtDriver",
+          "NtGrbld"
+        ],
+        [
+          "PrtMem",
+          "TTOK"
+        ],
+        [
+          "DrvOK",
+          "GDIOUT"
+        ],
+        [
+          "PrtPScript",
+          "Problem3"
+        ],
+        [
+          "NtwrkCnfg",
+          "REPEAT"
+        ],
+        [
+          "PrtPort",
+          "DS_LCLOK"
+        ],
+        [
+          "PrtMem",
+          "DeskPrntSpd"
+        ]
+      ],
+      "spurious_edges": [],
+      "contradiction_bait_edges": [
+        {
+          "gold_ref": [
+            "PrtCbl",
+            "DS_LCLOK"
+          ],
+          "wrong_direction": [
+            "DS_LCLOK",
+            "PrtCbl"
+          ],
+          "true_doc": 2
+        }
+      ],
+      "aliases": [
+        {
+          "canonical": "AppData",
+          "surface": "content of the application data"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "application data payload"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "application data contents present"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "data values within the application"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "available virtual memory"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "amount of free virtual memory"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "virtual memory available capacity"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "free virtual memory space"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop system local status is okay"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local resources healthy"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local connection functioning"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local subsystem normal"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop system network status is okay"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop network connection healthy"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop system connected to network correctly"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop network status normal"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "desktop print speed"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "printing speed on desktop"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "speed of desktop printer output"
+        },
+        {
+          "canonical": "DeskPrntSpd",
+          "surface": "desktop print rate"
+        },
+        {
+          "canonical": "DrvOK",
+          "surface": "driver functioning correctly"
+        },
+        {
+          "canonical": "DrvOK",
+          "surface": "driver operating normally"
+        },
+        {
+          "canonical": "DrvOK",
+          "surface": "driver health is good"
+        },
+        {
+          "canonical": "DrvOK",
+          "surface": "driver performing as expected"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "Enhanced Metafile output is valid"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "Enhanced Metafile output integrity confirmed"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "Enhanced Metafile format is acceptable"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "valid Enhanced Metafile output generated"
+        },
+        {
+          "canonical": "EPSGrphc",
+          "surface": "EPS graphic format present"
+        },
+        {
+          "canonical": "EPSGrphc",
+          "surface": "EPS graphics content detected"
+        },
+        {
+          "canonical": "EPSGrphc",
+          "surface": "EPS graphic file included"
+        },
+        {
+          "canonical": "EPSGrphc",
+          "surface": "presence of EPS graphic"
+        },
+        {
+          "canonical": "FntInstlltn",
+          "surface": "font installation status"
+        },
+        {
+          "canonical": "FntInstlltn",
+          "surface": "fonts installed correctly"
+        },
+        {
+          "canonical": "FntInstlltn",
+          "surface": "status of font installation"
+        },
+        {
+          "canonical": "FntInstlltn",
+          "surface": "font installation condition"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output produced"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output from print pipeline"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "outgoing Graphics Device Interface data sent"
+        },
+        {
+          "canonical": "GDIOUT",
+          "surface": "Graphics Device Interface output stage active"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "garbled output status"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "output is garbled"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "garbled output condition"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "general garbled output state"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "garbled PostScript output"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "PostScript output garbled"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "garbled PostScript print data"
+        },
+        {
+          "canonical": "GrbldPS",
+          "surface": "PostScript garbling condition"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local garbled output status"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local output is garbled"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "garbled local print output"
+        },
+        {
+          "canonical": "LclGrbld",
+          "surface": "local garbling condition"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network functioning correctly"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network connection healthy"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network status is normal"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network operates without issues"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "Non-PostScript graphic present"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "graphic in non-PostScript format detected"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "non-PostScript graphic content included"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "presence of non-PostScript graphic"
+        },
+        {
+          "canonical": "NnTTOK",
+          "surface": "Non-TrueType font status is okay"
+        },
+        {
+          "canonical": "NnTTOK",
+          "surface": "non-TrueType fonts functioning correctly"
+        },
+        {
+          "canonical": "NnTTOK",
+          "surface": "non-TrueType font rendering normal"
+        },
+        {
+          "canonical": "NnTTOK",
+          "surface": "non-TrueType font condition healthy"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network garbled output status"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network output is garbled"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "garbled network print output"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network garbling condition"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network speed"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network transmission speed"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "speed of network connection"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network data rate"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network configuration settings"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network setup parameters"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "configuration of network connection"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network settings profile"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC to printer connection established"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "link between computer and printer present"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "connection from PC to printer is active"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC-to-printer data link works"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic status"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "status of PostScript graphic rendering"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic processing condition"
+        },
+        {
+          "canonical": "PSGRAPHIC",
+          "surface": "PostScript graphic state"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "third identified problem indicator"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "third issue flag"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "problem number three marker"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "third problem indicator"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth identified problem indicator"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth issue flag"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "problem number five marker"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth problem indicator"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "sixth identified problem indicator"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "sixth issue flag"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "problem number six marker"
+        },
+        {
+          "canonical": "Problem6",
+          "surface": "sixth problem indicator"
+        },
+        {
+          "canonical": "PrtCbl",
+          "surface": "printer cable connection present"
+        },
+        {
+          "canonical": "PrtCbl",
+          "surface": "printer cable is connected"
+        },
+        {
+          "canonical": "PrtCbl",
+          "surface": "physical printer cable attached"
+        },
+        {
+          "canonical": "PrtCbl",
+          "surface": "cable connection to printer established"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "print data content"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "data content of print job"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "print data payload"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "contents to be printed"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "printer driver installed and operational"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "status of the printer driver software"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "printer driver component status"
+        },
+        {
+          "canonical": "PrtDriver",
+          "surface": "printer driver health"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory status"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "available memory in printer"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory condition"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory resource status"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "printer PostScript support enabled"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "PostScript capability on printer"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "printer can process PostScript"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "PostScript support available on printer"
+        },
+        {
+          "canonical": "PrtPaper",
+          "surface": "printer paper supply available"
+        },
+        {
+          "canonical": "PrtPaper",
+          "surface": "paper tray has stock"
+        },
+        {
+          "canonical": "PrtPaper",
+          "surface": "printer paper level adequate"
+        },
+        {
+          "canonical": "PrtPaper",
+          "surface": "availability of paper in the printer"
+        },
+        {
+          "canonical": "PrtPath",
+          "surface": "print path configuration"
+        },
+        {
+          "canonical": "PrtPath",
+          "surface": "print routing path set"
+        },
+        {
+          "canonical": "PrtPath",
+          "surface": "configured print pathway"
+        },
+        {
+          "canonical": "PrtPath",
+          "surface": "printer data path defined"
+        },
+        {
+          "canonical": "PrtPort",
+          "surface": "printer port status"
+        },
+        {
+          "canonical": "PrtPort",
+          "surface": "printer port is active"
+        },
+        {
+          "canonical": "PrtPort",
+          "surface": "communication port for printer functional"
+        },
+        {
+          "canonical": "PrtPort",
+          "surface": "printer port configuration and status"
+        },
+        {
+          "canonical": "PrtQueue",
+          "surface": "print queue status"
+        },
+        {
+          "canonical": "PrtQueue",
+          "surface": "print queue condition"
+        },
+        {
+          "canonical": "PrtQueue",
+          "surface": "status of queued print jobs"
+        },
+        {
+          "canonical": "PrtQueue",
+          "surface": "print queue backlog state"
+        },
+        {
+          "canonical": "PrtStatPaper",
+          "surface": "paper status on printer"
+        },
+        {
+          "canonical": "PrtStatPaper",
+          "surface": "printer paper condition"
+        },
+        {
+          "canonical": "PrtStatPaper",
+          "surface": "paper-related printer status"
+        },
+        {
+          "canonical": "PrtStatPaper",
+          "surface": "printer paper state indicator"
+        },
+        {
+          "canonical": "PrtStatToner",
+          "surface": "toner status on printer"
+        },
+        {
+          "canonical": "PrtStatToner",
+          "surface": "printer toner condition"
+        },
+        {
+          "canonical": "PrtStatToner",
+          "surface": "toner-related printer status"
+        },
+        {
+          "canonical": "PrtStatToner",
+          "surface": "printer toner state indicator"
+        },
+        {
+          "canonical": "PrtThread",
+          "surface": "print thread execution status"
+        },
+        {
+          "canonical": "PrtThread",
+          "surface": "print thread is active"
+        },
+        {
+          "canonical": "PrtThread",
+          "surface": "status of the printing thread"
+        },
+        {
+          "canonical": "PrtThread",
+          "surface": "print processing thread health"
+        },
+        {
+          "canonical": "REPEAT",
+          "surface": "repeat status"
+        },
+        {
+          "canonical": "REPEAT",
+          "surface": "repetition condition"
+        },
+        {
+          "canonical": "REPEAT",
+          "surface": "repeated operation indicator"
+        },
+        {
+          "canonical": "REPEAT",
+          "surface": "repeat occurrence state"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font status is okay"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType fonts functioning correctly"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font rendering normal"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font condition healthy"
+        },
+        {
+          "canonical": "TnrSpply",
+          "surface": "toner supply level"
+        },
+        {
+          "canonical": "TnrSpply",
+          "surface": "remaining toner amount"
+        },
+        {
+          "canonical": "TnrSpply",
+          "surface": "toner cartridge fill level"
+        },
+        {
+          "canonical": "TnrSpply",
+          "surface": "toner supply quantity"
+        },
+        {
+          "canonical": "GrbldOtpt",
+          "surface": "broad output is garbled state"
+        },
+        {
+          "canonical": "EMFOK",
+          "surface": "Enhanced Metafile output integrity"
+        },
+        {
+          "canonical": "DrvOK",
+          "surface": "Driver functioning correctly"
+        },
+        {
+          "canonical": "PrtPort",
+          "surface": "printer port was active"
+        },
+        {
+          "canonical": "EPSGrphc",
+          "surface": "Presence of EPS graphic"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network output is garbled condition"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "Free virtual memory space"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "Printer PostScript support enabled"
+        },
+        {
+          "canonical": "TnrSpply",
+          "surface": "Remaining toner amount"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network status normal"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "non-PostScript graphic present state"
+        },
+        {
+          "canonical": "PrtCbl",
+          "surface": "printer cable is connected condition"
+        }
+      ],
+      "words": 649,
+      "title": "Print Subsystem Operation Report — Desktop Output, Font Handling, and Network Print Path"
+    },
+    {
+      "file": "05_manual.json",
+      "style": "manual",
+      "assigned_chain_ids": [
+        4,
+        9,
+        14,
+        19,
+        24,
+        29,
+        34,
+        39,
+        44,
+        49,
+        54,
+        59,
+        64,
+        69,
+        74,
+        79
+      ],
+      "extra_edges": [
+        [
+          "NetPrint",
+          "Problem2"
+        ],
+        [
+          "NnPSGrphc",
+          "Problem4"
+        ]
+      ],
+      "planted_edges": [
+        [
+          "TrTypFnts",
+          "Problem5"
+        ],
+        [
+          "CmpltPgPrntd",
+          "IncmpltPS"
+        ],
+        [
+          "AvlblVrtlMmry",
+          "IncmpltPS"
+        ],
+        [
+          "CblPrtHrdwrOK",
+          "DS_LCLOK"
+        ],
+        [
+          "DS_NTOK",
+          "PC2PRT"
+        ],
+        [
+          "IncmpltPS",
+          "Problem3"
+        ],
+        [
+          "AppData",
+          "GDIIN"
+        ],
+        [
+          "CblPrtHrdwrOK",
+          "REPEAT"
+        ],
+        [
+          "AppData",
+          "DS_NTOK"
+        ],
+        [
+          "NtwrkCnfg",
+          "NtGrbld"
+        ],
+        [
+          "NtwrkCnfg",
+          "NtSpd"
+        ],
+        [
+          "NtwrkCnfg",
+          "DS_NTOK"
+        ],
+        [
+          "PrtPScript",
+          "AvlblVrtlMmry"
+        ],
+        [
+          "AvlblVrtlMmry",
+          "PSERRMEM"
+        ],
+        [
+          "NnPSGrphc",
+          "Problem4"
+        ],
+        [
+          "PrntngArOK",
+          "CmpltPgPrntd"
+        ],
+        [
+          "PrtPScript",
+          "Problem4"
+        ],
+        [
+          "NtwrkCnfg",
+          "NetOK"
+        ],
+        [
+          "PrtMem",
+          "PrtData"
+        ],
+        [
+          "PrtMem",
+          "CmpltPgPrntd"
+        ],
+        [
+          "PrtMem",
+          "PrtStatMem"
+        ],
+        [
+          "NetPrint",
+          "Problem2"
+        ]
+      ],
+      "spurious_edges": [],
+      "contradiction_bait_edges": [
+        {
+          "gold_ref": [
+            "PrntrAccptsTrtyp",
+            "TTOK"
+          ],
+          "wrong_direction": [
+            "TTOK",
+            "PrntrAccptsTrtyp"
+          ],
+          "true_doc": 0
+        }
+      ],
+      "aliases": [
+        {
+          "canonical": "AppData",
+          "surface": "content of the application data"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "application data payload"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "application data contents present"
+        },
+        {
+          "canonical": "AppData",
+          "surface": "data values within the application"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "available virtual memory"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "amount of free virtual memory"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "virtual memory available capacity"
+        },
+        {
+          "canonical": "AvlblVrtlMmry",
+          "surface": "free virtual memory space"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "cable and printer hardware functioning correctly"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "printer hardware and cabling healthy"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "cable plus printer hardware operational"
+        },
+        {
+          "canonical": "CblPrtHrdwrOK",
+          "surface": "printer hardware including cable in good condition"
+        },
+        {
+          "canonical": "CmpltPgPrntd",
+          "surface": "complete page has been printed"
+        },
+        {
+          "canonical": "CmpltPgPrntd",
+          "surface": "full page output finished"
+        },
+        {
+          "canonical": "CmpltPgPrntd",
+          "surface": "entire page printed successfully"
+        },
+        {
+          "canonical": "CmpltPgPrntd",
+          "surface": "complete printed page produced"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop system local status is okay"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local resources healthy"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local connection functioning"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local subsystem normal"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop system network status is okay"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop network connection healthy"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop system connected to network correctly"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop network status normal"
+        },
+        {
+          "canonical": "GDIIN",
+          "surface": "Graphics Device Interface input available"
+        },
+        {
+          "canonical": "GDIIN",
+          "surface": "Graphics Device Interface input stream present"
+        },
+        {
+          "canonical": "GDIIN",
+          "surface": "incoming Graphics Device Interface data received"
+        },
+        {
+          "canonical": "GDIIN",
+          "surface": "Graphics Device Interface input to print pipeline"
+        },
+        {
+          "canonical": "IncmpltPS",
+          "surface": "incomplete PostScript output"
+        },
+        {
+          "canonical": "IncmpltPS",
+          "surface": "PostScript output incomplete"
+        },
+        {
+          "canonical": "IncmpltPS",
+          "surface": "partial PostScript output"
+        },
+        {
+          "canonical": "IncmpltPS",
+          "surface": "PostScript output missing data"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network functioning correctly"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network connection healthy"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network status is normal"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network operates without issues"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "network printing capability enabled"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "can print over the network"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "network print functionality available"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "ability to send print jobs via network"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "Non-PostScript graphic present"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "graphic in non-PostScript format detected"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "non-PostScript graphic content included"
+        },
+        {
+          "canonical": "NnPSGrphc",
+          "surface": "presence of non-PostScript graphic"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network garbled output status"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network output is garbled"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "garbled network print output"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network garbling condition"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network speed"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network transmission speed"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "speed of network connection"
+        },
+        {
+          "canonical": "NtSpd",
+          "surface": "network data rate"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network configuration settings"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network setup parameters"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "configuration of network connection"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "network settings profile"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC to printer connection established"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "link between computer and printer present"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "connection from PC to printer is active"
+        },
+        {
+          "canonical": "PC2PRT",
+          "surface": "PC-to-printer data link works"
+        },
+        {
+          "canonical": "PSERRMEM",
+          "surface": "PostScript memory error"
+        },
+        {
+          "canonical": "PSERRMEM",
+          "surface": "PostScript memory fault"
+        },
+        {
+          "canonical": "PSERRMEM",
+          "surface": "memory error in PostScript processing"
+        },
+        {
+          "canonical": "PSERRMEM",
+          "surface": "PostScript out-of-memory condition"
+        },
+        {
+          "canonical": "PrntngArOK",
+          "surface": "printing area is correct"
+        },
+        {
+          "canonical": "PrntngArOK",
+          "surface": "printable area correctly set"
+        },
+        {
+          "canonical": "PrntngArOK",
+          "surface": "print region configuration correct"
+        },
+        {
+          "canonical": "PrntngArOK",
+          "surface": "printing area proper"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "printer accepts TrueType fonts"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "printer supports TrueType font format"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "TrueType fonts accepted by printer"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "printer can handle TrueType fonts"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second identified problem indicator"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second issue flag"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "problem number two marker"
+        },
+        {
+          "canonical": "Problem2",
+          "surface": "second problem indicator"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "third identified problem indicator"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "third issue flag"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "problem number three marker"
+        },
+        {
+          "canonical": "Problem3",
+          "surface": "third problem indicator"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "fourth identified problem indicator"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "fourth issue flag"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "problem number four marker"
+        },
+        {
+          "canonical": "Problem4",
+          "surface": "fourth problem indicator"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth identified problem indicator"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth issue flag"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "problem number five marker"
+        },
+        {
+          "canonical": "Problem5",
+          "surface": "fifth problem indicator"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "print data content"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "data content of print job"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "print data payload"
+        },
+        {
+          "canonical": "PrtData",
+          "surface": "contents to be printed"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory status"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "available memory in printer"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory condition"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory resource status"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "printer PostScript support enabled"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "PostScript capability on printer"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "printer can process PostScript"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "PostScript support available on printer"
+        },
+        {
+          "canonical": "PrtStatMem",
+          "surface": "memory status on printer"
+        },
+        {
+          "canonical": "PrtStatMem",
+          "surface": "printer memory subsystem condition"
+        },
+        {
+          "canonical": "PrtStatMem",
+          "surface": "memory-related printer status"
+        },
+        {
+          "canonical": "PrtStatMem",
+          "surface": "printer memory state indicator"
+        },
+        {
+          "canonical": "REPEAT",
+          "surface": "repeat status"
+        },
+        {
+          "canonical": "REPEAT",
+          "surface": "repetition condition"
+        },
+        {
+          "canonical": "REPEAT",
+          "surface": "repeated operation indicator"
+        },
+        {
+          "canonical": "REPEAT",
+          "surface": "repeat occurrence state"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font status is okay"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType fonts functioning correctly"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font rendering normal"
+        },
+        {
+          "canonical": "TTOK",
+          "surface": "TrueType font condition healthy"
+        },
+        {
+          "canonical": "TrTypFnts",
+          "surface": "TrueType fonts present"
+        },
+        {
+          "canonical": "TrTypFnts",
+          "surface": "TrueType font availability"
+        },
+        {
+          "canonical": "TrTypFnts",
+          "surface": "TrueType font files included"
+        },
+        {
+          "canonical": "TrTypFnts",
+          "surface": "presence of TrueType fonts"
+        },
+        {
+          "canonical": "CmpltPgPrntd",
+          "surface": "complete printed page produced signal"
+        },
+        {
+          "canonical": "DS_LCLOK",
+          "surface": "desktop local resources healthy state"
+        },
+        {
+          "canonical": "DS_NTOK",
+          "surface": "desktop network connection healthy state"
+        },
+        {
+          "canonical": "IncmpltPS",
+          "surface": "incomplete PostScript output marker"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network functioning correctly report"
+        },
+        {
+          "canonical": "NetOK",
+          "surface": "network operates without issues indication"
+        },
+        {
+          "canonical": "NetPrint",
+          "surface": "Network printing capability enabled"
+        },
+        {
+          "canonical": "NtGrbld",
+          "surface": "network output is garbled condition"
+        },
+        {
+          "canonical": "NtwrkCnfg",
+          "surface": "Network configuration settings"
+        },
+        {
+          "canonical": "PrntrAccptsTrtyp",
+          "surface": "the printer to accept TrueType fonts"
+        },
+        {
+          "canonical": "PrtMem",
+          "surface": "printer memory resource"
+        },
+        {
+          "canonical": "PrtPScript",
+          "surface": "Printer PostScript support enabled"
+        }
+      ],
+      "words": 508,
+      "title": "Networked Printing Subsystem: Operating Description and Fault Status Logic"
+    }
+  ],
+  "dry_run": false
+}

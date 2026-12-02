@@ -20,6 +20,9 @@ the current D2C runtime.
 
 ## Data
 
-The repository does not redistribute third-party CSB reports, generated corpora,
-or experiment outputs. Users are responsible for obtaining those materials and
-for complying with their source licenses.
+`datasets/controlled/` contains the synthetic gold-by-construction documents used
+in the controlled experiments. `datasets/csb/` contains the extracted input
+documents and public U.S. Chemical Safety Board investigation PDFs used in the
+CSB experiments. Generated artifacts, caches, and experiment outputs are not
+included. Users remain responsible for complying with the source materials
+licenses and attribution requirements.

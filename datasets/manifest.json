@@ -1,0 +1,151 @@
+{
+  "version": "D2C bundled experiment documents",
+  "source_note": "Controlled corpora are gold-by-construction synthetic documents. CSB source files are public U.S. Chemical Safety Board investigation reports; JSON documents are extracted text windows derived from those reports.",
+  "controlled": {
+    "water": {
+      "theme": "industrial water treatment plant process",
+      "documents_dir": "datasets/controlled/water/documents",
+      "gold_manifest": "datasets/controlled/water/gold_manifest.json"
+    },
+    "win95pts": {
+      "theme": "printer hardware and software troubleshooting",
+      "documents_dir": "datasets/controlled/win95pts/documents",
+      "gold_manifest": "datasets/controlled/win95pts/gold_manifest.json"
+    }
+  },
+  "csb": {
+    "bp_texas_city": {
+      "name": "BP Texas City refinery explosion",
+      "theme": "CSB bp Texas City, process safety, management systems and regulatory oversight",
+      "documents_dir": "datasets/csb/bp_texas_city/documents",
+      "source_pdf_dir": "datasets/csb/bp_texas_city/source_pdfs",
+      "documents": [
+        "01_csb_final_report.json",
+        "02_baker_panel_report.json",
+        "03_board_public_meeting_2007.json",
+        "04_community_meeting_2005.json",
+        "05_lead_investigator_statement.json",
+        "06_chair_statement_panel.json"
+      ],
+      "source_pdfs": [
+        "01_csb_final_report.pdf",
+        "02_baker_panel_report.pdf",
+        "03_board_public_meeting_2007.pdf",
+        "04_community_meeting_2005.pdf",
+        "05_lead_investigator_statement.pdf",
+        "06_chair_statement_panel.pdf"
+      ],
+      "corpus_summary": "datasets/csb/bp_texas_city/corpus_summary.json"
+    },
+    "dust": {
+      "name": "Combustible dust incident reports",
+      "theme": "CSB combustible dust incident reports",
+      "documents_dir": "datasets/csb/dust/documents",
+      "source_pdf_dir": "datasets/csb/dust/source_pdfs",
+      "documents": [
+        "01_imperial_sugar_2008.json",
+        "02_west_pharmaceutical_2003.json",
+        "03_cta_acoustics_2003.json",
+        "04_hayes_lemmerz_2003.json",
+        "05_hoeganaes_2011.json"
+      ],
+      "source_pdfs": [
+        "01_imperial_sugar_2008.pdf",
+        "02_west_pharmaceutical_2003.pdf",
+        "03_cta_acoustics_2003.pdf",
+        "04_hayes_lemmerz_2003.pdf",
+        "05_hoeganaes_2011.pdf"
+      ]
+    },
+    "hotwork": {
+      "name": "Hot work tank explosion incident reports",
+      "theme": "CSB hot work tank explosion incident reports",
+      "documents_dir": "datasets/csb/hotwork/documents",
+      "source_pdf_dir": "datasets/csb/hotwork/source_pdfs",
+      "documents": [
+        "01_motiva_2001.json",
+        "02_pca_deridder_2017.json",
+        "03_dupont_buffalo_2010.json",
+        "04_bethune_2006.json",
+        "05_pca_tomahawk_2008.json"
+      ],
+      "source_pdfs": [
+        "01_motiva_2001.pdf",
+        "02_pca_deridder_2017.pdf",
+        "03_dupont_buffalo_2010.pdf",
+        "04_bethune_2006.pdf",
+        "05_pca_tomahawk_2008.pdf"
+      ]
+    },
+    "macondo": {
+      "name": "Macondo / Deepwater Horizon blowout and explosion",
+      "theme": "CSB Macondo blowout, well control, human factors and regulatory safety management",
+      "documents_dir": "datasets/csb/macondo/documents",
+      "source_pdf_dir": "datasets/csb/macondo/source_pdfs",
+      "documents": [
+        "01_macondo_overview.json",
+        "02_macondo_vol1.json",
+        "03_macondo_vol2.json",
+        "04_macondo_vol3.json",
+        "05_macondo_vol4.json",
+        "06_macondo_exec_summary.json",
+        "07_macondo_public_meeting_2014.json",
+        "08_macondo_safety_indicators_2012.json",
+        "09_macondo_monitoring.json"
+      ],
+      "source_pdfs": [
+        "01_macondo_overview.pdf",
+        "02_macondo_vol1.pdf",
+        "03_macondo_vol2.pdf",
+        "04_macondo_vol3.pdf",
+        "05_macondo_vol4.pdf",
+        "06_macondo_exec_summary.pdf",
+        "07_macondo_public_meeting_2014.pdf",
+        "08_macondo_safety_indicators_2012.pdf",
+        "09_hopkins_monitoring.pdf"
+      ],
+      "corpus_summary": "datasets/csb/macondo/corpus_summary.json"
+    },
+    "reactive": {
+      "name": "Reactive chemical runaway incident reports",
+      "theme": "CSB reactive chemical runaway incident reports",
+      "documents_dir": "datasets/csb/reactive/documents",
+      "source_pdf_dir": "datasets/csb/reactive/source_pdfs",
+      "documents": [
+        "01_t2_2007.json",
+        "02_morton_1998.json",
+        "03_mfg_2004.json",
+        "04_synthron_2006.json",
+        "05_first_chemical_2002.json"
+      ],
+      "source_pdfs": [
+        "01_t2_2007.pdf",
+        "02_morton_1998.pdf",
+        "03_mfg_2004.pdf",
+        "04_synthron_2006.pdf",
+        "05_first_chemical_2002.pdf"
+      ]
+    },
+    "west_fertilizer": {
+      "name": "West Fertilizer explosion and fire",
+      "theme": "CSB West Fertilizer explosion and fire, ammonium nitrate storage, emergency response and regulation",
+      "documents_dir": "datasets/csb/west_fertilizer/documents",
+      "source_pdf_dir": "datasets/csb/west_fertilizer/source_pdfs",
+      "documents": [
+        "01_west_preliminary_findings.json",
+        "02_west_final_report.json",
+        "03_west_public_meeting_2014.json",
+        "04_west_public_meeting_2016.json",
+        "05_west_incident_support_report.json"
+      ],
+      "source_pdfs": [
+        "01_west_preliminary_findings.pdf",
+        "02_west_final_report.pdf",
+        "03_west_public_meeting_2014.pdf",
+        "04_west_public_meeting_2016.pdf",
+        "05_west_incident_support_report.pdf"
+      ],
+      "corpus_summary": "datasets/csb/west_fertilizer/corpus_summary.json"
+    }
+  }
+}

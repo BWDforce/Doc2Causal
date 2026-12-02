@@ -30,7 +30,7 @@ Doc2Causal 将一组工程文档构造为可承载证据、可移植到 RDF 的�
 |   |-- tools/        消费者、重放、校验与分析工具
 |   |-- config.json   默认 API/模型配置
 |   `-- pyproject.toml
-|-- vendor/           LangExtract 运行时兼容层
+|-- datasets/         实验文档与原始 PDF\n|-- vendor/           LangExtract 运行时兼容层
 |-- CITATION.cff
 |-- LICENSE
 |-- NOTICE.md
@@ -39,6 +39,22 @@ Doc2Causal 将一组工程文档构造为可承载证据、可移植到 RDF 的�
 `-- requirements.txt
 ```
 
+## 内置实验文档
+
+实验使用的文档集已放入 `datasets/`：
+
+| 语料组 | 输入目录 | 用途 |
+|---|---|---|
+| water | `datasets/controlled/water/documents/` | gold-by-construction 受控语料 |
+| win95pts | `datasets/controlled/win95pts/documents/` | gold-by-construction 受控语料 |
+| bp_texas_city | `datasets/csb/bp_texas_city/documents/` | 真实 CSB 报告组 |
+| dust | `datasets/csb/dust/documents/` | 真实 CSB 报告组 |
+| hotwork | `datasets/csb/hotwork/documents/` | 真实 CSB 报告组及案例研究 |
+| macondo | `datasets/csb/macondo/documents/` | 真实 CSB 报告组 |
+| reactive | `datasets/csb/reactive/documents/` | 真实 CSB 报告组 |
+| west_fertilizer | `datasets/csb/west_fertilizer/documents/` | 真实 CSB 报告组 |
+
+water 和 win95pts 各包含 5 个 JSON 文档以及 `gold_manifest.json`。六个 CSB 组包含抽取后的 JSON 文档，并在 `source_pdfs/` 中保存公开的 CSB 原始 PDF；抽取命令直接读取 `documents/*.json`，不直接读取 PDF。详细文件清单和使用命令见 `datasets/README.md` 与 `datasets/manifest.json`。
 ## 环境要求
 
 - Git

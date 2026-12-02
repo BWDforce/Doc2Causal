@@ -1,0 +1,3001 @@
+{
+  "dag": "water",
+  "seed": 1,
+  "n_docs": 5,
+  "temperature": 0.8,
+  "model": "deepseek-v4-pro",
+  "base_url": "https://api.deepseek.com",
+  "input_dir": "data\\Test-text\\input\\goldgen_gen5\\water",
+  "generator_version": "gen2",
+  "alias_mode": "dict",
+  "context_window": 131072,
+  "max_words": null,
+  "variant_level": 2,
+  "spurious_policy": "contradiction bait: reversed-direction claims of true gold edges, planted in a later document so cross-document conflict arbitration can resolve them (majority vote, earliest tie-break)",
+  "theme": {
+    "id": "water",
+    "label": "industrial water treatment plant",
+    "extract_theme": "industrial water treatment plant process"
+  },
+  "gold_nodes": [
+    "C_NI_12_00",
+    "CKNI_12_00",
+    "CBODD_12_00",
+    "CKND_12_00",
+    "CNOD_12_00",
+    "CBODN_12_00",
+    "CKNN_12_00",
+    "CNON_12_00",
+    "C_NI_12_15",
+    "CKNI_12_15",
+    "CBODD_12_15",
+    "CKND_12_15",
+    "CNOD_12_15",
+    "CBODN_12_15",
+    "CKNN_12_15",
+    "CNON_12_15",
+    "C_NI_12_30",
+    "CKNI_12_30",
+    "CBODD_12_30",
+    "CKND_12_30",
+    "CNOD_12_30",
+    "CBODN_12_30",
+    "CKNN_12_30",
+    "CNON_12_30",
+    "C_NI_12_45",
+    "CKNI_12_45",
+    "CBODD_12_45",
+    "CKND_12_45",
+    "CNOD_12_45",
+    "CBODN_12_45",
+    "CKNN_12_45",
+    "CNON_12_45"
+  ],
+  "gold_edges": [
+    [
+      "C_NI_12_00",
+      "C_NI_12_15"
+    ],
+    [
+      "CKNI_12_00",
+      "CKNI_12_15"
+    ],
+    [
+      "C_NI_12_00",
+      "CBODD_12_15"
+    ],
+    [
+      "CKNI_12_00",
+      "CBODD_12_15"
+    ],
+    [
+      "CBODD_12_00",
+      "CBODD_12_15"
+    ],
+    [
+      "CNOD_12_00",
+      "CBODD_12_15"
+    ],
+    [
+      "CBODN_12_00",
+      "CBODD_12_15"
+    ],
+    [
+      "CKNI_12_00",
+      "CKND_12_15"
+    ],
+    [
+      "CKND_12_00",
+      "CKND_12_15"
+    ],
+    [
+      "CKNN_12_00",
+      "CKND_12_15"
+    ],
+    [
+      "CBODD_12_00",
+      "CNOD_12_15"
+    ],
+    [
+      "CNOD_12_00",
+      "CNOD_12_15"
+    ],
+    [
+      "CNON_12_00",
+      "CNOD_12_15"
+    ],
+    [
+      "CBODD_12_00",
+      "CBODN_12_15"
+    ],
+    [
+      "CBODN_12_00",
+      "CBODN_12_15"
+    ],
+    [
+      "CNON_12_00",
+      "CBODN_12_15"
+    ],
+    [
+      "CKND_12_00",
+      "CKNN_12_15"
+    ],
+    [
+      "CKNN_12_00",
+      "CKNN_12_15"
+    ],
+    [
+      "CNOD_12_00",
+      "CNON_12_15"
+    ],
+    [
+      "CBODN_12_00",
+      "CNON_12_15"
+    ],
+    [
+      "CKNN_12_00",
+      "CNON_12_15"
+    ],
+    [
+      "CNON_12_00",
+      "CNON_12_15"
+    ],
+    [
+      "C_NI_12_15",
+      "C_NI_12_30"
+    ],
+    [
+      "CKNI_12_15",
+      "CKNI_12_30"
+    ],
+    [
+      "C_NI_12_15",
+      "CBODD_12_30"
+    ],
+    [
+      "CKNI_12_15",
+      "CBODD_12_30"
+    ],
+    [
+      "CBODD_12_15",
+      "CBODD_12_30"
+    ],
+    [
+      "CNOD_12_15",
+      "CBODD_12_30"
+    ],
+    [
+      "CBODN_12_15",
+      "CBODD_12_30"
+    ],
+    [
+      "CKNI_12_15",
+      "CKND_12_30"
+    ],
+    [
+      "CKND_12_15",
+      "CKND_12_30"
+    ],
+    [
+      "CKNN_12_15",
+      "CKND_12_30"
+    ],
+    [
+      "CBODD_12_15",
+      "CNOD_12_30"
+    ],
+    [
+      "CNOD_12_15",
+      "CNOD_12_30"
+    ],
+    [
+      "CNON_12_15",
+      "CNOD_12_30"
+    ],
+    [
+      "CBODD_12_15",
+      "CBODN_12_30"
+    ],
+    [
+      "CBODN_12_15",
+      "CBODN_12_30"
+    ],
+    [
+      "CNON_12_15",
+      "CBODN_12_30"
+    ],
+    [
+      "CKND_12_15",
+      "CKNN_12_30"
+    ],
+    [
+      "CKNN_12_15",
+      "CKNN_12_30"
+    ],
+    [
+      "CNOD_12_15",
+      "CNON_12_30"
+    ],
+    [
+      "CBODN_12_15",
+      "CNON_12_30"
+    ],
+    [
+      "CKNN_12_15",
+      "CNON_12_30"
+    ],
+    [
+      "CNON_12_15",
+      "CNON_12_30"
+    ],
+    [
+      "C_NI_12_30",
+      "C_NI_12_45"
+    ],
+    [
+      "CKNI_12_30",
+      "CKNI_12_45"
+    ],
+    [
+      "C_NI_12_30",
+      "CBODD_12_45"
+    ],
+    [
+      "CKNI_12_30",
+      "CBODD_12_45"
+    ],
+    [
+      "CBODD_12_30",
+      "CBODD_12_45"
+    ],
+    [
+      "CNOD_12_30",
+      "CBODD_12_45"
+    ],
+    [
+      "CBODN_12_30",
+      "CBODD_12_45"
+    ],
+    [
+      "CKNI_12_30",
+      "CKND_12_45"
+    ],
+    [
+      "CKND_12_30",
+      "CKND_12_45"
+    ],
+    [
+      "CKNN_12_30",
+      "CKND_12_45"
+    ],
+    [
+      "CBODD_12_30",
+      "CNOD_12_45"
+    ],
+    [
+      "CNOD_12_30",
+      "CNOD_12_45"
+    ],
+    [
+      "CNON_12_30",
+      "CNOD_12_45"
+    ],
+    [
+      "CBODD_12_30",
+      "CBODN_12_45"
+    ],
+    [
+      "CBODN_12_30",
+      "CBODN_12_45"
+    ],
+    [
+      "CNON_12_30",
+      "CBODN_12_45"
+    ],
+    [
+      "CKND_12_30",
+      "CKNN_12_45"
+    ],
+    [
+      "CKNN_12_30",
+      "CKNN_12_45"
+    ],
+    [
+      "CNOD_12_30",
+      "CNON_12_45"
+    ],
+    [
+      "CBODN_12_30",
+      "CNON_12_45"
+    ],
+    [
+      "CKNN_12_30",
+      "CNON_12_45"
+    ],
+    [
+      "CNON_12_30",
+      "CNON_12_45"
+    ]
+  ],
+  "chains": [
+    {
+      "id": 0,
+      "path": [
+        "C_NI_12_00",
+        "C_NI_12_15",
+        "C_NI_12_30",
+        "C_NI_12_45"
+      ],
+      "edges": [
+        [
+          "C_NI_12_00",
+          "C_NI_12_15"
+        ],
+        [
+          "C_NI_12_15",
+          "C_NI_12_30"
+        ],
+        [
+          "C_NI_12_30",
+          "C_NI_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 1,
+      "path": [
+        "CKNI_12_00",
+        "CKNI_12_15",
+        "CKNI_12_30",
+        "CKNI_12_45"
+      ],
+      "edges": [
+        [
+          "CKNI_12_00",
+          "CKNI_12_15"
+        ],
+        [
+          "CKNI_12_15",
+          "CKNI_12_30"
+        ],
+        [
+          "CKNI_12_30",
+          "CKNI_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "path": [
+        "C_NI_12_00",
+        "CBODD_12_15",
+        "CNOD_12_30",
+        "CBODD_12_45"
+      ],
+      "edges": [
+        [
+          "C_NI_12_00",
+          "CBODD_12_15"
+        ],
+        [
+          "CBODD_12_15",
+          "CNOD_12_30"
+        ],
+        [
+          "CNOD_12_30",
+          "CBODD_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "path": [
+        "CKNI_12_00",
+        "CBODD_12_15",
+        "CBODD_12_30",
+        "CBODD_12_45"
+      ],
+      "edges": [
+        [
+          "CKNI_12_00",
+          "CBODD_12_15"
+        ],
+        [
+          "CBODD_12_15",
+          "CBODD_12_30"
+        ],
+        [
+          "CBODD_12_30",
+          "CBODD_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "path": [
+        "CBODD_12_00",
+        "CBODD_12_15",
+        "CBODN_12_30",
+        "CBODD_12_45"
+      ],
+      "edges": [
+        [
+          "CBODD_12_00",
+          "CBODD_12_15"
+        ],
+        [
+          "CBODD_12_15",
+          "CBODN_12_30"
+        ],
+        [
+          "CBODN_12_30",
+          "CBODD_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "path": [
+        "CKND_12_00",
+        "CKNN_12_15",
+        "CKNN_12_30",
+        "CKND_12_45"
+      ],
+      "edges": [
+        [
+          "CKND_12_00",
+          "CKNN_12_15"
+        ],
+        [
+          "CKNN_12_15",
+          "CKNN_12_30"
+        ],
+        [
+          "CKNN_12_30",
+          "CKND_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "path": [
+        "CKNN_12_00",
+        "CKNN_12_15",
+        "CKND_12_30",
+        "CKND_12_45"
+      ],
+      "edges": [
+        [
+          "CKNN_12_00",
+          "CKNN_12_15"
+        ],
+        [
+          "CKNN_12_15",
+          "CKND_12_30"
+        ],
+        [
+          "CKND_12_30",
+          "CKND_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "path": [
+        "CNOD_12_00",
+        "CNON_12_15",
+        "CNOD_12_30",
+        "CNOD_12_45"
+      ],
+      "edges": [
+        [
+          "CNOD_12_00",
+          "CNON_12_15"
+        ],
+        [
+          "CNON_12_15",
+          "CNOD_12_30"
+        ],
+        [
+          "CNOD_12_30",
+          "CNOD_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "path": [
+        "CBODN_12_00",
+        "CNON_12_15",
+        "CNON_12_30",
+        "CNOD_12_45"
+      ],
+      "edges": [
+        [
+          "CBODN_12_00",
+          "CNON_12_15"
+        ],
+        [
+          "CNON_12_15",
+          "CNON_12_30"
+        ],
+        [
+          "CNON_12_30",
+          "CNOD_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "path": [
+        "CBODD_12_00",
+        "CNOD_12_15",
+        "CBODD_12_30",
+        "CNOD_12_45"
+      ],
+      "edges": [
+        [
+          "CBODD_12_00",
+          "CNOD_12_15"
+        ],
+        [
+          "CNOD_12_15",
+          "CBODD_12_30"
+        ],
+        [
+          "CBODD_12_30",
+          "CNOD_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "path": [
+        "CNOD_12_00",
+        "CNOD_12_15",
+        "CNON_12_30",
+        "CBODN_12_45"
+      ],
+      "edges": [
+        [
+          "CNOD_12_00",
+          "CNOD_12_15"
+        ],
+        [
+          "CNOD_12_15",
+          "CNON_12_30"
+        ],
+        [
+          "CNON_12_30",
+          "CBODN_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "path": [
+        "CBODD_12_00",
+        "CBODN_12_15",
+        "CBODD_12_30",
+        "CBODN_12_45"
+      ],
+      "edges": [
+        [
+          "CBODD_12_00",
+          "CBODN_12_15"
+        ],
+        [
+          "CBODN_12_15",
+          "CBODD_12_30"
+        ],
+        [
+          "CBODD_12_30",
+          "CBODN_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 12,
+      "path": [
+        "CKNN_12_00",
+        "CNON_12_15",
+        "CBODN_12_30",
+        "CBODN_12_45"
+      ],
+      "edges": [
+        [
+          "CKNN_12_00",
+          "CNON_12_15"
+        ],
+        [
+          "CNON_12_15",
+          "CBODN_12_30"
+        ],
+        [
+          "CBODN_12_30",
+          "CBODN_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "path": [
+        "CKNI_12_00",
+        "CKND_12_15",
+        "CKNN_12_30",
+        "CKNN_12_45"
+      ],
+      "edges": [
+        [
+          "CKNI_12_00",
+          "CKND_12_15"
+        ],
+        [
+          "CKND_12_15",
+          "CKNN_12_30"
+        ],
+        [
+          "CKNN_12_30",
+          "CKNN_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 14,
+      "path": [
+        "CKND_12_00",
+        "CKND_12_15",
+        "CKND_12_30",
+        "CKNN_12_45"
+      ],
+      "edges": [
+        [
+          "CKND_12_00",
+          "CKND_12_15"
+        ],
+        [
+          "CKND_12_15",
+          "CKND_12_30"
+        ],
+        [
+          "CKND_12_30",
+          "CKNN_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 15,
+      "path": [
+        "CNON_12_00",
+        "CNOD_12_15",
+        "CNOD_12_30",
+        "CNON_12_45"
+      ],
+      "edges": [
+        [
+          "CNON_12_00",
+          "CNOD_12_15"
+        ],
+        [
+          "CNOD_12_15",
+          "CNOD_12_30"
+        ],
+        [
+          "CNOD_12_30",
+          "CNON_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 16,
+      "path": [
+        "CBODN_12_00",
+        "CBODN_12_15",
+        "CNON_12_30",
+        "CNON_12_45"
+      ],
+      "edges": [
+        [
+          "CBODN_12_00",
+          "CBODN_12_15"
+        ],
+        [
+          "CBODN_12_15",
+          "CNON_12_30"
+        ],
+        [
+          "CNON_12_30",
+          "CNON_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 17,
+      "path": [
+        "CNON_12_00",
+        "CBODN_12_15",
+        "CBODN_12_30",
+        "CNON_12_45"
+      ],
+      "edges": [
+        [
+          "CNON_12_00",
+          "CBODN_12_15"
+        ],
+        [
+          "CBODN_12_15",
+          "CBODN_12_30"
+        ],
+        [
+          "CBODN_12_30",
+          "CNON_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 18,
+      "path": [
+        "CNOD_12_00",
+        "CBODD_12_15"
+      ],
+      "edges": [
+        [
+          "CNOD_12_00",
+          "CBODD_12_15"
+        ]
+      ]
+    },
+    {
+      "id": 19,
+      "path": [
+        "CBODN_12_00",
+        "CBODD_12_15"
+      ],
+      "edges": [
+        [
+          "CBODN_12_00",
+          "CBODD_12_15"
+        ]
+      ]
+    },
+    {
+      "id": 20,
+      "path": [
+        "CKNN_12_00",
+        "CKND_12_15"
+      ],
+      "edges": [
+        [
+          "CKNN_12_00",
+          "CKND_12_15"
+        ]
+      ]
+    },
+    {
+      "id": 21,
+      "path": [
+        "CNON_12_00",
+        "CNON_12_15"
+      ],
+      "edges": [
+        [
+          "CNON_12_00",
+          "CNON_12_15"
+        ]
+      ]
+    },
+    {
+      "id": 22,
+      "path": [
+        "C_NI_12_15",
+        "CBODD_12_30"
+      ],
+      "edges": [
+        [
+          "C_NI_12_15",
+          "CBODD_12_30"
+        ]
+      ]
+    },
+    {
+      "id": 23,
+      "path": [
+        "CKNI_12_15",
+        "CBODD_12_30"
+      ],
+      "edges": [
+        [
+          "CKNI_12_15",
+          "CBODD_12_30"
+        ]
+      ]
+    },
+    {
+      "id": 24,
+      "path": [
+        "CKNI_12_15",
+        "CKND_12_30"
+      ],
+      "edges": [
+        [
+          "CKNI_12_15",
+          "CKND_12_30"
+        ]
+      ]
+    },
+    {
+      "id": 25,
+      "path": [
+        "CKNN_12_15",
+        "CNON_12_30"
+      ],
+      "edges": [
+        [
+          "CKNN_12_15",
+          "CNON_12_30"
+        ]
+      ]
+    },
+    {
+      "id": 26,
+      "path": [
+        "C_NI_12_30",
+        "CBODD_12_45"
+      ],
+      "edges": [
+        [
+          "C_NI_12_30",
+          "CBODD_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 27,
+      "path": [
+        "CKNI_12_30",
+        "CBODD_12_45"
+      ],
+      "edges": [
+        [
+          "CKNI_12_30",
+          "CBODD_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 28,
+      "path": [
+        "CKNI_12_30",
+        "CKND_12_45"
+      ],
+      "edges": [
+        [
+          "CKNI_12_30",
+          "CKND_12_45"
+        ]
+      ]
+    },
+    {
+      "id": 29,
+      "path": [
+        "CKNN_12_30",
+        "CNON_12_45"
+      ],
+      "edges": [
+        [
+          "CKNN_12_30",
+          "CNON_12_45"
+        ]
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "file": "01_manual.json",
+      "style": "manual",
+      "assigned_chain_ids": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "extra_edges": [
+        [
+          "CBODD_12_00",
+          "CNOD_12_15"
+        ],
+        [
+          "CKNN_12_30",
+          "CKNN_12_45"
+        ]
+      ],
+      "planted_edges": [
+        [
+          "CKNN_12_15",
+          "CNON_12_30"
+        ],
+        [
+          "CNOD_12_00",
+          "CNOD_12_15"
+        ],
+        [
+          "CNON_12_00",
+          "CNOD_12_15"
+        ],
+        [
+          "CNOD_12_15",
+          "CNON_12_30"
+        ],
+        [
+          "CNON_12_30",
+          "CBODN_12_45"
+        ],
+        [
+          "CKNN_12_15",
+          "CKNN_12_30"
+        ],
+        [
+          "CKNN_12_30",
+          "CKNN_12_45"
+        ],
+        [
+          "CKND_12_00",
+          "CKNN_12_15"
+        ],
+        [
+          "C_NI_12_00",
+          "C_NI_12_15"
+        ],
+        [
+          "CBODD_12_00",
+          "CNOD_12_15"
+        ],
+        [
+          "C_NI_12_15",
+          "C_NI_12_30"
+        ],
+        [
+          "CKNN_12_00",
+          "CKND_12_15"
+        ],
+        [
+          "C_NI_12_30",
+          "C_NI_12_45"
+        ],
+        [
+          "CKNN_12_30",
+          "CKND_12_45"
+        ],
+        [
+          "CNOD_12_15",
+          "CNOD_12_30"
+        ],
+        [
+          "CNOD_12_30",
+          "CNON_12_45"
+        ]
+      ],
+      "spurious_edges": [],
+      "contradiction_bait_edges": [],
+      "aliases": [
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "dissolved biochemical oxygen demand at 12:00"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "12:00 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "biochemical oxygen demand in dissolved form at 12:00"
+        },
+        {
+          "canonical": "CBODN_12_45",
+          "surface": "nitrogenous biochemical oxygen demand at 12:45"
+        },
+        {
+          "canonical": "CBODN_12_45",
+          "surface": "12:45 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_45",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:45"
+        },
+        {
+          "canonical": "CKND_12_00",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CKND_12_00",
+          "surface": "12:00 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_00",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:00"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "12:15 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:15"
+        },
+        {
+          "canonical": "CKND_12_45",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CKND_12_45",
+          "surface": "12:45 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_45",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:45"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "total Kjeldahl nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "12:00 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:00"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "total Kjeldahl nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "12:15 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:15"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "total Kjeldahl nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "12:30 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:30"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "total Kjeldahl nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "12:45 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:45"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "dissolved organic nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "12:00 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "concentration of dissolved organic nitrogen at 12:00"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "dissolved organic nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "12:15 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "concentration of dissolved organic nitrogen at 12:15"
+        },
+        {
+          "canonical": "CNOD_12_30",
+          "surface": "dissolved organic nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CNOD_12_30",
+          "surface": "12:30 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_30",
+          "surface": "concentration of dissolved organic nitrogen at 12:30"
+        },
+        {
+          "canonical": "CNON_12_00",
+          "surface": "total organic nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CNON_12_00",
+          "surface": "12:00 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_00",
+          "surface": "concentration of total organic nitrogen at 12:00"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "total organic nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "12:30 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "concentration of total organic nitrogen at 12:30"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "total organic nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "12:45 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "concentration of total organic nitrogen at 12:45"
+        },
+        {
+          "canonical": "C_NI_12_00",
+          "surface": "Nitrite nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "C_NI_12_00",
+          "surface": "12:00 nitrite nitrogen level"
+        },
+        {
+          "canonical": "C_NI_12_00",
+          "surface": "concentration of nitrite nitrogen measured at 12:00"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "Nitrite nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "12:15 nitrite nitrogen level"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "concentration of nitrite nitrogen measured at 12:15"
+        },
+        {
+          "canonical": "C_NI_12_30",
+          "surface": "Nitrite nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "C_NI_12_30",
+          "surface": "12:30 nitrite nitrogen level"
+        },
+        {
+          "canonical": "C_NI_12_30",
+          "surface": "concentration of nitrite nitrogen measured at 12:30"
+        },
+        {
+          "canonical": "C_NI_12_45",
+          "surface": "Nitrite nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "C_NI_12_45",
+          "surface": "12:45 nitrite nitrogen level"
+        },
+        {
+          "canonical": "C_NI_12_45",
+          "surface": "concentration of nitrite nitrogen measured at 12:45"
+        },
+        {
+          "canonical": "C_NI_12_00",
+          "surface": "nitrite nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "nitrite nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "12:15 total Kjeldahl nitrogen concentration"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "12:30 total Kjeldahl nitrogen reading"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "12:30 total Kjeldahl nitrogen concentration"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "Dissolved organic nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "12:15 dissolved organic nitrogen concentration"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "12:30 total organic nitrogen concentration"
+        }
+      ],
+      "words": 764,
+      "title": "Nitrogen Fraction Monitoring System: Midday Sampling Sequence"
+    },
+    {
+      "file": "02_test_report.json",
+      "style": "test_report",
+      "assigned_chain_ids": [
+        1,
+        6,
+        11,
+        16,
+        21,
+        26
+      ],
+      "extra_edges": [
+        [
+          "C_NI_12_00",
+          "C_NI_12_15"
+        ],
+        [
+          "CKNN_12_00",
+          "CKND_12_15"
+        ],
+        [
+          "CKNI_12_30",
+          "CKND_12_45"
+        ],
+        [
+          "CNOD_12_30",
+          "CNON_12_45"
+        ]
+      ],
+      "planted_edges": [
+        [
+          "CKNN_12_15",
+          "CKND_12_30"
+        ],
+        [
+          "CBODD_12_00",
+          "CBODN_12_15"
+        ],
+        [
+          "C_NI_12_30",
+          "CBODD_12_45"
+        ],
+        [
+          "CBODN_12_00",
+          "CBODN_12_15"
+        ],
+        [
+          "CNON_12_00",
+          "CNON_12_15"
+        ],
+        [
+          "CKNI_12_00",
+          "CKNI_12_15"
+        ],
+        [
+          "CKNI_12_30",
+          "CKND_12_45"
+        ],
+        [
+          "CKND_12_30",
+          "CKND_12_45"
+        ],
+        [
+          "CBODN_12_15",
+          "CNON_12_30"
+        ],
+        [
+          "CNON_12_30",
+          "CNON_12_45"
+        ],
+        [
+          "C_NI_12_00",
+          "C_NI_12_15"
+        ],
+        [
+          "CBODN_12_15",
+          "CBODD_12_30"
+        ],
+        [
+          "CNOD_12_30",
+          "CNON_12_45"
+        ],
+        [
+          "CKNN_12_00",
+          "CKNN_12_15"
+        ],
+        [
+          "CKNN_12_00",
+          "CKND_12_15"
+        ],
+        [
+          "CBODD_12_30",
+          "CBODN_12_45"
+        ],
+        [
+          "CKNI_12_30",
+          "CKNI_12_45"
+        ],
+        [
+          "CKNI_12_15",
+          "CKNI_12_30"
+        ]
+      ],
+      "spurious_edges": [],
+      "contradiction_bait_edges": [
+        {
+          "gold_ref": [
+            "C_NI_12_15",
+            "C_NI_12_30"
+          ],
+          "wrong_direction": [
+            "C_NI_12_30",
+            "C_NI_12_15"
+          ],
+          "true_doc": 0
+        }
+      ],
+      "aliases": [
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "dissolved biochemical oxygen demand at 12:00"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "12:00 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "biochemical oxygen demand in dissolved form at 12:00"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "dissolved biochemical oxygen demand at 12:30"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "12:30 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "biochemical oxygen demand in dissolved form at 12:30"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "dissolved biochemical oxygen demand at 12:45"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "12:45 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "biochemical oxygen demand in dissolved form at 12:45"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "nitrogenous biochemical oxygen demand at 12:00"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "12:00 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:00"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "nitrogenous biochemical oxygen demand at 12:15"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "12:15 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:15"
+        },
+        {
+          "canonical": "CBODN_12_45",
+          "surface": "nitrogenous biochemical oxygen demand at 12:45"
+        },
+        {
+          "canonical": "CBODN_12_45",
+          "surface": "12:45 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_45",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:45"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "12:15 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:15"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "12:30 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:30"
+        },
+        {
+          "canonical": "CKND_12_45",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CKND_12_45",
+          "surface": "12:45 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_45",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:45"
+        },
+        {
+          "canonical": "CKNI_12_00",
+          "surface": "Kjeldahl nitrogen concentration (unspecified fraction) at 12:00"
+        },
+        {
+          "canonical": "CKNI_12_00",
+          "surface": "12:00 Kjeldahl nitrogen concentration, fraction unspecified"
+        },
+        {
+          "canonical": "CKNI_12_00",
+          "surface": "concentration of Kjeldahl nitrogen at 12:00 without dissolved/total qualifier"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "Kjeldahl nitrogen concentration (unspecified fraction) at 12:15"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "12:15 Kjeldahl nitrogen concentration, fraction unspecified"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "concentration of Kjeldahl nitrogen at 12:15 without dissolved/total qualifier"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "Kjeldahl nitrogen concentration (unspecified fraction) at 12:30"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "12:30 Kjeldahl nitrogen concentration, fraction unspecified"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "concentration of Kjeldahl nitrogen at 12:30 without dissolved/total qualifier"
+        },
+        {
+          "canonical": "CKNI_12_45",
+          "surface": "Kjeldahl nitrogen concentration (unspecified fraction) at 12:45"
+        },
+        {
+          "canonical": "CKNI_12_45",
+          "surface": "12:45 Kjeldahl nitrogen concentration, fraction unspecified"
+        },
+        {
+          "canonical": "CKNI_12_45",
+          "surface": "concentration of Kjeldahl nitrogen at 12:45 without dissolved/total qualifier"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "total Kjeldahl nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "12:00 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:00"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "total Kjeldahl nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "12:15 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:15"
+        },
+        {
+          "canonical": "CNOD_12_30",
+          "surface": "dissolved organic nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CNOD_12_30",
+          "surface": "12:30 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_30",
+          "surface": "concentration of dissolved organic nitrogen at 12:30"
+        },
+        {
+          "canonical": "CNON_12_00",
+          "surface": "total organic nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CNON_12_00",
+          "surface": "12:00 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_00",
+          "surface": "concentration of total organic nitrogen at 12:00"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "total organic nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "12:15 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "concentration of total organic nitrogen at 12:15"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "total organic nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "12:30 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "concentration of total organic nitrogen at 12:30"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "total organic nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "12:45 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "concentration of total organic nitrogen at 12:45"
+        },
+        {
+          "canonical": "C_NI_12_00",
+          "surface": "Nitrite nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "C_NI_12_00",
+          "surface": "12:00 nitrite nitrogen level"
+        },
+        {
+          "canonical": "C_NI_12_00",
+          "surface": "concentration of nitrite nitrogen measured at 12:00"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "Nitrite nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "12:15 nitrite nitrogen level"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "concentration of nitrite nitrogen measured at 12:15"
+        },
+        {
+          "canonical": "C_NI_12_30",
+          "surface": "Nitrite nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "C_NI_12_30",
+          "surface": "12:30 nitrite nitrogen level"
+        },
+        {
+          "canonical": "C_NI_12_30",
+          "surface": "concentration of nitrite nitrogen measured at 12:30"
+        },
+        {
+          "canonical": "CKNI_12_00",
+          "surface": "noon unspecified-fraction Kjeldahl nitrogen reading"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "the latter reading"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "12:30 unspecified-fraction Kjeldahl titre"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "The same 12:30 Kjeldahl nitrogen concentration"
+        },
+        {
+          "canonical": "CKNI_12_45",
+          "surface": "final unspecified-fraction Kjeldahl nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "noon total Kjeldahl nitrogen value"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "12:15 total Kjeldahl nitrogen concentration"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "This 12:15 total Kjeldahl nitrogen titre"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "This 12:15 dissolved Kjeldahl nitrogen titre"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "that reading"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "dissolved biochemical oxygen demand level recorded at 12:00"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "12:00 dissolved BOD value"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "12:15 nitrogenous biochemical oxygen demand concentration"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "That earlier 12:15 nitrogenous BOD value"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "former 12:15 nitrogenous BOD value"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "12:30 dissolved BOD titre"
+        },
+        {
+          "canonical": "CBODN_12_45",
+          "surface": "12:45 nitrogenous BOD level"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "noon nitrogenous BOD titre"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "This total organic nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "12:45 total organic nitrogen concentration"
+        },
+        {
+          "canonical": "CNOD_12_30",
+          "surface": "this dissolved organic nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CNON_12_00",
+          "surface": "this noon total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "This 12:15 total organic nitrogen titre"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "12:15 nitrite nitrogen concentration"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "12:15 nitrite nitrogen value"
+        },
+        {
+          "canonical": "C_NI_12_30",
+          "surface": "12:30 nitrite nitrogen reading"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "12:45 biochemical oxygen demand in dissolved form"
+        }
+      ],
+      "words": 534,
+      "title": "Sequential Nutrient and Oxygen Demand Observations at 12:00–12:45 Hours"
+    },
+    {
+      "file": "03_fault_report.json",
+      "style": "fault_report",
+      "assigned_chain_ids": [
+        2,
+        7,
+        12,
+        17,
+        22,
+        27
+      ],
+      "extra_edges": [
+        [
+          "CBODN_12_00",
+          "CNON_12_15"
+        ]
+      ],
+      "planted_edges": [
+        [
+          "CBODD_12_15",
+          "CNOD_12_30"
+        ],
+        [
+          "CBODN_12_30",
+          "CBODN_12_45"
+        ],
+        [
+          "CBODN_12_15",
+          "CBODN_12_30"
+        ],
+        [
+          "CBODN_12_00",
+          "CNON_12_15"
+        ],
+        [
+          "CBODN_12_30",
+          "CNON_12_45"
+        ],
+        [
+          "CNON_12_15",
+          "CNOD_12_30"
+        ],
+        [
+          "CNOD_12_30",
+          "CBODD_12_45"
+        ],
+        [
+          "CKNN_12_00",
+          "CNON_12_15"
+        ],
+        [
+          "CNON_12_00",
+          "CBODN_12_15"
+        ],
+        [
+          "CKNI_12_30",
+          "CBODD_12_45"
+        ],
+        [
+          "CNOD_12_00",
+          "CNON_12_15"
+        ],
+        [
+          "C_NI_12_15",
+          "CBODD_12_30"
+        ],
+        [
+          "C_NI_12_00",
+          "CBODD_12_15"
+        ],
+        [
+          "CNOD_12_30",
+          "CNOD_12_45"
+        ],
+        [
+          "CNON_12_15",
+          "CBODN_12_30"
+        ]
+      ],
+      "spurious_edges": [],
+      "contradiction_bait_edges": [
+        {
+          "gold_ref": [
+            "CBODD_12_00",
+            "CNOD_12_15"
+          ],
+          "wrong_direction": [
+            "CNOD_12_15",
+            "CBODD_12_00"
+          ],
+          "true_doc": 0
+        }
+      ],
+      "aliases": [
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "dissolved biochemical oxygen demand at 12:00"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "12:00 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "biochemical oxygen demand in dissolved form at 12:00"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "dissolved biochemical oxygen demand at 12:15"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "12:15 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "biochemical oxygen demand in dissolved form at 12:15"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "dissolved biochemical oxygen demand at 12:30"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "12:30 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "biochemical oxygen demand in dissolved form at 12:30"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "dissolved biochemical oxygen demand at 12:45"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "12:45 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "biochemical oxygen demand in dissolved form at 12:45"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "nitrogenous biochemical oxygen demand at 12:00"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "12:00 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:00"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "nitrogenous biochemical oxygen demand at 12:15"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "12:15 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:15"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "nitrogenous biochemical oxygen demand at 12:30"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "12:30 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:30"
+        },
+        {
+          "canonical": "CBODN_12_45",
+          "surface": "nitrogenous biochemical oxygen demand at 12:45"
+        },
+        {
+          "canonical": "CBODN_12_45",
+          "surface": "12:45 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_45",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:45"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "Kjeldahl nitrogen concentration (unspecified fraction) at 12:30"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "12:30 Kjeldahl nitrogen concentration, fraction unspecified"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "concentration of Kjeldahl nitrogen at 12:30 without dissolved/total qualifier"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "total Kjeldahl nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "12:00 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:00"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "dissolved organic nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "12:00 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "concentration of dissolved organic nitrogen at 12:00"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "dissolved organic nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "12:15 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "concentration of dissolved organic nitrogen at 12:15"
+        },
+        {
+          "canonical": "CNOD_12_30",
+          "surface": "dissolved organic nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CNOD_12_30",
+          "surface": "12:30 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_30",
+          "surface": "concentration of dissolved organic nitrogen at 12:30"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "dissolved organic nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "12:45 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "concentration of dissolved organic nitrogen at 12:45"
+        },
+        {
+          "canonical": "CNON_12_00",
+          "surface": "total organic nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CNON_12_00",
+          "surface": "12:00 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_00",
+          "surface": "concentration of total organic nitrogen at 12:00"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "total organic nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "12:15 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "concentration of total organic nitrogen at 12:15"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "total organic nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "12:45 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "concentration of total organic nitrogen at 12:45"
+        },
+        {
+          "canonical": "C_NI_12_00",
+          "surface": "Nitrite nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "C_NI_12_00",
+          "surface": "12:00 nitrite nitrogen level"
+        },
+        {
+          "canonical": "C_NI_12_00",
+          "surface": "concentration of nitrite nitrogen measured at 12:00"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "Nitrite nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "12:15 nitrite nitrogen level"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "concentration of nitrite nitrogen measured at 12:15"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "elevated dissolved biochemical oxygen demand at 12:45"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "12:45 dissolved BOD level"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "dissolved BOD at 12:45"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "noon dissolved BOD reading"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "noon dissolved BOD result"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "12:15 dissolved BOD level"
+        },
+        {
+          "canonical": "CNOD_12_30",
+          "surface": "12:30 dissolved organic nitrogen value"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "dissolved organic nitrogen at 12:00"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "12:45 dissolved organic nitrogen titre"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "dissolved organic nitrogen reading at 12:45"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "12:30 nitrogenous BOD level"
+        },
+        {
+          "canonical": "CBODN_12_45",
+          "surface": "12:45 nitrogenous BOD level"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "12:15 nitrogenous BOD level"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "12:45 total organic nitrogen concentration"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "12:00 nitrogenous BOD level"
+        },
+        {
+          "canonical": "C_NI_12_15",
+          "surface": "nitrite nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "dissolved BOD at 12:30"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "12:30 dissolved biochemical oxygen demand value"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "12:30 Kjeldahl nitrogen reading"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "12:15 dissolved organic nitrogen titre"
+        }
+      ],
+      "words": 465,
+      "title": "Troubleshooting Report: Midday BOD Excursion Following Nitrogen Fraction Cascade"
+    },
+    {
+      "file": "04_maintenance_log.json",
+      "style": "maintenance_log",
+      "assigned_chain_ids": [
+        3,
+        8,
+        13,
+        18,
+        23,
+        28
+      ],
+      "extra_edges": [
+        [
+          "CNOD_12_15",
+          "CNON_12_30"
+        ],
+        [
+          "CBODN_12_15",
+          "CBODD_12_30"
+        ],
+        [
+          "CNON_12_15",
+          "CBODN_12_30"
+        ]
+      ],
+      "planted_edges": [
+        [
+          "CKNI_12_00",
+          "CBODD_12_15"
+        ],
+        [
+          "CKNI_12_00",
+          "CKND_12_15"
+        ],
+        [
+          "CKND_12_15",
+          "CKNN_12_30"
+        ],
+        [
+          "CBODN_12_00",
+          "CNON_12_15"
+        ],
+        [
+          "CKNN_12_30",
+          "CKNN_12_45"
+        ],
+        [
+          "CBODD_12_15",
+          "CBODD_12_30"
+        ],
+        [
+          "CKNI_12_30",
+          "CKND_12_45"
+        ],
+        [
+          "CBODD_12_30",
+          "CBODD_12_45"
+        ],
+        [
+          "CNON_12_15",
+          "CNON_12_30"
+        ],
+        [
+          "CNON_12_30",
+          "CNOD_12_45"
+        ],
+        [
+          "CNOD_12_00",
+          "CBODD_12_15"
+        ],
+        [
+          "CKNI_12_15",
+          "CBODD_12_30"
+        ],
+        [
+          "CBODN_12_15",
+          "CBODD_12_30"
+        ],
+        [
+          "CNON_12_15",
+          "CBODN_12_30"
+        ],
+        [
+          "CNOD_12_15",
+          "CNON_12_30"
+        ]
+      ],
+      "spurious_edges": [],
+      "contradiction_bait_edges": [
+        {
+          "gold_ref": [
+            "CKNN_12_15",
+            "CKND_12_30"
+          ],
+          "wrong_direction": [
+            "CKND_12_30",
+            "CKNN_12_15"
+          ],
+          "true_doc": 1
+        }
+      ],
+      "aliases": [
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "dissolved biochemical oxygen demand at 12:15"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "12:15 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "biochemical oxygen demand in dissolved form at 12:15"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "dissolved biochemical oxygen demand at 12:30"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "12:30 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "biochemical oxygen demand in dissolved form at 12:30"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "dissolved biochemical oxygen demand at 12:45"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "12:45 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "biochemical oxygen demand in dissolved form at 12:45"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "nitrogenous biochemical oxygen demand at 12:00"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "12:00 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:00"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "nitrogenous biochemical oxygen demand at 12:15"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "12:15 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_15",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:15"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "nitrogenous biochemical oxygen demand at 12:30"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "12:30 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:30"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "12:15 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:15"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "12:30 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:30"
+        },
+        {
+          "canonical": "CKND_12_45",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CKND_12_45",
+          "surface": "12:45 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_45",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:45"
+        },
+        {
+          "canonical": "CKNI_12_00",
+          "surface": "Kjeldahl nitrogen concentration (unspecified fraction) at 12:00"
+        },
+        {
+          "canonical": "CKNI_12_00",
+          "surface": "12:00 Kjeldahl nitrogen concentration, fraction unspecified"
+        },
+        {
+          "canonical": "CKNI_12_00",
+          "surface": "concentration of Kjeldahl nitrogen at 12:00 without dissolved/total qualifier"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "Kjeldahl nitrogen concentration (unspecified fraction) at 12:15"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "12:15 Kjeldahl nitrogen concentration, fraction unspecified"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "concentration of Kjeldahl nitrogen at 12:15 without dissolved/total qualifier"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "Kjeldahl nitrogen concentration (unspecified fraction) at 12:30"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "12:30 Kjeldahl nitrogen concentration, fraction unspecified"
+        },
+        {
+          "canonical": "CKNI_12_30",
+          "surface": "concentration of Kjeldahl nitrogen at 12:30 without dissolved/total qualifier"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "total Kjeldahl nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "12:15 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:15"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "total Kjeldahl nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "12:30 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:30"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "total Kjeldahl nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "12:45 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:45"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "dissolved organic nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "12:00 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "concentration of dissolved organic nitrogen at 12:00"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "dissolved organic nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "12:15 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "concentration of dissolved organic nitrogen at 12:15"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "dissolved organic nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "12:45 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "concentration of dissolved organic nitrogen at 12:45"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "total organic nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "12:15 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "concentration of total organic nitrogen at 12:15"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "total organic nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "12:30 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "concentration of total organic nitrogen at 12:30"
+        },
+        {
+          "canonical": "CKNI_12_00",
+          "surface": "noon Kjeldahl nitrogen concentration without dissolved/total qualifier"
+        },
+        {
+          "canonical": "CKNI_12_00",
+          "surface": "midday Kjeldahl nitrogen concentration, fraction unspecified"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "12:15 dissolved Kjeldahl titre"
+        },
+        {
+          "canonical": "CNOD_12_00",
+          "surface": "noon dissolved organic nitrogen concentration"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "12:15 biochemical oxygen demand in dissolved form"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "12:15 total organic nitrogen concentration"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "12:30 nitrogenous biochemical oxygen demand concentration"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "12:15 dissolved organic nitrogen reading"
+        },
+        {
+          "canonical": "CNON_12_30",
+          "surface": "total organic nitrogen level at 12:30"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "12:30 dissolved biochemical oxygen demand titre"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "total Kjeldahl nitrogen level at 12:30"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "12:45 total Kjeldahl nitrogen titre"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "12:45 biochemical oxygen demand in dissolved form"
+        },
+        {
+          "canonical": "CKNN_12_15",
+          "surface": "12:15 total Kjeldahl nitrogen titre"
+        }
+      ],
+      "words": 472,
+      "title": "Nutrient/BOD Analyzer Train Maintenance Log, 12:00–12:45"
+    },
+    {
+      "file": "05_manual.json",
+      "style": "manual",
+      "assigned_chain_ids": [
+        4,
+        9,
+        14,
+        19,
+        24,
+        29
+      ],
+      "extra_edges": [
+        [
+          "CKNN_12_00",
+          "CNON_12_15"
+        ]
+      ],
+      "planted_edges": [
+        [
+          "CNOD_12_15",
+          "CBODD_12_30"
+        ],
+        [
+          "CKNN_12_30",
+          "CNON_12_45"
+        ],
+        [
+          "CKND_12_15",
+          "CKND_12_30"
+        ],
+        [
+          "CBODN_12_00",
+          "CBODD_12_15"
+        ],
+        [
+          "CKNN_12_00",
+          "CNON_12_15"
+        ],
+        [
+          "CBODD_12_00",
+          "CBODD_12_15"
+        ],
+        [
+          "CBODD_12_15",
+          "CBODN_12_30"
+        ],
+        [
+          "CKND_12_00",
+          "CKND_12_15"
+        ],
+        [
+          "CKND_12_30",
+          "CKNN_12_45"
+        ],
+        [
+          "CKNI_12_15",
+          "CKND_12_30"
+        ],
+        [
+          "CBODN_12_30",
+          "CBODD_12_45"
+        ],
+        [
+          "CBODD_12_00",
+          "CNOD_12_15"
+        ],
+        [
+          "CBODD_12_30",
+          "CNOD_12_45"
+        ]
+      ],
+      "spurious_edges": [],
+      "contradiction_bait_edges": [
+        {
+          "gold_ref": [
+            "CKNI_12_15",
+            "CBODD_12_30"
+          ],
+          "wrong_direction": [
+            "CBODD_12_30",
+            "CKNI_12_15"
+          ],
+          "true_doc": 3
+        }
+      ],
+      "aliases": [
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "dissolved biochemical oxygen demand at 12:00"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "12:00 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "biochemical oxygen demand in dissolved form at 12:00"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "dissolved biochemical oxygen demand at 12:15"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "12:15 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "biochemical oxygen demand in dissolved form at 12:15"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "dissolved biochemical oxygen demand at 12:30"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "12:30 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "biochemical oxygen demand in dissolved form at 12:30"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "dissolved biochemical oxygen demand at 12:45"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "12:45 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "biochemical oxygen demand in dissolved form at 12:45"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "nitrogenous biochemical oxygen demand at 12:00"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "12:00 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:00"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "nitrogenous biochemical oxygen demand at 12:30"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "12:30 nitrogenous biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "nitrogenous biochemical oxygen demand concentration at 12:30"
+        },
+        {
+          "canonical": "CKND_12_00",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CKND_12_00",
+          "surface": "12:00 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_00",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:00"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "12:15 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:15"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "dissolved Kjeldahl nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "12:30 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "concentration of dissolved Kjeldahl nitrogen at 12:30"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "Kjeldahl nitrogen concentration (unspecified fraction) at 12:15"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "12:15 Kjeldahl nitrogen concentration, fraction unspecified"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "concentration of Kjeldahl nitrogen at 12:15 without dissolved/total qualifier"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "total Kjeldahl nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "12:00 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:00"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "total Kjeldahl nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "12:30 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:30"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "total Kjeldahl nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "12:45 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "concentration of total Kjeldahl nitrogen at 12:45"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "dissolved organic nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "12:15 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "concentration of dissolved organic nitrogen at 12:15"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "dissolved organic nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "12:45 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "concentration of dissolved organic nitrogen at 12:45"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "total organic nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "12:15 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "concentration of total organic nitrogen at 12:15"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "total organic nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "12:45 total organic nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "concentration of total organic nitrogen at 12:45"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "the dissolved biochemical oxygen demand level at 12:00"
+        },
+        {
+          "canonical": "CBODD_12_00",
+          "surface": "the 12:00 dissolved biochemical oxygen demand reading"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "the 12:15 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "The 12:15 dissolved biochemical oxygen demand titre"
+        },
+        {
+          "canonical": "CBODD_12_15",
+          "surface": "the 12:15 dissolved BOD value"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "the nitrogenous biochemical oxygen demand level at 12:30"
+        },
+        {
+          "canonical": "CBODN_12_30",
+          "surface": "that 12:30 nitrogenous biochemical oxygen demand concentration"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "the biochemical oxygen demand in dissolved form at 12:45"
+        },
+        {
+          "canonical": "CBODD_12_45",
+          "surface": "The 12:45 dissolved biochemical oxygen demand signal"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "The noon nitrogenous biochemical oxygen demand signal"
+        },
+        {
+          "canonical": "CBODN_12_00",
+          "surface": "the nitrogenous biochemical oxygen demand concentration at 12:00"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "the dissolved organic nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CNOD_12_15",
+          "surface": "That 12:15 dissolved organic nitrogen level"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "the 12:30 dissolved biochemical oxygen demand level"
+        },
+        {
+          "canonical": "CBODD_12_30",
+          "surface": "the 12:30 dissolved biochemical oxygen demand reading"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "the dissolved organic nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CNOD_12_45",
+          "surface": "The 12:45 dissolved organic nitrogen signal"
+        },
+        {
+          "canonical": "CKND_12_00",
+          "surface": "The dissolved Kjeldahl nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CKND_12_00",
+          "surface": "The noon dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "the 12:15 dissolved Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKND_12_15",
+          "surface": "The dissolved Kjeldahl nitrogen concentration at 12:15"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "the 12:30 dissolved Kjeldahl nitrogen concentration"
+        },
+        {
+          "canonical": "CKND_12_30",
+          "surface": "the dissolved Kjeldahl nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "Kjeldahl nitrogen concentration, fraction unspecified, at 12:15"
+        },
+        {
+          "canonical": "CKNI_12_15",
+          "surface": "the 12:15 Kjeldahl nitrogen concentration without dissolved/total qualifier"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "the noon total Kjeldahl nitrogen signal"
+        },
+        {
+          "canonical": "CKNN_12_00",
+          "surface": "The total Kjeldahl nitrogen concentration at 12:00"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "The 12:30 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "the 12:30 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CKNN_12_30",
+          "surface": "The total Kjeldahl nitrogen concentration at 12:30"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "the total Kjeldahl nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CKNN_12_45",
+          "surface": "The 12:45 total Kjeldahl nitrogen level"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "the total organic nitrogen titre at 12:15"
+        },
+        {
+          "canonical": "CNON_12_15",
+          "surface": "The 12:15 total organic nitrogen concentration"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "the total organic nitrogen concentration at 12:45"
+        },
+        {
+          "canonical": "CNON_12_45",
+          "surface": "The 12:45 total organic nitrogen output"
+        }
+      ],
+      "words": 490,
+      "title": "Sequential Carbonaceous–Nitrogenous Demand Monitor, Midday Sampling Cycle"
+    }
+  ],
+  "dry_run": false
+}
