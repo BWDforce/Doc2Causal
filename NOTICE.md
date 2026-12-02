@@ -10,15 +10,13 @@ The current implementation depends on third-party Python packages including
 `rdflib`, `pyshacl`, `networkx`, `sentence-transformers`, `requests`, `scipy`,
 and `tqdm`. Each dependency is distributed under its own license.
 
-## Legacy implementation: lang5_evo1
+## Runtime compatibility stack
 
-The `legacy/lang5_evo1/` tree preserves the earlier extraction pipeline. It
-includes a vendored copy of Google LangExtract under
-`legacy/lang5_evo1/langextract/` (Apache License 2.0; see the license and README
-inside that directory), and engine modules derived from Causal Cartographer.
-
-The legacy tree is retained for research provenance. It is not the primary
-implementation of this repository.
+The `vendor/langextract/` directory contains the Apache-2.0 licensed
+LangExtract runtime used by the current extraction pipeline. See
+`vendor/langextract/LICENSE` and the accompanying README for details. The
+`vendor/src/` and `vendor/pipeline.py` files provide compatibility wiring for
+the current D2C runtime.
 
 ## Data
 

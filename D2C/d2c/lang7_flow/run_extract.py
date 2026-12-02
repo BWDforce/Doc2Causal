@@ -93,7 +93,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--legacy-merge", action="store_true",
                    help="Use the old chain-closure merge instead of semantic merge rules.")
     p.add_argument("--no-llm-merge", action="store_true",
-                    help="Fall back to the lang5_evo1 semantic merge (ablation).")
+                    help="Use the built-in semantic merge without LLM adjudication (ablation).")
     p.add_argument("--merge-model", default=None,
                     help="Model for the canonicalization stage (default: same as --model).")
     p.add_argument("--merge-batch", type=int, default=20,

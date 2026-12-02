@@ -173,7 +173,7 @@ def run_lang7(
     log_path = output_dir / "d2c_lang7_launch.log"
     log_path.write_text("D2C embedded flow: " + " ".join(argv) + "\n\n", encoding="utf-8")
     # This is the D2C-owned copy of the lang7 flow, executed in-process.
-    # It does not import or invoke the archived lang5_evo1 extraction driver.
+    # It does not import or invoke an external extraction driver.
     returncode = lang7_flow.main(argv)
     if returncode != 0:
         raise RuntimeError(f"D2C embedded lang7 flow exited with {returncode}; see {log_path}")

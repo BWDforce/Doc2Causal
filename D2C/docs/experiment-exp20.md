@@ -9,7 +9,7 @@ Use `n=9` runs per corpus for the paper-facing full experiment.
 ```bat
 cd /d "<repo-root>"
 set "DEEPSEEK_API_KEY=YOUR_KEY"
-D2C\run_exp20_d2c_aliasguard_clean.cmd
+D2C\scripts\run_exp20_aliasguard_clean.cmd
 ```
 
 The wrapper uses fresh extraction, 9 runs per corpus, 18 parallel runs,
@@ -28,7 +28,7 @@ If only the final artifact compilation failed, do not redo extraction. Use:
 ```bat
 cd /d "<repo-root>"
 set "DEEPSEEK_API_KEY=YOUR_KEY"
-D2C\run_exp20_win95_run06_recover.cmd
+D2C\scripts\run_exp20_win95_run06_recover.cmd
 ```
 
 This reuses the completed `win95pts/run_06/lang7` directory and reruns only
